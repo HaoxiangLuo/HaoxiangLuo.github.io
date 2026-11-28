@@ -1,6 +1,98 @@
 {
-  "updated_at": "2026-11-28T21:59:56+08:00",
+  "updated_at": "2026-11-29T02:33:01+08:00",
   "days": [
+    {
+      "date": "2026-11-29",
+      "items": [
+        {
+          "title": "Argentina's bid to stop Falklands oil drilling rejected",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan"
+        },
+        {
+          "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168895"
+        },
+        {
+          "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Sudan's lost generation: War is stealing the childhood of millions",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood"
+        },
+        {
+          "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168881"
+        },
+        {
+          "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france"
+        },
+        {
+          "title": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168894"
+        }
+      ],
+      "space_items": [
+        {
+          "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/"
+        },
+        {
+          "title": "Tired of spending all your money on Black Friday deals? Our free giveaway gives you the chance to win a Dwarf Mini smart telescope",
+          "source": "Space.com",
+          "url": "https://www.space.com/stargazing/skywatching-kit/skip-black-friday-shopping-win-a-dwarf-mini-telescope"
+        },
+        {
+          "title": "Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/"
+        },
+        {
+          "title": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/"
+        },
+        {
+          "title": "NASA’s Giant Pressure Cooker Reveals How Venus Hides Clues to Its Potential Watery Past",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/nasas-giant-pressure-cooker-reveals-how-venus-hides-clues-to-its-potential-watery-past"
+        },
+        {
+          "title": "Artemis III Astronaut Andre Douglas Visits VAB",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/"
+        },
+        {
+          "title": "A serious drone shortage is brewing. These are the six Black Friday drone deals you'll want to grab now",
+          "source": "Space.com",
+          "url": "https://www.space.com/technology/drones/a-serious-drone-shortage-is-brewing-these-are-the-six-black-friday-drone-deals-youll-want-to-grab-now"
+        },
+        {
+          "title": "FCC green lights SpaceX’s plan to launch 1 million ‘Starmind’ data center satellites",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/"
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "items": [
