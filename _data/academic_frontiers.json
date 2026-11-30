@@ -1,6 +1,169 @@
 {
-  "updated_at": "2026-11-23T17:13:59+08:00",
+  "updated_at": "2026-11-30T17:58:04+08:00",
   "items": [
+    {
+      "id": "doi:10.1177/00936502261507144",
+      "title": "Who Gets Transported by Stories? Demographic, Cultural, and Economic Predictors of Narrative Transportability Across 46 Countries",
+      "abstract_excerpt": "Narrative transportability is an individual difference in the extent to which a person becomes immersed in stories, and an important predictor of narrative influence. This study examined the predictors of narrative transportability, based on social stratification theory, social role theory, and cultural evolutionary theory, in 8,105 participants across 17 language groups, including 46 countries and one territory. Multilevel models revealed that…",
+      "journal": "Communication Research",
+      "issn_l": "0093-6502",
+      "published_at": "2026-11-28",
+      "authors": [
+        "Wojciech Małecki",
+        "Melanie C. Green",
+        "Marta Kowal",
+        "Michał Misiak",
+        "S. Craig Roberts",
+        "Agnieszka Sorokowska"
+      ],
+      "doi_url": "https://doi.org/10.1177/00936502261507144",
+      "landing_page_url": "https://doi.org/10.1177/00936502261507144",
+      "source_tier": "SSCI Q1",
+      "focus": [
+        "综合传播",
+        "政治传播"
+      ]
+    },
+    {
+      "id": "doi:10.1177/14614448261424263",
+      "title": "Reappropriating the old platform: Nested alternative practices in Chinese alt-tech spaces",
+      "abstract_excerpt": "Recent scholarship on alt-tech emphasizes two formation paths: secession outside the mainstream and contestation within it. Building on this, we articulate an untheorized pathway: subsistence within the legacy platform. Drawing upon Shove’s social practice theory and employing netnography with 32 interviews, we examine China’s Tieba. Findings indicate that nostalgia for past Internet practices anchors further practice. Core members utilize…",
+      "journal": "New Media & Society",
+      "issn_l": "1461-4448",
+      "published_at": "2026-11-26",
+      "authors": [
+        "Luming Zhao",
+        "Xinyan Wang"
+      ],
+      "doi_url": "https://doi.org/10.1177/14614448261424263",
+      "landing_page_url": "https://doi.org/10.1177/14614448261424263",
+      "source_tier": "SSCI Q1",
+      "focus": [
+        "智能传播",
+        "平台",
+        "数字社会"
+      ]
+    },
+    {
+      "id": "doi:10.1177/14614448261420827",
+      "title": "Movement to mass-murder: Understanding online radicalisation in the alt-tech ecosystem through the ‘Passages’ of users from 4chan to 8chan",
+      "abstract_excerpt": "This article explores mass user migrations between two alt-tech platforms: 4chan and 8chan, as a result of instances of perceived deplatforming surrounding Gamergate in 2014 and a series of mass-shootings in 2019. It finds that deplatforming can intensify online radicalisation by pushing prohibited behaviours and users to platforms more suited to their purposes and compounding commitments to what is prohibited. The article introduces the…",
+      "journal": "New Media & Society",
+      "issn_l": "1461-4448",
+      "published_at": "2026-11-26",
+      "authors": [
+        "Paul Jackson"
+      ],
+      "doi_url": "https://doi.org/10.1177/14614448261420827",
+      "landing_page_url": "https://doi.org/10.1177/14614448261420827",
+      "source_tier": "SSCI Q1",
+      "focus": [
+        "智能传播",
+        "平台",
+        "数字社会"
+      ]
+    },
+    {
+      "id": "doi:10.1177/14614448251405281",
+      "title": "Ports of illiberalism: Cross-platform diffusion of far right, conspiratorial, and reactionary Rumble videos on Facebook",
+      "abstract_excerpt": "Alt-tech platforms like Rumble are a critical part of the illiberal public sphere where extremist and ideological communities converge. Despite their seeming isolation, alt-tech content penetrates big-tech platforms through parallel ports—socio-technical conduits that promote illiberal politics among mainstream audiences. This study develops an expanded typology of parallel ports based on their differentiated roles in cross-platform diffusion…",
+      "journal": "New Media & Society",
+      "issn_l": "1461-4448",
+      "published_at": "2026-11-26",
+      "authors": [
+        "Fatima Gaw",
+        "Chloe Rose Mortenson",
+        "Hoda Fakhari",
+        "Rod Abhari",
+        "Inaya Fatima Hussain",
+        "Ayse D. Lokmanoglu"
+      ],
+      "doi_url": "https://doi.org/10.1177/14614448251405281",
+      "landing_page_url": "https://doi.org/10.1177/14614448251405281",
+      "source_tier": "SSCI Q1",
+      "focus": [
+        "智能传播",
+        "平台",
+        "数字社会"
+      ]
+    },
+    {
+      "id": "doi:10.1177/01634437261506711",
+      "title": "“Only half-good news”: Media production of the Paralympics in Central and Eastern Europe",
+      "abstract_excerpt": "The Paralympic Games, a global sporting event that features athletes with physical disabilities, are growing in terms of digital engagement, rights-holding broadcasters, and audience reach. While scholarship on the global circuits of Paralympic media production sheds light on differences between countries, the Central and Eastern European region remains understudied. This paper examines the structural conditions for the 2026 Milano Cortina…",
+      "journal": "Media Culture & Society",
+      "issn_l": "0163-4437",
+      "published_at": "2026-11-26",
+      "authors": [
+        "Dunja Antunovic",
+        "Simon Ličen",
+        "Honorata Jakubowska"
+      ],
+      "doi_url": "https://doi.org/10.1177/01634437261506711",
+      "landing_page_url": "https://doi.org/10.1177/01634437261506711",
+      "source_tier": "SSCI Q1",
+      "focus": [
+        "国际传播",
+        "文化与权力"
+      ]
+    },
+    {
+      "id": "doi:10.1177/19401612261503699",
+      "title": "The Promises and Limits of Solutions Journalism: How Controversy Conditions Effects on Emotions and Attitudes in Response to News About Climate Change",
+      "abstract_excerpt": "This study addresses an argument not considered in previous research on solutions journalism: that the emotional and attitudinal effects of solutions-focused news stories depend on the level of controversy of the solutions presented. Across two identically designed experiments focusing on reducing emissions from meat production (Study 1) and transportation (Study 2), we find that the promises of solutions journalism are conditioned by the…",
+      "journal": "The International Journal of Press/Politics",
+      "issn_l": "1940-1612",
+      "published_at": "2026-11-25",
+      "authors": [
+        "Adam Shehata",
+        "Kim Viborg Andersen",
+        "Mats Ekström",
+        "Emil Östlund"
+      ],
+      "doi_url": "https://doi.org/10.1177/19401612261503699",
+      "landing_page_url": "https://doi.org/10.1177/19401612261503699",
+      "source_tier": "SSCI Q1",
+      "focus": [
+        "政治传播",
+        "比较政治传播"
+      ]
+    },
+    {
+      "id": "doi:10.65476/e2bjn173",
+      "title": "The Liar’s Dividend Reconsidered: Deniability as the Democratic Harm of Synthetic Media in Elections",
+      "abstract_excerpt": "The 2024 global election cycle was widely anticipated as the moment when deepfakes generated by artificial intelligence would deceive voters and distort outcomes. Post-cycle assessments found little support for that expectation, prompting some observers to conclude that the threat had been overstated. This study argues that such conclusions misidentify the locus of democratic harm. Building on Chesney and Citron’s concept of the liar’s dividend…",
+      "journal": "International journal of communication",
+      "issn_l": "1932-8036",
+      "published_at": "2026-11-24",
+      "authors": [
+        "Yi-Ning Katherine Chen"
+      ],
+      "doi_url": "https://doi.org/10.65476/e2bjn173",
+      "landing_page_url": "https://doi.org/10.65476/e2bjn173",
+      "source_tier": "SSCI Q1",
+      "focus": [
+        "国际传播",
+        "全球传播"
+      ]
+    },
+    {
+      "id": "doi:10.1177/01634437261508729",
+      "title": "The new production logic? Exploring human-AI creative workflows in China’s video game development",
+      "abstract_excerpt": "China’s rapidly expanding video game sector has become a key site of AI-driven industrial transformation. The integration of AI is reshaping video game development through the emergence of human–AI collaborative workflows. Drawing on the Frankfurt School’s critical theory of the culture industry, this study examines how generative AI is reshaping production processes and creative labour practices across the pre-production, production, and…",
+      "journal": "Media Culture & Society",
+      "issn_l": "0163-4437",
+      "published_at": "2026-11-23",
+      "authors": [
+        "Xiao Lu"
+      ],
+      "doi_url": "https://doi.org/10.1177/01634437261508729",
+      "landing_page_url": "https://doi.org/10.1177/01634437261508729",
+      "source_tier": "SSCI Q1",
+      "focus": [
+        "国际传播",
+        "文化与权力"
+      ]
+    },
     {
       "id": "doi:10.1177/19401612261494396",
       "title": "The Hype Versus the Reality of Generative AI in Elections: The Case of the 2024 Indian Elections",
@@ -10,7 +173,7 @@
       "published_at": "2026-11-20",
       "authors": [
         "Simon Chauchard",
-        "Kiran K. Garimella"
+        "Kiran Garimella"
       ],
       "doi_url": "https://doi.org/10.1177/19401612261494396",
       "landing_page_url": "https://doi.org/10.1177/19401612261494396",
@@ -101,6 +264,26 @@
       ]
     },
     {
+      "id": "doi:10.1080/1369118x.2026.2750558",
+      "title": "Platform governance and elections in an era of democratic erosion",
+      "abstract_excerpt": "Democracy is foundering globally, and digital platforms both reflect and exacerbate its fragility. This special issue examines these trends and responses to them through the lens of elections, which serve as contests for power that illuminate deeper questions about how social media and AI shape democracy. This special issue’s eight research articles, along with a commentary and a response, converge on five arguments. First, citizens and…",
+      "journal": "Information Communication & Society",
+      "issn_l": "1369-118X",
+      "published_at": "2026-11-18",
+      "authors": [
+        "Chris Tenove",
+        "Heidi Tworek"
+      ],
+      "doi_url": "https://doi.org/10.1080/1369118x.2026.2750558",
+      "landing_page_url": "https://doi.org/10.1080/1369118x.2026.2750558",
+      "source_tier": "SSCI Q1",
+      "focus": [
+        "智能传播",
+        "数字传播",
+        "国际传播"
+      ]
+    },
+    {
       "id": "doi:10.1080/1369118x.2026.2763553",
       "title": "Into the Echoverse: the role of social media use in eschewing science and scientists",
       "abstract_excerpt": "Recent events highlight conflicts between populist attitudes and the broader scientific community. In the United States, the alt-right is a small but vocal group with populist leanings who use social media to express their beliefs. Previous work has not established whether non-mainstream social media usage increases science skepticism or if instead institutional skepticism drives usage of online platforms. To explore this question, we apply the…",
@@ -108,7 +291,7 @@
       "issn_l": "1369-118X",
       "published_at": "2026-11-17",
       "authors": [
-        "Ian Hawkins",
+        "Ian K. Hawkins",
         "Cameron D. Mackey",
         "Sedona Chinn",
         "Scott W. Campbell"
@@ -310,7 +493,7 @@
       "published_at": "2026-11-10",
       "authors": [
         "Mingxiao Sui",
-        "Ian Hawkins"
+        "Ian K. Hawkins"
       ],
       "doi_url": "https://doi.org/10.1177/00936502261501242",
       "landing_page_url": "https://doi.org/10.1177/00936502261501242",
