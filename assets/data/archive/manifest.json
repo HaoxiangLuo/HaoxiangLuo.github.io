@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T07:45:53+08:00",
+  "updated_at": "2026-12-02T00:47:05+08:00",
   "archives": {
     "daily_news": {
       "format": "jsonl",
@@ -27,8 +27,8 @@
         {
           "key": "2026-12",
           "url": "/assets/data/archive/daily-news/2026-12.jsonl",
-          "records": 1,
-          "sha256": "f45825add629f66c7012ce9bfd42f0cb550c70e19a443ca299b51d7b0746d4fc"
+          "records": 2,
+          "sha256": "a8a35ee76709b9ebd413012190db1f3ba3597377058581a7b0683daefa28ee0a"
         }
       ]
     },
