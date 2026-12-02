@@ -1,6 +1,98 @@
 {
-  "updated_at": "2026-12-02T16:19:10+08:00",
+  "updated_at": "2026-12-03T06:10:59+08:00",
   "days": [
+    {
+      "date": "2026-12-03",
+      "items": [
+        {
+          "title": "Rubio warns Ukraine war risks spreading into other countries",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india"
+        },
+        {
+          "title": "Horn of Africa: ‘Famine is never inevitable’: Guterres calls for immediate action to save lives",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168919"
+        },
+        {
+          "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader"
+        },
+        {
+          "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168917"
+        },
+        {
+          "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea"
+        },
+        {
+          "title": "New West Africa sea tragedy believed to leave more than 100 dead",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168916"
+        }
+      ],
+      "space_items": [
+        {
+          "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/"
+        },
+        {
+          "title": "Apple TV's 'Fraggle Rock: A Christmas Gift' has the Fraggles exploring NASA's Kennedy Space Center (video)",
+          "source": "Space.com",
+          "url": "https://www.space.com/entertainment/space-movies-shows/apple-tvs-fraggle-rock-a-christmas-gift-has-the-fraggles-exploring-nasas-kennedy-space-center-video"
+        },
+        {
+          "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/"
+        },
+        {
+          "title": "Basalt Space: Why we’re here.",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/basalt-space-why-were-here/"
+        },
+        {
+          "title": "A Supernova's First Flash Lights Up Its Complex Surroundings",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/a-supernovas-first-flash-lights-up-its-complex-surroundings"
+        },
+        {
+          "title": "Approach Above Africa",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/image-article/approach-above-africa/"
+        },
+        {
+          "title": "Dark energy may emerge from the same force that holds the universe together",
+          "source": "Space.com",
+          "url": "https://www.space.com/astronomy/dark-universe/dark-energy-may-emerge-from-the-same-force-that-holds-the-universe-together"
+        },
+        {
+          "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "items": [
