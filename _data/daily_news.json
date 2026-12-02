@@ -1,14 +1,26 @@
 {
-  "updated_at": "2026-12-02T07:39:28+08:00",
+  "updated_at": "2026-12-02T16:19:10+08:00",
   "days": [
     {
       "date": "2026-12-02",
       "items": [
         {
-          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+          "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "黄仁勋告诉美国国会，他不相信自己向所谓的中国间谍提供了敏感信息"
+          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+          "title_zh": "共和党人称黄仁勋在听证会上回避，并在中国间谍丑闻中“故意视而不见"
+        },
+        {
+          "title": "Keeping a car on the road in Gaza has become an extraordinary challenge",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6057132/keeping-a-car-on-the-road-in-gaza-has-become-an-extraordinary-challenge",
+          "title_zh": "在加沙保持汽车在路上行驶已成为一项非凡的挑战"
+        },
+        {
+          "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "空气中的石棉：俄罗斯的袭击引发了对乌克兰隐藏健康危机的担忧"
         },
         {
           "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
@@ -17,16 +29,10 @@
           "title_zh": "参议院民主党将选出多数党领袖。并且，最高法院将权衡枪支法律案件"
         },
         {
-          "title": "From millet fields to ‘organic districts’: Local action offers hope as global progress stalls",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168911",
-          "title_zh": "从小米田到“有机区”：全球进步停滞之际，地方行动带来希望"
-        },
-        {
-          "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+          "title": "China tested a new space-based weapon, Pentagon says",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "以色列极端分子纵火焚烧约旦河西岸教堂，美国特使谴责“令人厌恶的行为"
+          "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+          "title_zh": "五角大楼称中国测试了一种新型天基武器"
         },
         {
           "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
@@ -35,16 +41,10 @@
           "title_zh": "联合国称以色列可能在黎巴嫩犯下反人类罪"
         },
         {
-          "title": "Search for Syria’s 250,000 missing crucial for peace and stability",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168908",
-          "title_zh": "寻找叙利亚 25 万失踪人员对于和平与稳定至关重要"
-        },
-        {
-          "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+          "title": "North Korea and China pledged closer ties in Kim's first state visit",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "西班牙大选获胜者发誓要执政，但不会不惜一切代价保住权力"
+          "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "朝鲜和中国承诺在金正恩的首次国事访问中建立更密切的关系"
         },
         {
           "title": "Ukrainians adapt to Russian attacks on railway system",
@@ -53,24 +53,24 @@
           "title_zh": "乌克兰人适应俄罗斯对铁路系统的袭击"
         },
         {
-          "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168907",
-          "title_zh": "联合国移民机构报告称，海地有创纪录的 150 万人流离失所"
+          "title": "India wants a bigger parliament – but who wins, who loses?",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
+          "title_zh": "印度想要一个更大的议会——但谁赢了，谁输了？"
         }
       ],
       "space_items": [
         {
-          "title": "NASA Launches Foundation Model to Support Medical Research",
+          "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
           "source": "NASA",
-          "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-          "title_zh": "NASA 推出基础模型以支持医学研究"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
+          "title_zh": "APOD：2026 年 12 月 2 日——Abell 35 的奇案"
         },
         {
-          "title": "Robert Pattinson is the new James Bond, and we think it's high time that 007 went back to space with a 'Moonraker' reboot",
+          "title": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today",
           "source": "Space.com",
-          "url": "https://www.space.com/entertainment/space-movies-shows/robert-pattinson-is-the-new-james-bond-and-we-think-its-high-time-that-007-went-back-to-space-with-a-moonraker-reboot",
-          "title_zh": "罗伯特·帕丁森是新的詹姆斯·邦德，我们认为现在是 007 通过重启《太空城》重返太空的时候了"
+          "url": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today",
+          "title_zh": "观看直播：欧洲今天推出盖亚太空望远镜最大的“宇宙数据金矿"
         },
         {
           "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
@@ -79,10 +79,10 @@
           "title_zh": "德国伊萨尔航空航天公司宣布可重复使用重型火箭的计划"
         },
         {
-          "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
+          "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
           "source": "SpaceNews",
-          "url": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
-          "title_zh": "买家在手机上看到的内容：对航天工业参展商和会员列表中 2,593 家公司网站的研究"
+          "url": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
+          "title_zh": "Tyvak International 继在轨成功进行 5G 演示后完成 LIDE 任务"
         },
         {
           "title": "A 30-Year Movie of Tycho's Supernova's Expanding Blast Wave",
@@ -91,16 +91,16 @@
           "title_zh": "第谷超新星爆炸冲击波的 30 年电影"
         },
         {
-          "title": "What’s Up: December 2026 Skywatching Tips from NASA",
+          "title": "Shades of Autumn and Winter in Japan",
           "source": "NASA",
-          "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
-          "title_zh": "最新动态：2026 年 12 月 NASA 的天空观测提示"
+          "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
+          "title_zh": "日本秋冬的色彩"
         },
         {
-          "title": "The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites",
+          "title": "Robert Pattinson is the new James Bond, and we think it's high time that 007 went back to space with a 'Moonraker' reboot",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
-          "title_zh": "Starmind 的核心：NVIDIA 宣布为 SpaceX AI 卫星推出新的计算平台"
+          "url": "https://www.space.com/entertainment/space-movies-shows/robert-pattinson-is-the-new-james-bond-and-we-think-its-high-time-that-007-went-back-to-space-with-a-moonraker-reboot",
+          "title_zh": "罗伯特·帕丁森是新的詹姆斯·邦德，我们认为现在是 007 通过重启《太空城》重返太空的时候了"
         },
         {
           "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
