@@ -1,65 +1,185 @@
 {
-  "updated_at": "2026-12-03T20:57:44+08:00",
+  "updated_at": "2026-12-04T09:33:59+08:00",
   "days": [
+    {
+      "date": "2026-12-04",
+      "items": [
+        {
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "黄仁勋在参议院听证会上称人工智能芯片被走私到中国"
+        },
+        {
+          "title": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
+          "title_zh": "来自巴林的问候，随着帝国的兴衰，巴林的古老堡垒屹立不倒"
+        },
+        {
+          "title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168924",
+          "title_zh": "安理会直播：保护陷入交火的海员"
+        },
+        {
+          "title": "Carney abandons 2030 climate target as his major projects bill advances",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "随着主要项目法案的推进，卡尼放弃了 2030 年气候目标"
+        },
+        {
+          "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
+          "title_zh": "印度议会扩张因不公正划分选区而受到审查，莫迪获益"
+        },
+        {
+          "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168923",
+          "title_zh": "联合国谴责无人机袭击苏丹人道主义宾馆"
+        },
+        {
+          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "俄罗斯袭击购物中心，致命袭击浪潮在基辅造成混乱"
+        },
+        {
+          "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
+          "title_zh": "斯科特斯对枪案持怀疑态度。而且，诺兰·威尔斯的父母讨论了寻求答案的斗争"
+        },
+        {
+          "title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168922",
+          "title_zh": "联合国警告称，有记录以来最强的厄尔尼诺现象将气温推向未知领域"
+        }
+      ],
+      "space_items": [
+        {
+          "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+          "title_zh": "NASA 载人航天负责人 Lori Glaze 将于 19 年后退休"
+        },
+        {
+          "title": "Tiny tardigrades could survive on Mars for 1,000 years, scientists say",
+          "source": "Space.com",
+          "url": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say",
+          "title_zh": "科学家称，微小的缓步动物可以在火星上生存1000年"
+        },
+        {
+          "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
+          "title_zh": "德国伊萨尔航空航天公司宣布可重复使用重型火箭的计划"
+        },
+        {
+          "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
+          "title_zh": "Cimarron 选择 AdaCore 的 SPARK Pro 作为 AURORA 弹性空间中间件"
+        },
+        {
+          "title": "Long Live the Water Bears, Maybe!",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/long-live-the-water-bears-maybe",
+          "title_zh": "也许水熊万岁！"
+        },
+        {
+          "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
+          "title_zh": "像素和地块 – 利用 Landsat 管理新墨西哥州的水资源"
+        },
+        {
+          "title": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth",
+          "source": "Space.com",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026",
+          "title_zh": "在太空的这一天！ 2014 年 12 月 3 日：日本发射隼鸟 2 号以获取小行星龙宫样本并将其带回地球"
+        },
+        {
+          "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
+          "title_zh": "NASA 和 SpaceX 向国际空间站发射诺斯罗普·格鲁门天鹅座飞船"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "items": [
         {
           "title": "Tech companies issue urgent call for advanced security over AI threat",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+          "title_zh": "科技公司紧急呼吁针对人工智能威胁采取先进的安全措施"
         },
         {
           "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells"
+          "url": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
+          "title_zh": "斯科特斯对枪案持怀疑态度。而且，诺兰·威尔斯的父母讨论了寻求答案的斗争"
         },
         {
           "title": "Record-breaking El Niño pushes global temperatures to new heights",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "破纪录的厄尔尼诺现象将全球气温推向新高"
         },
         {
           "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries"
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
+          "title_zh": "马可·鲁比奥表示，俄罗斯和乌克兰的战争可能蔓延到其他国家"
         },
         {
           "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "俄罗斯袭击购物中心，致命袭击浪潮在基辅造成混乱"
         },
         {
           "title": "'Crazy' November record heat hit levels not expected until the 2030s",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat"
+          "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+          "title_zh": "11 月“疯狂”高温创纪录，预计要到 2030 年代才会达到这一水平"
         },
         {
           "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "立法者称，涉嫌中国间谍的爱丽丝黄向黄仁勋寻求英伟达的工作"
         },
         {
           "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship"
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship",
+          "title_zh": "古巴人勇敢出海从沉没的货船上搜寻货物"
         },
         {
           "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "我的七个亲戚秘密乘船从塞内加尔前往欧洲，他们都死了"
         }
       ],
       "space_items": [
         {
           "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
           "source": "NASA",
-          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/"
+          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+          "title_zh": "好奇心博客，Sols 5084–5090：充满伟大科学的感恩节计划"
         },
         {
           "title": "NASA's Europa Clipper slingshots around Earth today on its way to the Jupiter system",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system"
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system",
+          "title_zh": "美国宇航局的欧罗巴快艇今天在前往木星系统的途中绕地球弹弓"
         },
         {
           "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
@@ -82,7 +202,8 @@
         {
           "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
           "source": "NASA",
-          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/"
+          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
+          "title_zh": "好奇心博客，Sols 5077-5083：调查各层"
         },
         {
           "title": "Apple TV's 'Fraggle Rock: A Holiday Gift' has the Fraggles exploring NASA's Kennedy Space Center (video)",
