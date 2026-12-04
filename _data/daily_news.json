@@ -1,6 +1,115 @@
 {
-  "updated_at": "2026-12-04T13:49:34+08:00",
+  "updated_at": "2026-12-05T03:29:26+08:00",
   "days": [
+    {
+      "date": "2026-12-05",
+      "items": [
+        {
+          "title": "Five killed in explosion at Russian nuclear centre, officials say",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "官员称俄罗斯核中心爆炸造成五人死亡"
+        },
+        {
+          "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+          "title_zh": "飞机在哈瓦那上空投放传单呼吁古巴举行自由选举"
+        },
+        {
+          "title": "Gaza: Suspected meningitis cases quadruple",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168934",
+          "title_zh": "加沙：疑似脑膜炎病例增加四倍"
+        },
+        {
+          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+          "title_zh": "英伟达首席执行官在国会接受质询后第二天，特朗普为黄仁勋辩护"
+        },
+        {
+          "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+          "title_zh": "莫斯科要求释放一名被 ICE 拘留的俄罗斯电视记者"
+        },
+        {
+          "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168932",
+          "title_zh": "索马里：厄尔尼诺洪水加剧健康危机，霍乱疑似病例激增"
+        },
+        {
+          "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "前特朗普顾问约翰博尔顿因处理机密材料不当而入狱"
+        },
+        {
+          "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+          "title_zh": "参议员范霍伦谈英伟达丑闻：“霍华德·卢特尼克正处于这起事件的中心"
+        },
+        {
+          "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168931",
+          "title_zh": "利比亚维权人士和其他四名“杰出人士”获得南森难民奖"
+        }
+      ],
+      "space_items": [
+        {
+          "title": "Artemis III Crew Inspects Orion",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+          "title_zh": "阿耳忒弥斯三号船员检查猎户座"
+        },
+        {
+          "title": "The crescent moon forms a cosmic triangle with Venus and the bright star Spica before dawn on Dec. 5",
+          "source": "Space.com",
+          "url": "https://www.space.com/stargazing/the-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-bright-star-spica-before-dawn-on-dec-5",
+          "title_zh": "12月5日黎明前，新月与金星和明亮的角宿一形成宇宙三角形"
+        },
+        {
+          "title": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
+          "title_zh": "SpaceX 猎鹰 9 号火箭将从卡纳维拉尔角发射加拿大雷达成像卫星"
+        },
+        {
+          "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
+          "title_zh": "Cimarron 选择 AdaCore 的 SPARK Pro 作为 AURORA 弹性空间中间件"
+        },
+        {
+          "title": "Gaia's Newest Data Release Cements Its Status As A \"Discovery Machine\"",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/gaias-newest-data-release-cements-its-status-as-a-discovery-machine",
+          "title_zh": "盖亚最新数据发布巩固了其“发现机器”的地位"
+        },
+        {
+          "title": "NASA, Italy to Provide Update on Moon Base Plans",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+          "title_zh": "美国宇航局和意大利将提供月球基地计划的最新信息"
+        },
+        {
+          "title": "A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs",
+          "source": "Space.com",
+          "url": "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs",
+          "title_zh": "被盗的美国宇航局月球车车轮最终在 Facebook 上出售，并给一名承包商戴上手铐"
+        },
+        {
+          "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
+          "title_zh": "德国伊萨尔航空航天公司宣布可重复使用重型火箭的计划"
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "items": [
