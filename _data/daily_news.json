@@ -1,6 +1,115 @@
 {
-  "updated_at": "2026-12-05T22:08:48+08:00",
+  "updated_at": "2026-12-06T02:59:34+08:00",
   "days": [
+    {
+      "date": "2026-12-06",
+      "items": [
+        {
+          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "武装分子袭击巴基斯坦矿井，八人中三人丧生"
+        },
+        {
+          "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+          "title_zh": "津巴布韦作家赢得了著名的文学奖，然后是人工智能指控"
+        },
+        {
+          "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168936",
+          "title_zh": "我们缺乏规模”：联合国粮食机构寻求近 30 亿美元帮助 8000 万人生产自己的食物"
+        },
+        {
+          "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "从“信号门”到白宫新闻秘书：特朗普的新发言人迈克·沃尔兹是谁？"
+        },
+        {
+          "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+          "title_zh": "巴基斯坦官员称俾路支省矿营袭击造成5人死亡，多人被扣为人质"
+        },
+        {
+          "title": "Gaza: Suspected meningitis cases quadruple",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168934",
+          "title_zh": "加沙：疑似脑膜炎病例增加四倍"
+        },
+        {
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "美军战斗机在霍尔木兹海峡被击落 飞行员获救"
+        },
+        {
+          "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+          "title_zh": "飞机在哈瓦那上空投放传单呼吁古巴举行自由选举"
+        },
+        {
+          "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168932",
+          "title_zh": "索马里：厄尔尼诺洪水加剧健康危机，霍乱疑似病例激增"
+        }
+      ],
+      "space_items": [
+        {
+          "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+          "title_zh": "APOD：2026 年 12 月 5 日——MESSENGER 的第一天"
+        },
+        {
+          "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
+          "source": "Space.com",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
+          "title_zh": "在太空的这一天！ 2014 年 12 月 5 日：美国宇航局猎户座月球飞船进行第一次无人试飞"
+        },
+        {
+          "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+          "title_zh": "现场报道：SpaceX 将为 NRO 发射情报收集卫星"
+        },
+        {
+          "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
+          "title_zh": "Cimarron 选择 AdaCore 的 SPARK Pro 作为 AURORA 弹性空间中间件"
+        },
+        {
+          "title": "Can The Milky Way's Gravitational Tides Explain The Puzzling Hot Jupiters?",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/can-the-milky-ways-gravitational-tides-explain-the-puzzling-hot-jupiters",
+          "title_zh": "银河系的引力潮汐能解释令人费解的热木星吗？"
+        },
+        {
+          "title": "Sols 5091-5096: The Little Camera That Could",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+          "title_zh": "Sols 5091-5096：可以的小相机"
+        },
+        {
+          "title": "Where do fast radio bursts come from?",
+          "source": "Space.com",
+          "url": "https://www.space.com/astronomy/where-do-fast-radio-bursts-come-from",
+          "title_zh": "快速射电暴从何而来？"
+        },
+        {
+          "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
+          "title_zh": "SpaceX 从卡纳维拉尔角发射加拿大雷达成像卫星"
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "items": [
