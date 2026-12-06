@@ -1,26 +1,39 @@
 {
-  "updated_at": "2026-12-06T16:20:40+08:00",
+  "updated_at": "2026-12-06T22:17:20+08:00",
   "days": [
     {
       "date": "2026-12-06",
       "items": [
         {
-          "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+          "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26"
+        },
+        {
+          "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168940"
+        },
+        {
+          "title": "Hamas military chief killed in overnight Gaza strike",
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
           "title_zh": "以色列国防军称哈马斯军事首长在加沙夜间袭击中丧生"
         },
         {
-          "title": "Young Nigerians going off campus and getting online as social media industry booms",
+          "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
-          "title_zh": "随着社交媒体行业的蓬勃发展，尼日利亚年轻人走出校园上网"
+          "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
         },
         {
-          "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
+          "title": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168936",
-          "title_zh": "我们缺乏规模”：联合国粮食机构寻求近 30 亿美元帮助 8000 万人生产自己的食物"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168938"
         },
         {
           "title": "US military executes Fort Hood attacker by firing squad",
@@ -29,34 +42,15 @@
           "title_zh": "美军行刑队处决胡德堡袭击者"
         },
         {
-          "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+          "title": "Young Nigerians going off campus and getting online as social media industry booms",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
-          "title_zh": "津巴布韦作家赢得了著名的文学奖，然后是人工智能指控"
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+          "title_zh": "随着社交媒体行业的蓬勃发展，尼日利亚年轻人走出校园上网"
         },
         {
-          "title": "Gaza: Suspected meningitis cases quadruple",
+          "title": "‘Paralysed’ Security Council stalls UN chief election",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168934",
-          "title_zh": "加沙：疑似脑膜炎病例增加四倍"
-        },
-        {
-          "title": "Surfer dies in shark attack in eastern Australia",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "澳大利亚东部冲浪者遭鲨鱼袭击身亡"
-        },
-        {
-          "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-          "title_zh": "巴基斯坦官员称俾路支省矿营袭击造成5人死亡，多人被扣为人质"
-        },
-        {
-          "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168932",
-          "title_zh": "索马里：厄尔尼诺洪水加剧健康危机，霍乱疑似病例激增"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168937"
         }
       ],
       "space_items": [
@@ -67,10 +61,9 @@
           "title_zh": "APOD：2026 年 12 月 6 日：帕克：太阳风之声"
         },
         {
-          "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
+          "title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
-          "title_zh": "SpaceX 从加州为美国国家侦察办公室发射机密间谍卫星（照片）"
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026"
         },
         {
           "title": "SpaceX launches intelligence-gathering satellites for the NRO",
@@ -97,10 +90,9 @@
           "title_zh": "APOD：2026 年 12 月 5 日——MESSENGER 的第一天"
         },
         {
-          "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
+          "title": "Do black holes destroy information?",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
-          "title_zh": "在太空的这一天！ 2014 年 12 月 5 日：美国宇航局猎户座月球飞船进行第一次无人试飞"
+          "url": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information"
         },
         {
           "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
