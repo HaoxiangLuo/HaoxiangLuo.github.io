@@ -1,23 +1,135 @@
 {
-  "updated_at": "2026-12-06T22:17:20+08:00",
+  "updated_at": "2026-12-07T02:56:26+08:00",
   "days": [
+    {
+      "date": "2026-12-07",
+      "items": [
+        {
+          "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "人群聚集在邦迪海滩纪念大规模枪击事件周年"
+        },
+        {
+          "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+          "title_zh": "沙特阿拉伯首都一座摩天大楼遭到伊朗支持的胡塞武装袭击"
+        },
+        {
+          "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
+          "title_zh": "印度尼西亚：艾滋病毒治疗覆盖率跃升近 50%"
+        },
+        {
+          "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "民主党参议院领袖查克·舒默不会在 2028 年寻求连任"
+        },
+        {
+          "title": "Israeli strike kills Hamas military chief in Gaza",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+          "title_zh": "以色列空袭杀死加沙哈马斯军事首领"
+        },
+        {
+          "title": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168938",
+          "title_zh": "世界新闻简讯：刚果民主共和国再次出现暴力事件、俄罗斯袭击乌克兰、土壤日巧克力警报"
+        },
+        {
+          "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "纽约人游行纪念在地铁袭击中丧生的移民厨师"
+        },
+        {
+          "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+          "title_zh": "中国交通隧道发生火灾，造成26人死亡"
+        },
+        {
+          "title": "‘Paralysed’ Security Council stalls UN chief election",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
+          "title_zh": "瘫痪”安理会拖延联合国主席选举"
+        }
+      ],
+      "space_items": [
+        {
+          "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+          "title_zh": "APOD：2026 年 12 月 6 日：帕克：太阳风之声"
+        },
+        {
+          "title": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew",
+          "source": "Space.com",
+          "url": "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew",
+          "title_zh": "《星际迷航 6：未被发现的国度》35 岁了：这个冷战寓言对于企业号船员来说是一次合适的送别"
+        },
+        {
+          "title": "SpaceX launches intelligence-gathering satellites for the NRO",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+          "title_zh": "SpaceX 为 NRO 发射情报收集卫星"
+        },
+        {
+          "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
+          "title_zh": "Cimarron 选择 AdaCore 的 SPARK Pro 作为 AURORA 弹性空间中间件"
+        },
+        {
+          "title": "NASA Data Yields New Method for Hunting Hard-to-Find Pulsars",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/nasa-data-yields-new-method-for-hunting-hard-to-find-pulsars",
+          "title_zh": "美国宇航局数据产生了寻找难以发现的脉冲星的新方法"
+        },
+        {
+          "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+          "title_zh": "APOD：2026 年 12 月 5 日——MESSENGER 的第一天"
+        },
+        {
+          "title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
+          "source": "Space.com",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026",
+          "title_zh": "在太空的这一天！ 1998年12月6日：宇航员正式开始建造国际空间站"
+        },
+        {
+          "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
+          "title_zh": "SpaceX 从卡纳维拉尔角发射加拿大雷达成像卫星"
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "items": [
         {
           "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "人群聚集在邦迪海滩纪念大规模枪击事件周年"
         },
         {
           "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26"
+          "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+          "title_zh": "中国交通隧道发生火灾，造成26人死亡"
         },
         {
           "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168940"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
+          "title_zh": "印度尼西亚：艾滋病毒治疗覆盖率跃升近 50%"
         },
         {
           "title": "Hamas military chief killed in overnight Gaza strike",
@@ -28,12 +140,14 @@
         {
           "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
+          "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+          "title_zh": "武装分子杀死 8 人后，加拿大巴里克公司暂停巴基斯坦采矿作业"
         },
         {
           "title": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168938"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168938",
+          "title_zh": "世界新闻简讯：刚果民主共和国再次出现暴力事件、俄罗斯袭击乌克兰、土壤日巧克力警报"
         },
         {
           "title": "US military executes Fort Hood attacker by firing squad",
@@ -50,7 +164,8 @@
         {
           "title": "‘Paralysed’ Security Council stalls UN chief election",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168937"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
+          "title_zh": "瘫痪”安理会拖延联合国主席选举"
         }
       ],
       "space_items": [
@@ -63,7 +178,8 @@
         {
           "title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026"
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026",
+          "title_zh": "在太空的这一天！ 1998年12月6日：宇航员正式开始建造国际空间站"
         },
         {
           "title": "SpaceX launches intelligence-gathering satellites for the NRO",
@@ -92,7 +208,8 @@
         {
           "title": "Do black holes destroy information?",
           "source": "Space.com",
-          "url": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information"
+          "url": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information",
+          "title_zh": "黑洞会破坏信息吗？"
         },
         {
           "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
