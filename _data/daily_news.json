@@ -1,70 +1,60 @@
 {
-  "updated_at": "2026-12-07T02:56:26+08:00",
+  "updated_at": "2026-12-07T17:09:40+08:00",
   "days": [
     {
       "date": "2026-12-07",
       "items": [
         {
-          "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+          "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "人群聚集在邦迪海滩纪念大规模枪击事件周年"
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+          "title": "Israel's Gadi Eisenkot announces formation of government",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-          "title_zh": "沙特阿拉伯首都一座摩天大楼遭到伊朗支持的胡塞武装袭击"
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government"
         },
         {
-          "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+          "title": "Malawi: From surviving child marriage to running a business",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
-          "title_zh": "印度尼西亚：艾滋病毒治疗覆盖率跃升近 50%"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168939"
         },
         {
-          "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+          "title": "Zelensky warns UK that Russia 'hates you'",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "民主党参议院领袖查克·舒默不会在 2028 年寻求连任"
+          "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Israeli strike kills Hamas military chief in Gaza",
+          "title": "Two years after the fall of Assad regime, some Syrian minorities worry for the future",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-          "title_zh": "以色列空袭杀死加沙哈马斯军事首领"
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future"
         },
         {
-          "title": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
+          "title": "When harmony crosses borders",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168938",
-          "title_zh": "世界新闻简讯：刚果民主共和国再次出现暴力事件、俄罗斯袭击乌克兰、土壤日巧克力警报"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168942"
         },
         {
-          "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "纽约人游行纪念在地铁袭击中丧生的移民厨师"
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+          "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
-          "title_zh": "中国交通隧道发生火灾，造成26人死亡"
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
         },
         {
-          "title": "‘Paralysed’ Security Council stalls UN chief election",
+          "title": "Deadly fighting derails Ebola response in DR Congo",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
-          "title_zh": "瘫痪”安理会拖延联合国主席选举"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168941"
         }
       ],
       "space_items": [
         {
-          "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+          "title": "APOD: 2026 December 7 – Deep Andromeda",
           "source": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
-          "title_zh": "APOD：2026 年 12 月 6 日：帕克：太阳风之声"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/"
         },
         {
           "title": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew",
@@ -85,16 +75,14 @@
           "title_zh": "Cimarron 选择 AdaCore 的 SPARK Pro 作为 AURORA 弹性空间中间件"
         },
         {
-          "title": "NASA Data Yields New Method for Hunting Hard-to-Find Pulsars",
+          "title": "The Rise of Astrosociology: The Societal Benefits of Analog Missions",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/nasa-data-yields-new-method-for-hunting-hard-to-find-pulsars",
-          "title_zh": "美国宇航局数据产生了寻找难以发现的脉冲星的新方法"
+          "url": "https://www.universetoday.com/articles/the-rise-of-astrosociology-the-societal-benefits-of-analog-missions"
         },
         {
-          "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+          "title": "A Greener Anatahan",
           "source": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-          "title_zh": "APOD：2026 年 12 月 5 日——MESSENGER 的第一天"
+          "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/"
         },
         {
           "title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
