@@ -1,14 +1,44 @@
 {
-  "updated_at": "2026-12-09T00:28:41+08:00",
+  "updated_at": "2026-12-09T06:07:21+08:00",
   "days": [
     {
       "date": "2026-12-09",
       "items": [
         {
+          "title": "World on borrowed time with AI safety, Microsoft warns",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Syria celebrates two years after Assad's fall",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6054883/syria-celebrates-two-years-after-assads-fall"
+        },
+        {
+          "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168962"
+        },
+        {
           "title": "Far right takes power in German state for first time since World War Two",
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
           "title_zh": "极右翼自第二次世界大战以来首次在德国掌权"
+        },
+        {
+          "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers"
+        },
+        {
+          "title": "Nearly 4 million Syrians return home two years after political transition",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168961"
+        },
+        {
+          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
@@ -17,60 +47,21 @@
           "title_zh": "中国厨师在美国去世引发中国愤怒 亚洲明星悼念"
         },
         {
-          "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
+          "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168957",
-          "title_zh": "乌克兰进入“最致命的冬天”，无人机袭击迫使儿童转入地下"
-        },
-        {
-          "title": "Two years after Assad, optimism gives way to realism in Syria",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "阿萨德执政两年后，叙利亚的乐观主义让位于现实主义"
-        },
-        {
-          "title": "A far-right party will lead a German state for the first time since the Nazi era",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
-          "title_zh": "自纳粹时代以来，极右翼政党将首次领导德国国家"
-        },
-        {
-          "title": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168955",
-          "title_zh": "世界新闻简讯：首届联合国青年大会堂、安理会通过工具保护战争中的医疗保健，谴责巴基斯坦的恐怖袭击"
-        },
-        {
-          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "如果美国政府关门，五角大楼准备从欧洲撤军并停止对乌克兰的援助"
-        },
-        {
-          "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
-          "title_zh": "最高法院审议选民登记案。特朗普将利用 TikTok 解决方案"
-        },
-        {
-          "title": "Aiming Higher initiative increases education opportunities for young refugees",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168954",
-          "title_zh": "瞄准更高”倡议增加了年轻难民的教育机会"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168959"
         }
       ],
       "space_items": [
         {
-          "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+          "title": "NASA Selects First Vendors for Space Weather Constellation",
           "source": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
-          "title_zh": "APOD：2026 年 12 月 8 日——罗马太空望远镜拍摄的船底座星云复合体"
+          "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/"
         },
         {
-          "title": "NASA's Roman Space Telescope takes a stunning look at 'cosmic bubble gum' | Space photo of the day for Dec. 8, 2026",
+          "title": "American satellites capture interior of China's mysterious Shenlong space plane (photos)",
           "source": "Space.com",
-          "url": "https://www.space.com/astronomy/nasas-roman-space-telescope-takes-a-stunning-look-at-cosmic-bubble-gum-space-photo-of-the-day-for-dec-8-2026",
-          "title_zh": "美国宇航局罗马太空望远镜对“宇宙泡泡糖”进行了惊人的观察| 2026 年 12 月 8 日当天的太空照片"
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos"
         },
         {
           "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
@@ -85,22 +76,19 @@
           "title_zh": "Craft Prospect 构建智能、安全、空间的基础"
         },
         {
-          "title": "A Nuclear-Powered Starship Mission Could Bring Back Pieces of Enceladus in Under 20 Years",
+          "title": "Chinese Researchers Develop a Mathematical Model for Estimating the Age of Lunar Craters",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/a-nuclear-powered-starship-mission-could-bring-back-pieces-of-enceladus-in-under-20-years",
-          "title_zh": "核动力星际飞船任务可在 20 年内带回土卫二碎片"
+          "url": "https://www.universetoday.com/articles/chinese-researchers-develop-a-mathematical-model-for-estimating-the-age-of-lunar-craters"
         },
         {
-          "title": "Flooding Along the Saint Johns River",
+          "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
           "source": "NASA",
-          "url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
-          "title_zh": "圣约翰河沿岸洪水泛滥"
+          "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/"
         },
         {
-          "title": "Future NASA missions face safety and success risks after Goddard cuts, report says",
+          "title": "Ripples in spacetime from black hole collisions fail to reveal the secrets of event horizons",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/future-nasa-missions-face-safety-and-success-risks-after-goddard-cuts-report-says",
-          "title_zh": "报告称，戈达德削减后，美国宇航局未来的任务面临安全和成功风险"
+          "url": "https://www.space.com/astronomy/black-holes/ripples-in-spacetime-from-black-hole-collisions-fail-to-reveal-the-secrets-of-event-horizons"
         },
         {
           "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
