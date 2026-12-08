@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T00:48:18+08:00",
+  "updated_at": "2026-12-08T08:05:50+08:00",
   "days": [
     {
       "date": "2026-12-08",
@@ -11,16 +11,14 @@
           "title_zh": "艾森科特在投票前就扩大联盟进行谈判，投票将取代内塔尼亚胡担任以色列总理"
         },
         {
-          "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+          "title": "A Palestinian journalist started an online TV show with Gaza's children",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
-          "title_zh": "德国极右翼选择党准备管理其第一个州，阻力正在增加"
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6034586/a-palestinian-journalist-started-an-online-tv-show-with-gazas-children"
         },
         {
-          "title": "Security Council Live: Myanmar crisis in the spotlight",
+          "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168947",
-          "title_zh": "安理会直播：缅甸危机成为焦点"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168951"
         },
         {
           "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
@@ -29,54 +27,48 @@
           "title_zh": "艾森科特的计划可能会让他成为以色列下一任总理——但这是一场赌博"
         },
         {
+          "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+          "title_zh": "德国极右翼选择党准备管理其第一个州，阻力正在增加"
+        },
+        {
+          "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168949"
+        },
+        {
+          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
           "source": "NPR World",
           "url": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
           "title_zh": "尽管存在安全担忧，马来西亚仍驱逐了包括儿童在内的 1,450 名缅甸国民"
         },
         {
-          "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
+          "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168946",
-          "title_zh": "黎巴嫩：冲突两年后，流离失所家庭的返回并不意味着康复"
-        },
-        {
-          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "美国军方称，霍尔木兹附近的战斗机被击落是“友军误伤”事件"
-        },
-        {
-          "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
-          "title_zh": "加迪·艾森科特将成为以色列新总理。而且，查克·舒默不会寻求连任"
-        },
-        {
-          "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168945",
-          "title_zh": "刚果民主共和国：联合国委员会呼吁在新的暴力事件中采取紧急行动保护平民"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168950"
         }
       ],
       "space_items": [
         {
-          "title": "NASA Heliophysics Prize",
+          "title": "NASA’s Roman Space Telescope First Images Revealed",
           "source": "NASA",
-          "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/",
-          "title_zh": "美国宇航局太阳物理学奖"
+          "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/"
         },
         {
-          "title": "SpaceX launches 32 internet satellites to orbit — but they aren't Starlinks (video)",
+          "title": "How to watch 'Klara and the Sun' online — stream the Kazuo Ishiguro adaptation from anywhere",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-eutelsat-oneweb-internet-satellites-vandenberg",
-          "title_zh": "SpaceX 向轨道发射 32 颗互联网卫星 — 但它们不是 Starlinks（视频）"
+          "url": "https://www.space.com/entertainment/space-movies-shows/watch-klara-and-the-sun-online-stream-the-kazuo-ishiguro-adaptation-from-anywhere"
         },
         {
-          "title": "Live coverage: SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+          "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
-          "title_zh": "现场报道：SpaceX 猎鹰 9 号发射为卫星互联网竞争对手欧洲通信卫星公司 (Eutelsat) 启动星座更新"
+          "url": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/"
         },
         {
           "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
@@ -85,28 +77,25 @@
           "title_zh": "Cimarron 选择 AdaCore 的 SPARK Pro 作为 AURORA 弹性空间中间件"
         },
         {
-          "title": "The Rise of Astrosociology: The Societal Benefits of Analog Missions",
+          "title": "Nancy Grace Roman's First Images: Surprises and Discoveries Everywhere",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/the-rise-of-astrosociology-the-societal-benefits-of-analog-missions",
-          "title_zh": "天体社会学的兴起：模拟任务的社会效益"
+          "url": "https://www.universetoday.com/articles/nancy-grace-romans-first-images-surprises-and-discoveries-everywhere"
         },
         {
-          "title": "APOD: 2026 December 7 – Deep Andromeda",
+          "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
           "source": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
-          "title_zh": "APOD：2026 年 12 月 7 日——仙女座深处"
+          "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
         },
         {
-          "title": "Russian cargo spacecraft spotted over Africa on its way to the ISS | Space photo of the day for Dec. 7, 2026",
+          "title": "On this day in space! Dec. 7, 1972: NASA launches Apollo 17 astronauts on the last crewed flight to the moon of the 20th century",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/international-space-station/russian-cargo-spacecraft-spotted-over-africa-on-its-way-to-the-iss-space-photo-of-the-day-for-dec-7-2026",
-          "title_zh": "俄罗斯货运飞船在前往国际空间站的途中在非洲上空被发现2026 年 12 月 7 日当天的太空照片"
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-7-2026"
         },
         {
-          "title": "SpaceX launches intelligence-gathering satellites for the NRO",
+          "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
-          "title_zh": "SpaceX 为 NRO 发射情报收集卫星"
+          "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+          "title_zh": "现场报道：SpaceX 猎鹰 9 号发射为卫星互联网竞争对手欧洲通信卫星公司 (Eutelsat) 启动星座更新"
         }
       ]
     },
