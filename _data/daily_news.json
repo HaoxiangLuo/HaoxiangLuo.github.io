@@ -1,18 +1,33 @@
 {
-  "updated_at": "2026-12-09T06:07:21+08:00",
+  "updated_at": "2026-12-09T20:06:38+08:00",
   "days": [
     {
       "date": "2026-12-09",
       "items": [
         {
-          "title": "World on borrowed time with AI safety, Microsoft warns",
+          "title": "Iran in public shutdown over flu outbreak and gas shortages",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Syria celebrates two years after Assad's fall",
+          "title": "Syrians celebrate the anniversary of the fall of a dictator",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/08/nx-s1-6054883/syria-celebrates-two-years-after-assads-fall"
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary"
+        },
+        {
+          "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168963"
+        },
+        {
+          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
         },
         {
           "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
@@ -20,48 +35,31 @@
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168962"
         },
         {
-          "title": "Far right takes power in German state for first time since World War Two",
+          "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "极右翼自第二次世界大战以来首次在德国掌权"
+          "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+          "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers"
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome"
         },
         {
           "title": "Nearly 4 million Syrians return home two years after political transition",
           "source": "UN News",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1168961"
-        },
-        {
-          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
-          "title_zh": "中国厨师在美国去世引发中国愤怒 亚洲明星悼念"
-        },
-        {
-          "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168959"
         }
       ],
       "space_items": [
         {
-          "title": "NASA Selects First Vendors for Space Weather Constellation",
+          "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
           "source": "NASA",
-          "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/"
         },
         {
-          "title": "American satellites capture interior of China's mysterious Shenlong space plane (photos)",
+          "title": "On this day space! Dec. 8, 1990: NASA's Galileo probe to Jupiter flies by Earth (for the 1st time!) before heading on to the outer solar system",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos"
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-8-2026"
         },
         {
           "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
@@ -76,19 +74,19 @@
           "title_zh": "Craft Prospect 构建智能、安全、空间的基础"
         },
         {
-          "title": "Chinese Researchers Develop a Mathematical Model for Estimating the Age of Lunar Craters",
+          "title": "Shenzhou-23 Crew Returns Safely to Earth",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/chinese-researchers-develop-a-mathematical-model-for-estimating-the-age-of-lunar-craters"
+          "url": "https://www.universetoday.com/articles/shenzhou-23-crew-returns-safely-to-earth"
         },
         {
-          "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+          "title": "Hunting for Hidden Fires in the Amazon",
           "source": "NASA",
-          "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/"
+          "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/"
         },
         {
-          "title": "Ripples in spacetime from black hole collisions fail to reveal the secrets of event horizons",
+          "title": "American satellites capture interior of China's mysterious Shenlong space plane (photos)",
           "source": "Space.com",
-          "url": "https://www.space.com/astronomy/black-holes/ripples-in-spacetime-from-black-hole-collisions-fail-to-reveal-the-secrets-of-event-horizons"
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos"
         },
         {
           "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
