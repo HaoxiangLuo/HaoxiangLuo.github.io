@@ -1,65 +1,185 @@
 {
-  "updated_at": "2026-12-09T20:06:38+08:00",
+  "updated_at": "2026-12-10T02:46:40+08:00",
   "days": [
+    {
+      "date": "2026-12-10",
+      "items": [
+        {
+          "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "以色列艾森科特与极端正统党达成协议，在投票前扩大联盟"
+        },
+        {
+          "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+          "title_zh": "最高法院将权衡第三国驱逐政策。并且，首席执行官被指控帮助 Megaspeed"
+        },
+        {
+          "title": "UN rights chief warns of worsening conflicts, shrinking freedoms",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168967",
+          "title_zh": "联合国人权事务高级专员警告冲突加剧、自由减少"
+        },
+        {
+          "title": "Iran in public shutdown over flu outbreak and gas shortages",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "伊朗因流感爆发和天然气短缺而关闭"
+        },
+        {
+          "title": "Syrians celebrate the anniversary of the fall of a dictator",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
+          "title_zh": "叙利亚人庆祝独裁者倒台周年纪念日"
+        },
+        {
+          "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168966",
+          "title_zh": "安理会直播：刚果民主共和国的持续战斗影响了埃博拉应对工作"
+        },
+        {
+          "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "戴安娜王妃标志性的“复仇礼服”在纽约拍卖会上以 580 万美元的价格售出"
+        },
+        {
+          "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+          "title_zh": "伊朗支持的胡塞武装袭击沙特首都的摩天大楼"
+        },
+        {
+          "title": "Malaria efforts have saved 15 million lives since 2000 – but progress is slowing",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168965",
+          "title_zh": "自 2000 年以来，防治疟疾的努力已挽救了 1500 万人的生命，但进展正在放缓"
+        }
+      ],
+      "space_items": [
+        {
+          "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
+          "title_zh": "NASA 任务通过就业和新技术造福美国经济"
+        },
+        {
+          "title": "'Magic: The Gathering' and 'Star Wars' will unite for an epic trading card crossover in 2027 (video)",
+          "source": "Space.com",
+          "url": "https://www.space.com/entertainment/magic-the-gathering-and-star-wars-will-unite-for-an-epic-trading-card-crossover-in-2027-video",
+          "title_zh": "《万智牌》和《星球大战》将于 2027 年联手打造史诗般的集换式卡牌联动（视频）"
+        },
+        {
+          "title": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/",
+          "title_zh": "加州非营利组织 BioAstra 在 Starlab 空间站上预留宇航员席位"
+        },
+        {
+          "title": "Finding the gaps in space situational awareness",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
+          "title_zh": "寻找空间态势感知的差距"
+        },
+        {
+          "title": "Rogue Moons: The Next Frontier of Habitability?",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/rogue-moons-the-next-frontier-of-habitability",
+          "title_zh": "流氓卫星：宜居性的下一个前沿？"
+        },
+        {
+          "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
+          "title_zh": "美国宇航局的欧罗巴快艇在前往木星冰冷卫星的途中拍摄地球图像"
+        },
+        {
+          "title": "Watch live: BepiColombo's 2 orbiters to separate at Mercury today",
+          "source": "Space.com",
+          "url": "https://www.space.com/space-exploration/missions/watch-live-bepicolombos-2-orbiters-to-separate-at-mercury-today",
+          "title_zh": "观看直播：BepiColombo 的 2 颗轨道飞行器今天在水星分离"
+        },
+        {
+          "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
+          "title_zh": "美国宇航局罗马望远镜的第一张图像捕捉到了前所未有的宇宙细节"
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "items": [
         {
           "title": "Iran in public shutdown over flu outbreak and gas shortages",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "伊朗因流感爆发和天然气短缺而关闭"
         },
         {
           "title": "Syrians celebrate the anniversary of the fall of a dictator",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary"
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
+          "title_zh": "叙利亚人庆祝独裁者倒台周年纪念日"
         },
         {
           "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168963"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168963",
+          "title_zh": "索马里：联合国警告称，人道主义资金锐减，儿童面临生命危险"
         },
         {
           "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "沙特官员称胡塞武装射弹击中利雅得摩天大楼，造成至少13人受伤"
         },
         {
           "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+          "title_zh": "伊朗支持的胡塞武装袭击沙特首都的摩天大楼"
         },
         {
           "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168962"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168962",
+          "title_zh": "联合国机构发出重要援助呼吁，全球危机中基于性别的暴力激增"
         },
         {
           "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "旅游软件公司艾玛迪斯停电后日本全国航班取消"
         },
         {
           "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome"
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
+          "title_zh": "众议院小组称中央情报局干扰了“哈瓦那综合症”的调查结果"
         },
         {
           "title": "Nearly 4 million Syrians return home two years after political transition",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168961"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+          "title_zh": "政治过渡两年后近400万叙利亚人返回家园"
         }
       ],
       "space_items": [
         {
           "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
           "source": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+          "title_zh": "APOD：2026 年 12 月 9 日——盖亚发现数千颗潜在系外行星"
         },
         {
           "title": "On this day space! Dec. 8, 1990: NASA's Galileo probe to Jupiter flies by Earth (for the 1st time!) before heading on to the outer solar system",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-8-2026"
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-8-2026",
+          "title_zh": "在这一天的空间！ 1990 年 12 月 8 日：美国宇航局的木星伽利略探测器在前往外太阳系之前飞越地球（这是第一次！）"
         },
         {
           "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
@@ -76,17 +196,20 @@
         {
           "title": "Shenzhou-23 Crew Returns Safely to Earth",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/shenzhou-23-crew-returns-safely-to-earth"
+          "url": "https://www.universetoday.com/articles/shenzhou-23-crew-returns-safely-to-earth",
+          "title_zh": "神舟二十三号船员安全返回地球"
         },
         {
           "title": "Hunting for Hidden Fires in the Amazon",
           "source": "NASA",
-          "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/"
+          "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+          "title_zh": "在亚马逊寻找隐藏的火灾"
         },
         {
           "title": "American satellites capture interior of China's mysterious Shenlong space plane (photos)",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos"
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos",
+          "title_zh": "美国卫星捕捉到中国神秘神龙航天飞机内部（图）"
         },
         {
           "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
