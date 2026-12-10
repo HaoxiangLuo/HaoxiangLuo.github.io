@@ -1,6 +1,98 @@
 {
-  "updated_at": "2026-12-10T22:54:38+08:00",
+  "updated_at": "2026-12-11T04:43:06+08:00",
   "days": [
+    {
+      "date": "2026-12-11",
+      "items": [
+        {
+          "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya"
+        },
+        {
+          "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
+        },
+        {
+          "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel"
+        },
+        {
+          "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "What to know about Israel's new government",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government"
+        },
+        {
+          "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "space_items": [
+        {
+          "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/"
+        },
+        {
+          "title": "Is Canon’s mirrorless video camera a stellar choice for astrophotography?",
+          "source": "Space.com",
+          "url": "https://www.space.com/stargazing/skywatching-kit/is-canons-mirrorless-video-camera-a-stellar-choice-for-astrophotography"
+        },
+        {
+          "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/"
+        },
+        {
+          "title": "Space Force targets budget and procurement rules in next phase of reforms",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/"
+        },
+        {
+          "title": "Mars Has A Lot To Teach Us About Exoplanet Habitability",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/mars-has-a-lot-to-teach-us-about-exoplanet-habitability"
+        },
+        {
+          "title": "Replica Spacesuit at Embassy of Italy",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/"
+        },
+        {
+          "title": "James Webb Space Telescope discovers some planets might flare like stars: 'We're seeing a lot of things that we've never seen before'",
+          "source": "Space.com",
+          "url": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-discovers-some-planets-might-flare-like-stars-were-seeing-a-lot-of-things-that-weve-never-seen-before"
+        },
+        {
+          "title": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "items": [
