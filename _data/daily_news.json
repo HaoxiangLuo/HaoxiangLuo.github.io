@@ -1,75 +1,82 @@
 {
-  "updated_at": "2026-12-10T09:09:20+08:00",
+  "updated_at": "2026-12-10T22:54:38+08:00",
   "days": [
     {
       "date": "2026-12-10",
       "items": [
         {
-          "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+          "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "以色列艾森科特与极端正统党达成协议，在投票前扩大联盟"
+          "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "美国证实联邦调查局局长卡什·帕特尔未经宣布访问俄罗斯"
         },
         {
-          "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+          "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
-          "title_zh": "最高法院将权衡第三国驱逐政策。并且，首席执行官被指控帮助 Megaspeed"
+          "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+          "title_zh": "普京在年终新闻发布会上吹嘘俄罗斯在乌克兰和核武库中的地位"
         },
         {
-          "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168971"
-        },
-        {
-          "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+          "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "现实生活中的杜鲁门秀”的主题说电视恶作剧让他感到愤怒和尴尬"
         },
         {
-          "title": "Syrians celebrate the anniversary of the fall of a dictator",
+          "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
-          "title_zh": "叙利亚人庆祝独裁者倒台周年纪念日"
+          "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
+          "title_zh": "共和党领导人在如何为政府提供资金的问题上存在分歧。并且，以色列将宣誓组建新政府"
         },
         {
-          "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168970"
-        },
-        {
-          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+          "title_zh": "社区领袖称，纽约市市长马姆达尼为地铁袭击事件道歉"
         },
         {
-          "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+          "title": "What to know about Israel's new government",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
-          "title_zh": "伊朗支持的胡塞武装袭击沙特首都的摩天大楼"
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
+          "title_zh": "关于以色列新政府需要了解什么"
         },
         {
-          "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168969"
+          "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "新加坡樟宜机场遭黑客攻击 170 万名乘客数据被盗"
+        },
+        {
+          "title": "Napoleon's sword outlived his empire. Now it could fetch millions",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6071489/napoleon-sword-auction-paris",
+          "title_zh": "拿破仑的剑比他的帝国更长寿。现在它可以卖到数百万美元"
+        },
+        {
+          "title": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "中国毕业生花钱找办公室工作，却发现自己被骗了"
         }
       ],
       "space_items": [
         {
-          "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+          "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
           "source": "NASA",
-          "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+          "title_zh": "APOD：2026 年 12 月 10 日 – 前往银河中心罗马"
         },
         {
-          "title": "'Somehow, Dark Helmet has returned!' as 'Spaceballs: The New One' drops 1st tantalizing trailer and poster (video)",
+          "title": "The Geminid meteor shower is a cosmic mystery — and its days may be numbered",
           "source": "Space.com",
-          "url": "https://www.space.com/entertainment/space-movies-shows/somehow-dark-helmet-has-returned-as-spaceballs-the-new-one-drops-1st-tantalizing-trailer-and-poster-video"
+          "url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-is-a-cosmic-mystery-and-its-days-may-be-numbered",
+          "title_zh": "双子座流星雨是一个宇宙之谜——它的日子可能已经屈指可数了"
         },
         {
-          "title": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
+          "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/",
-          "title_zh": "加州非营利组织 BioAstra 在 Starlab 空间站上预留宇航员席位"
+          "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
+          "title_zh": "现场报道：SpaceX 将为国家侦察办公室发射机密有效载荷"
         },
         {
           "title": "Finding the gaps in space situational awareness",
@@ -78,25 +85,28 @@
           "title_zh": "寻找空间态势感知的差距"
         },
         {
-          "title": "Nearby Galaxies Present New Challenges for Dark Matter",
+          "title": "Enigmatic Planetary Nebulae Remain Key To Milky Way’s Chemical Enrichment",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/nearby-galaxies-present-new-challenges-for-dark-matter"
+          "url": "https://www.universetoday.com/articles/enigmatic-planetary-nebulae-remain-key-to-milky-ways-chemical-enrichment",
+          "title_zh": "神秘的行星状星云仍然是银河系化学富集的关键"
         },
         {
-          "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+          "title": "A Wet Turnaround for the Four Corners",
           "source": "NASA",
-          "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/"
+          "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+          "title_zh": "四个角的湿转"
         },
         {
-          "title": "On this day in space! Dec. 9, 2006: Christer Fuglesang, the 1st Swedish astronaut in space, launches to the International Space Station on a NASA shuttle",
+          "title": "Claude AI discovered a possible dwarf planet hiding in public data in just 5 hours",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-9-2026"
+          "url": "https://www.space.com/astronomy/dwarf-planets/claude-ai-discovered-a-possible-dwarf-planet-hiding-in-public-data-in-just-5-hours",
+          "title_zh": "Claude AI 在短短 5 小时内发现了一颗可能隐藏在公共数据中的矮行星"
         },
         {
-          "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
+          "title": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
-          "title_zh": "美国宇航局罗马望远镜的第一张图像捕捉到了前所未有的宇宙细节"
+          "url": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/",
+          "title_zh": "加州非营利组织 BioAstra 在 Starlab 空间站上预留宇航员席位"
         }
       ]
     },
