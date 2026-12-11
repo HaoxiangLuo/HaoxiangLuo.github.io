@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-11T04:43:06+08:00",
+  "updated_at": "2026-12-11T11:57:09+08:00",
   "days": [
     {
       "date": "2026-12-11",
       "items": [
         {
-          "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+          "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
@@ -15,9 +15,14 @@
           "url": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya"
         },
         {
-          "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+          "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168983"
+        },
+        {
+          "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
@@ -25,9 +30,14 @@
           "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
         },
         {
-          "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+          "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168982"
+        },
+        {
+          "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
@@ -35,36 +45,26 @@
           "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel"
         },
         {
-          "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "What to know about Israel's new government",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government"
-        },
-        {
-          "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss"
+          "title": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168981"
         }
       ],
       "space_items": [
         {
-          "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+          "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
           "source": "NASA",
-          "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/"
+          "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/"
         },
         {
-          "title": "Is Canon’s mirrorless video camera a stellar choice for astrophotography?",
+          "title": "'Spaceballs: The New One': 20 movie references and callbacks we spotted in the hilarious new trailer",
           "source": "Space.com",
-          "url": "https://www.space.com/stargazing/skywatching-kit/is-canons-mirrorless-video-camera-a-stellar-choice-for-astrophotography"
+          "url": "https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-20-movie-references-and-callbacks-we-spotted-in-the-hilarious-new-trailer"
         },
         {
-          "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
+          "title": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/"
+          "url": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/"
         },
         {
           "title": "Space Force targets budget and procurement rules in next phase of reforms",
@@ -72,24 +72,24 @@
           "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/"
         },
         {
-          "title": "Mars Has A Lot To Teach Us About Exoplanet Habitability",
+          "title": "NASA Awards Contract for the Moon Base's Transportation System",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/mars-has-a-lot-to-teach-us-about-exoplanet-habitability"
+          "url": "https://www.universetoday.com/articles/nasa-awards-contract-for-the-moon-bases-transportation-system"
         },
         {
-          "title": "Replica Spacesuit at Embassy of Italy",
+          "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
           "source": "NASA",
-          "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/"
+          "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/"
         },
         {
-          "title": "James Webb Space Telescope discovers some planets might flare like stars: 'We're seeing a lot of things that we've never seen before'",
+          "title": "The mystery of a distant 'dead' galaxy deepens as its cause of death is called into question",
           "source": "Space.com",
-          "url": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-discovers-some-planets-might-flare-like-stars-were-seeing-a-lot-of-things-that-weve-never-seen-before"
+          "url": "https://www.space.com/astronomy/galaxies/the-mystery-of-a-distant-dead-galaxy-deepens-as-its-cause-of-death-is-called-into-question"
         },
         {
-          "title": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
+          "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/"
+          "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/"
         }
       ]
     },
