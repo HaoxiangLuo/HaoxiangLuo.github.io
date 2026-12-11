@@ -1,6 +1,115 @@
 {
-  "updated_at": "2026-12-11T23:55:04+08:00",
+  "updated_at": "2026-12-12T05:50:53+08:00",
   "days": [
+    {
+      "date": "2026-12-12",
+      "items": [
+        {
+          "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "title_zh": "泽伦斯基谴责俄罗斯对公共汽车的“疯狂”袭击，乌克兰袭击造成29人死亡"
+        },
+        {
+          "title": "Trump set to meet Xi for the fourth time this year at G20 summit",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6069882/trump-set-to-meet-xi-for-the-fourth-time-this-year-at-g20-summit",
+          "title_zh": "特朗普今年将在G20峰会上第四次会见习近平"
+        },
+        {
+          "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+          "title_zh": "乌克兰：世卫组织在伤亡人数激增之际提供创伤包"
+        },
+        {
+          "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "特朗普祝贺以色列新任总理艾森科特，内塔尼亚胡誓言继续战斗"
+        },
+        {
+          "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
+          "title_zh": "阿布扎比古根海姆博物馆开幕，点亮全球波普艺术"
+        },
+        {
+          "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168983",
+          "title_zh": "这个问题是政治性的”：联合国项目事务厅负责人表示，联合国准备帮助穿越黑海运送重要货物"
+        },
+        {
+          "title": "Eritreans flee to the mountains as military call-up intensifies",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "随着军事征召的加剧，厄立特里亚人逃往山区"
+        },
+        {
+          "title": "Indonesia elects new vice president as authorities probe alleged plot",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+          "title_zh": "印尼选举新副总统，当局调查涉嫌阴谋"
+        },
+        {
+          "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168982",
+          "title_zh": "联合国顾问警告说，随着新风险的出现，预防种族灭绝需要加大投资"
+        }
+      ],
+      "space_items": [
+        {
+          "title": "Historical Wind Tunnel Gallery",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+          "title_zh": "历史风洞画廊"
+        },
+        {
+          "title": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century",
+          "source": "Space.com",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026",
+          "title_zh": "在太空的这一天！ 1972 年 12 月 11 日：美国宇航局阿波罗 17 号宇航员登陆月球，这是 20 世纪最后一次载人登月"
+        },
+        {
+          "title": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/",
+          "title_zh": "亚马逊确保 Relativity 未飞行的 Terran R 火箭至少进行 70 次发射"
+        },
+        {
+          "title": "Space Force targets budget and procurement rules in next phase of reforms",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
+          "title_zh": "天军下一阶段改革的目标是预算和采购规则"
+        },
+        {
+          "title": "The Roman's Detailed View of a Changing Galaxy",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/the-romans-detailed-view-of-a-changing-galaxy",
+          "title_zh": "罗马人对不断变化的银河系的详细观察"
+        },
+        {
+          "title": "Basic Object Motion",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+          "title_zh": "基本物体运动"
+        },
+        {
+          "title": "Too cold for meteors? How to make your camera watch the Geminid meteor shower for you",
+          "source": "Space.com",
+          "url": "https://www.space.com/stargazing/too-cold-for-meteors-how-to-make-your-camera-watch-the-geminid-meteor-shower-for-you",
+          "title_zh": "对于流星来说太冷了？如何让你的相机为你观看双子座流星雨"
+        },
+        {
+          "title": "SpaceX launches classified payload for the National Reconnaissance Office",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
+          "title_zh": "SpaceX 为国家侦察办公室发射机密有效载荷"
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "items": [
