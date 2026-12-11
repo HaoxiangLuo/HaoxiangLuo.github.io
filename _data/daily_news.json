@@ -1,95 +1,112 @@
 {
-  "updated_at": "2026-12-11T11:57:09+08:00",
+  "updated_at": "2026-12-11T23:55:04+08:00",
   "days": [
     {
       "date": "2026-12-11",
       "items": [
         {
-          "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+          "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "title_zh": "汽车炸弹在基辅市中心炸死三名乌克兰高级军事官员"
         },
         {
-          "title": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
+          "title": "Indonesia elects new vice president as authorities probe alleged plot",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya"
+          "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+          "title_zh": "印尼选举新副总统，当局调查涉嫌阴谋"
+        },
+        {
+          "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+          "title_zh": "乌克兰：世卫组织在伤亡人数激增之际提供创伤包"
+        },
+        {
+          "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "特朗普祝贺以色列新任总理艾森科特，内塔尼亚胡誓言继续战斗"
+        },
+        {
+          "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
+          "title_zh": "艾森科特成为以色列新总理。而且，为什么黛安·雷姆想要医生协助死亡"
         },
         {
           "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168983"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168983",
+          "title_zh": "这个问题是政治性的”：联合国项目事务厅负责人表示，联合国准备帮助穿越黑海运送重要货物"
         },
         {
-          "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+          "title": "Eritreans flee to the mountains as military call-up intensifies",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "随着军事征召的加剧，厄立特里亚人逃往山区"
         },
         {
-          "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+          "title": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
+          "url": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya",
+          "title_zh": "来自内罗毕市场的问候，西方废弃的衣服在这里开始了第二次生命"
         },
         {
           "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168982"
-        },
-        {
-          "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel"
-        },
-        {
-          "title": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168981"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168982",
+          "title_zh": "联合国顾问警告说，随着新风险的出现，预防种族灭绝需要加大投资"
         }
       ],
       "space_items": [
         {
-          "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
+          "title": "Hypersonic Missions",
           "source": "NASA",
-          "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/"
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hypersonic-missions/",
+          "title_zh": "高超音速任务"
         },
         {
-          "title": "'Spaceballs: The New One': 20 movie references and callbacks we spotted in the hilarious new trailer",
+          "title": "NASA's Voyager 1 probe phones home from interstellar space after 4 weeks of silence",
           "source": "Space.com",
-          "url": "https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-20-movie-references-and-callbacks-we-spotted-in-the-hilarious-new-trailer"
+          "url": "https://www.space.com/space-exploration/voyager/nasas-voyager-1-probe-phones-home-from-interstellar-space-after-4-weeks-of-silence",
+          "title_zh": "美国国家航空航天局 (NASA) 航海者 1 号探测器在沉寂 4 周后从星际空间打电话回家"
         },
         {
           "title": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/"
+          "url": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/",
+          "title_zh": "亚马逊确保 Relativity 未飞行的 Terran R 火箭至少进行 70 次发射"
         },
         {
           "title": "Space Force targets budget and procurement rules in next phase of reforms",
           "source": "SpaceNews",
-          "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/"
+          "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
+          "title_zh": "天军下一阶段改革的目标是预算和采购规则"
         },
         {
-          "title": "NASA Awards Contract for the Moon Base's Transportation System",
+          "title": "Hello Earth, Goodbye Earth. The Europa Clipper's Parting Shots of Our Planet",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/nasa-awards-contract-for-the-moon-bases-transportation-system"
+          "url": "https://www.universetoday.com/articles/hello-earth-goodbye-earth-the-europa-clippers-parting-shots-of-our-planet",
+          "title_zh": "地球你好，地球再见。欧罗巴快船对我们星球的离别镜头"
         },
         {
-          "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+          "title": "Engine Parameter Interactive",
           "source": "NASA",
-          "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/"
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/engine-parameter-interactive/",
+          "title_zh": "发动机参数互动"
         },
         {
-          "title": "The mystery of a distant 'dead' galaxy deepens as its cause of death is called into question",
+          "title": "This next-gen ‘holographic’ 3D star projector took me on a journey to the far reaches of the universe, my full review",
           "source": "Space.com",
-          "url": "https://www.space.com/astronomy/galaxies/the-mystery-of-a-distant-dead-galaxy-deepens-as-its-cause-of-death-is-called-into-question"
+          "url": "https://www.space.com/stargazing/skywatching-kit/this-next-gen-holographic-3d-star-projector-took-me-on-a-journey-to-the-far-reaches-of-the-universe-my-full-review",
+          "title_zh": "这款下一代“全息”3D 星空投影仪带我踏上了前往宇宙深处的旅程，我的完整评论"
         },
         {
-          "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
+          "title": "SpaceX launches classified payload for the National Reconnaissance Office",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/"
+          "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
+          "title_zh": "SpaceX 为国家侦察办公室发射机密有效载荷"
         }
       ]
     },
