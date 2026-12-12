@@ -1,6 +1,115 @@
 {
-  "updated_at": "2026-12-12T23:10:16+08:00",
+  "updated_at": "2026-12-13T04:32:52+08:00",
   "days": [
+    {
+      "date": "2026-12-13",
+      "items": [
+        {
+          "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "塞尔维亚炸药厂爆炸造成11人死亡、1700多人受伤"
+        },
+        {
+          "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+          "title_zh": "加泰罗尼亚分离主义者普伊格蒙特在自我流放九年后返回西班牙"
+        },
+        {
+          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "这是一场灾难”：瞬间爆炸席卷了塞尔维亚炸药工厂"
+        },
+        {
+          "title": "Will the UN enter the new year without a secretary-general?",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general",
+          "title_zh": "联合国将在没有秘书长的情况下进入新的一年吗？"
+        },
+        {
+          "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "塞尔维亚爆炸幸存者描述，他们在尖叫声和爆炸声中醒来，房屋摇摇欲坠"
+        },
+        {
+          "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
+          "title_zh": "女司机喜欢这些机动三轮车。威廉王子的 Earthshot 奖也是如此"
+        },
+        {
+          "title": "Belgium's prime minister resigns after failed budget negotiations",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "预算谈判失败 比利时总理辞职"
+        },
+        {
+          "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+          "title_zh": "塞尔维亚炸药厂发生巨大爆炸，造成至少 11 人死亡、1,700 多人受伤"
+        },
+        {
+          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "加沙医生拯救在以色列空袭中丧生的母亲产下的婴儿"
+        }
+      ],
+      "space_items": [
+        {
+          "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+          "title_zh": "APOD：2026 年 12 月 12 日——法厄同的巢穴"
+        },
+        {
+          "title": "Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?",
+          "source": "Space.com",
+          "url": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14",
+          "title_zh": "双子座流星雨天气预报：12 月 13 日至 14 日美国各地天空晴朗吗？"
+        },
+        {
+          "title": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/",
+          "title_zh": "亚马逊确保 Relativity 未飞行的 Terran R 火箭至少进行 70 次发射"
+        },
+        {
+          "title": "What comes next for the Space Development Agency",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
+          "title_zh": "太空发展局的下一步是什么"
+        },
+        {
+          "title": "Chinese Probe Collects Sample From Rocky Asteroid — So What's Next?",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next",
+          "title_zh": "中国探测器从岩石小行星收集样本——下一步是什么？"
+        },
+        {
+          "title": "Historical Wind Tunnel Gallery",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+          "title_zh": "历史风洞画廊"
+        },
+        {
+          "title": "On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun",
+          "source": "Space.com",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-12-2026",
+          "title_zh": "在太空的这一天！ 1967 年 12 月 12 日：美国宇航局 (NASA) 准备发射先锋 8 号航天器，执行研究太阳的任务"
+        },
+        {
+          "title": "SpaceX launches classified payload for the National Reconnaissance Office",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
+          "title_zh": "SpaceX 为国家侦察办公室发射机密有效载荷"
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "items": [
