@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T01:02:29+08:00",
+  "updated_at": "2026-12-13T00:02:28+08:00",
   "internships": [
     {
       "date": "2026-12-12",
@@ -44,7 +44,7 @@
           "language": "",
           "posted": "",
           "deadline": "2027-01-03",
-          "days_left": 22,
+          "days_left": 21,
           "open": true,
           "closing": false,
           "urgent": false,
@@ -71,7 +71,75 @@
           ],
           "extended": false,
           "excluded": false,
-          "title_zh": "JPO 风险官 P2 - 肯尼亚内罗毕 - 仅向荷兰国民开放"
+          "title_zh": "JPO 风险官 P2 - 肯尼亚内罗毕 - 仅向荷兰国民开放",
+          "last_seen": "2026-12-13"
+        },
+        {
+          "title": "Communications and Graphic Designer Consultant Nutrition, School Meals and Social Protection",
+          "url": "https://wfp.wd3.myworkdayjobs.com/en-US/job_openings/job/Rome-Italy/Communications-and-Graphic-Designer-Consultant-Nutrition--School-Meals-and-Social-Protection_JR129159",
+          "detail": "WFP · Rome, Italy · Onsite · Apply by 2026-12-31 · 11 months · Stipend not stated",
+          "detail_zh": "世界粮食计划署 · 意大利罗马 · 现场办公 · 截止 2026-12-31 · 11 个月 · 津贴未说明",
+          "source": "WFP",
+          "source_zh": "世界粮食计划署",
+          "org": "wfp",
+          "group": "un",
+          "job_id": "JR129159",
+          "type": "consultancy",
+          "type_label": "Consultancy",
+          "type_zh": "咨询顾问",
+          "areas": [
+            "communication",
+            "media",
+            "research"
+          ],
+          "areas_zh": "传播、传媒、研究",
+          "location": "Rome, Italy",
+          "city": "Rome",
+          "country": "Italy",
+          "region": "Europe",
+          "mode": "onsite",
+          "mode_zh": "现场办公",
+          "department": "",
+          "eligibility": [
+            "master"
+          ],
+          "eligibility_zh": "硕士在读",
+          "phd_ok": false,
+          "duration": "11 months",
+          "stipend": "unknown",
+          "stipend_zh": "津贴未说明",
+          "stipend_amount": "",
+          "language": "",
+          "posted": "",
+          "deadline": "2026-12-31",
+          "days_left": 19,
+          "open": true,
+          "closing": false,
+          "urgent": false,
+          "score90": false,
+          "score80": true,
+          "score70": true,
+          "status": "open",
+          "status_zh": "开放申请",
+          "sort_date": "2026-12-12",
+          "found": "2026-12-12",
+          "score": 86,
+          "tier": "high",
+          "tier_zh": "高度匹配",
+          "tier_en": "Strong match",
+          "reasons": [
+            "The post sits in communication, which matches the profile directly.",
+            "The description covers social media, digital platform, audience.",
+            "It accepts Master's / PhD students."
+          ],
+          "reasons_zh": [
+            "岗位属于传播方向，与申请者背景直接对口。",
+            "岗位职责涉及社交媒体、数字平台、受众。",
+            "明确接受硕士或博士在读学生。"
+          ],
+          "extended": true,
+          "excluded": false,
+          "title_zh": "传播和平面设计师顾问营养、学校膳食和社会保障"
         }
       ]
     },
@@ -147,7 +215,7 @@
           "extended": false,
           "excluded": false,
           "title_zh": "公众意识和外展实习生 (BRS)",
-          "last_seen": "2026-12-12"
+          "last_seen": "2026-12-13"
         },
         {
           "title": "Public Awareness and Outreach Intern (BRS)",
@@ -218,7 +286,7 @@
           "extended": false,
           "excluded": false,
           "title_zh": "公众意识和外展实习生 (BRS)",
-          "last_seen": "2026-12-12"
+          "last_seen": "2026-12-13"
         }
       ]
     },
@@ -294,7 +362,7 @@
           "extended": false,
           "excluded": false,
           "title_zh": "环境署金融倡议（UNEP FI）全球政策支持实习",
-          "last_seen": "2026-12-12"
+          "last_seen": "2026-12-13"
         },
         {
           "title": "Unpaid Internship - Junior Project Intern - Strategic Initiatives, Partnerships and Communications (Geneva, Switzerland)",
@@ -338,7 +406,7 @@
           "language": "",
           "posted": "2026-12-09",
           "deadline": "2027-01-14",
-          "days_left": 33,
+          "days_left": 32,
           "open": true,
           "closing": false,
           "urgent": false,
@@ -436,7 +504,7 @@
           "extended": false,
           "excluded": false,
           "title_zh": "政策与战略实习生（BRS）",
-          "last_seen": "2026-12-12"
+          "last_seen": "2026-12-13"
         },
         {
           "title": "Sustainable Fiscal Policy and Public Finance Intern (Flagship Guide Coordination and Website)",
@@ -506,7 +574,7 @@
           "extended": false,
           "excluded": false,
           "title_zh": "可持续财政政策和公共财政实习生（旗舰指南协调和网站）",
-          "last_seen": "2026-12-12"
+          "last_seen": "2026-12-13"
         },
         {
           "title": "Communications Intern",
@@ -543,7 +611,7 @@
           "language": "",
           "posted": "2026-12-08",
           "deadline": "2026-12-29",
-          "days_left": 17,
+          "days_left": 16,
           "open": true,
           "closing": false,
           "urgent": false,
@@ -645,7 +713,7 @@
           ],
           "extended": false,
           "excluded": false,
-          "last_seen": "2026-12-12",
+          "last_seen": "2026-12-13",
           "title_zh": "人权实习生：传播和媒体关系"
         },
         {
@@ -689,15 +757,15 @@
           "language": "",
           "posted": "",
           "deadline": "2026-12-20",
-          "days_left": 8,
+          "days_left": 7,
           "open": true,
-          "closing": false,
+          "closing": true,
           "urgent": false,
           "score90": false,
           "score80": false,
           "score70": false,
-          "status": "open",
-          "status_zh": "开放申请",
+          "status": "closing",
+          "status_zh": "即将截止",
           "sort_date": "2026-12-08",
           "found": "2026-12-08",
           "score": 65,
@@ -791,7 +859,7 @@
           ],
           "extended": false,
           "excluded": false,
-          "last_seen": "2026-12-12",
+          "last_seen": "2026-12-13",
           "title_zh": "实习生 - 通讯和平面设计"
         },
         {
@@ -862,7 +930,7 @@
           ],
           "extended": false,
           "excluded": false,
-          "last_seen": "2026-12-12",
+          "last_seen": "2026-12-13",
           "title_zh": "实习生 - 通讯和平面设计"
         },
         {
@@ -931,7 +999,7 @@
           ],
           "extended": false,
           "excluded": false,
-          "last_seen": "2026-12-12",
+          "last_seen": "2026-12-13",
           "title_zh": "CTCN 实习后台及通信和社交媒体支持"
         },
         {
@@ -1004,7 +1072,7 @@
           ],
           "extended": false,
           "excluded": false,
-          "last_seen": "2026-12-12",
+          "last_seen": "2026-12-13",
           "title_zh": "科学、技术与创新发展实习生"
         },
         {
@@ -1074,7 +1142,7 @@
           ],
           "extended": false,
           "excluded": false,
-          "last_seen": "2026-12-12",
+          "last_seen": "2026-12-13",
           "title_zh": "多媒体实习生"
         },
         {
@@ -1146,7 +1214,7 @@
           ],
           "extended": false,
           "excluded": false,
-          "last_seen": "2026-12-12",
+          "last_seen": "2026-12-13",
           "title_zh": "贸发会议国际贸易和商品司实习"
         }
       ]
@@ -1223,7 +1291,7 @@
           "extended": false,
           "excluded": false,
           "title_zh": "公共信息实习生",
-          "last_seen": "2026-12-12"
+          "last_seen": "2026-12-13"
         },
         {
           "title": "Public Information Intern: News and social media",
@@ -1294,7 +1362,7 @@
           "extended": false,
           "excluded": false,
           "title_zh": "公共信息实习生：新闻和社交媒体",
-          "last_seen": "2026-12-12"
+          "last_seen": "2026-12-13"
         },
         {
           "title": "Environment and Political Affairs Intern",
@@ -1365,7 +1433,7 @@
           "extended": false,
           "excluded": false,
           "title_zh": "环境与政治事务实习生",
-          "last_seen": "2026-12-12"
+          "last_seen": "2026-12-13"
         }
       ]
     },
@@ -1442,7 +1510,7 @@
           "extended": false,
           "excluded": false,
           "title_zh": "实习生 - 公共信息",
-          "last_seen": "2026-12-12"
+          "last_seen": "2026-12-13"
         },
         {
           "title": "UNEP Finance Initiative (UNEP FI) Data & Digital Internship",
@@ -1512,7 +1580,7 @@
           "extended": false,
           "excluded": false,
           "title_zh": "联合国环境规划署金融倡议（UNEP FI）数据与数字实习",
-          "last_seen": "2026-12-12"
+          "last_seen": "2026-12-13"
         },
         {
           "title": "Policy and Partnership building - intern",
@@ -1582,7 +1650,7 @@
           "extended": false,
           "excluded": false,
           "title_zh": "政策和伙伴关系建设 - 实习生",
-          "last_seen": "2026-12-12"
+          "last_seen": "2026-12-13"
         },
         {
           "title": "Programme & Policy Support Unit Intern",
@@ -1620,10 +1688,10 @@
           "language": "",
           "posted": "2026-12-02",
           "deadline": "2026-12-16",
-          "days_left": 4,
+          "days_left": 3,
           "open": true,
           "closing": true,
-          "urgent": false,
+          "urgent": true,
           "score90": false,
           "score80": false,
           "score70": true,
@@ -1732,7 +1800,7 @@
           "extended": false,
           "excluded": false,
           "title_zh": "特色和特别项目 – 公共信息 – 英语",
-          "last_seen": "2026-12-12"
+          "last_seen": "2026-12-13"
         },
         {
           "title": "[JPO 2027 - Netherlands] Young People and Digital Environments in the Age of Artificial Intelligence (Paris, France)",
@@ -1774,15 +1842,15 @@
           "language": "",
           "posted": "2026-11-30",
           "deadline": "2026-12-20",
-          "days_left": 8,
+          "days_left": 7,
           "open": true,
-          "closing": false,
+          "closing": true,
           "urgent": false,
           "score90": true,
           "score80": true,
           "score70": true,
-          "status": "open",
-          "status_zh": "开放申请",
+          "status": "closing",
+          "status_zh": "即将截止",
           "sort_date": "2026-11-30",
           "found": "2026-12-02",
           "score": 92,
@@ -1871,7 +1939,7 @@
           "extended": false,
           "excluded": false,
           "title_zh": "CMS 实习生（水生物种/海洋保护）",
-          "last_seen": "2026-12-12"
+          "last_seen": "2026-12-13"
         },
         {
           "title": "Legal Intern, General Counsel",
@@ -1942,7 +2010,7 @@
           "language": "",
           "posted": "2026-11-28",
           "deadline": "2027-01-08",
-          "days_left": 27,
+          "days_left": 26,
           "open": true,
           "closing": false,
           "urgent": false,
@@ -2039,7 +2107,7 @@
           "extended": false,
           "excluded": false,
           "title_zh": "外展和传播实习生",
-          "last_seen": "2026-12-12"
+          "last_seen": "2026-12-13"
         }
       ]
     },
@@ -2081,7 +2149,7 @@
           "language": "",
           "posted": "",
           "deadline": "2026-12-03",
-          "days_left": -9,
+          "days_left": -10,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -2178,7 +2246,7 @@
           "extended": false,
           "excluded": false,
           "title_zh": "项目支持实习生 - 海草突破",
-          "last_seen": "2026-12-12"
+          "last_seen": "2026-12-13"
         }
       ]
     },
@@ -2228,7 +2296,7 @@
           "language": "",
           "posted": "2026-11-24",
           "deadline": "2026-12-08",
-          "days_left": -4,
+          "days_left": -5,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -2669,7 +2737,7 @@
           "language": "",
           "posted": "",
           "deadline": "2026-12-07",
-          "days_left": -5,
+          "days_left": -6,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -2774,7 +2842,7 @@
           "extended": false,
           "excluded": false,
           "title_zh": "新闻写作/报道 - 公共信息实习生 - 新闻和内容 - 斯瓦希里语",
-          "last_seen": "2026-12-12"
+          "last_seen": "2026-12-13"
         }
       ]
     },
@@ -2903,7 +2971,7 @@
           "language": "",
           "posted": "2026-11-19",
           "deadline": "2026-11-30",
-          "days_left": -12,
+          "days_left": -13,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -2966,15 +3034,15 @@
           "language": "",
           "posted": "2026-11-19",
           "deadline": "2026-12-20",
-          "days_left": 8,
-          "open": true,
-          "closing": false,
+          "days_left": 7,
+          "open": false,
+          "closing": true,
           "urgent": false,
           "score90": false,
           "score80": false,
           "score70": false,
-          "status": "open",
-          "status_zh": "开放申请",
+          "status": "closed",
+          "status_zh": "已截止",
           "sort_date": "2026-11-19",
           "found": "2026-11-20",
           "score": 69,
@@ -3119,7 +3187,7 @@
           "language": "",
           "posted": "",
           "deadline": "2026-11-30",
-          "days_left": -12,
+          "days_left": -13,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -3223,7 +3291,7 @@
           "language": "",
           "posted": "",
           "deadline": "2026-11-30",
-          "days_left": -12,
+          "days_left": -13,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -3539,7 +3607,7 @@
           ],
           "extended": false,
           "excluded": false,
-          "last_seen": "2026-12-12",
+          "last_seen": "2026-12-13",
           "title_zh": "​实习生 - 公共信息​ - 布拉格"
         },
         {
@@ -3654,14 +3722,14 @@
           "posted": "",
           "deadline": "",
           "days_left": null,
-          "open": true,
+          "open": false,
           "closing": false,
           "urgent": false,
           "score90": true,
           "score80": true,
           "score70": true,
-          "status": "open",
-          "status_zh": "开放申请",
+          "status": "closed",
+          "status_zh": "已截止",
           "sort_date": "2026-11-16",
           "found": "2026-11-16",
           "score": 100,
@@ -3879,7 +3947,7 @@
           "language": "",
           "posted": "",
           "deadline": "2026-11-22",
-          "days_left": -20,
+          "days_left": -21,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -3944,7 +4012,7 @@
           "language": "",
           "posted": "",
           "deadline": "2026-11-18",
-          "days_left": -24,
+          "days_left": -25,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -4008,7 +4076,7 @@
           "language": "",
           "posted": "",
           "deadline": "2026-11-26",
-          "days_left": -16,
+          "days_left": -17,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -4222,7 +4290,7 @@
           "language": "",
           "posted": "",
           "deadline": "2026-11-26",
-          "days_left": -16,
+          "days_left": -17,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -4411,7 +4479,7 @@
           "language": "",
           "posted": "",
           "deadline": "2026-12-09",
-          "days_left": -3,
+          "days_left": -4,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -4484,7 +4552,7 @@
           "language": "",
           "posted": "",
           "deadline": "2026-11-23",
-          "days_left": -19,
+          "days_left": -20,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -4562,14 +4630,14 @@
           "posted": "",
           "deadline": "",
           "days_left": null,
-          "open": true,
+          "open": false,
           "closing": false,
           "urgent": false,
           "score90": true,
           "score80": true,
           "score70": true,
-          "status": "open",
-          "status_zh": "开放申请",
+          "status": "closed",
+          "status_zh": "已截止",
           "sort_date": "2026-11-09",
           "found": "2026-11-09",
           "score": 100,
@@ -5244,7 +5312,7 @@
           "extended": false,
           "excluded": false,
           "title_zh": "实习计划",
-          "last_seen": "2026-12-12"
+          "last_seen": "2026-12-13"
         }
       ]
     },
@@ -5580,7 +5648,7 @@
           "language": "",
           "posted": "",
           "deadline": "2026-11-12",
-          "days_left": -30,
+          "days_left": -31,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -5904,7 +5972,7 @@
           "language": "",
           "posted": "",
           "deadline": "2026-11-10",
-          "days_left": -32,
+          "days_left": -33,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -6196,7 +6264,7 @@
           "language": "Arabic or French",
           "posted": "2026-10-28",
           "deadline": "2026-11-11",
-          "days_left": -31,
+          "days_left": -32,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -6745,7 +6813,7 @@
           "language": "",
           "posted": "",
           "deadline": "2026-11-08",
-          "days_left": -34,
+          "days_left": -35,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -7609,7 +7677,7 @@
           "language": "",
           "posted": "2026-10-20",
           "deadline": "2026-11-17",
-          "days_left": -25,
+          "days_left": -26,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -7677,7 +7745,7 @@
           "language": "",
           "posted": "",
           "deadline": "2026-11-04",
-          "days_left": -38,
+          "days_left": -39,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -7748,7 +7816,7 @@
           "language": "",
           "posted": "2026-10-20",
           "deadline": "2026-11-17",
-          "days_left": -25,
+          "days_left": -26,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -7819,7 +7887,7 @@
           "language": "",
           "posted": "2026-10-20",
           "deadline": "2026-11-17",
-          "days_left": -25,
+          "days_left": -26,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -7890,7 +7958,7 @@
           "language": "",
           "posted": "2026-10-20",
           "deadline": "2026-11-17",
-          "days_left": -25,
+          "days_left": -26,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -7976,7 +8044,7 @@
           "language": "",
           "posted": "2026-10-19",
           "deadline": "2026-11-16",
-          "days_left": -26,
+          "days_left": -27,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -8048,7 +8116,7 @@
           "language": "",
           "posted": "2026-10-19",
           "deadline": "2026-11-16",
-          "days_left": -26,
+          "days_left": -27,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -8203,7 +8271,7 @@
           "language": "",
           "posted": "",
           "deadline": "2026-10-30",
-          "days_left": -43,
+          "days_left": -44,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -8278,7 +8346,7 @@
           "language": "English",
           "posted": "",
           "deadline": "2026-11-02",
-          "days_left": -40,
+          "days_left": -41,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -8490,7 +8558,7 @@
           "language": "English",
           "posted": "",
           "deadline": "2026-11-02",
-          "days_left": -40,
+          "days_left": -41,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -8674,7 +8742,7 @@
           "extended": false,
           "excluded": false,
           "title_zh": "实习生，特别程序",
-          "last_seen": "2026-12-12"
+          "last_seen": "2026-12-13"
         },
         {
           "title": "DCO Tech Intern",
@@ -9310,7 +9378,7 @@
           "language": "",
           "posted": "",
           "deadline": "2026-10-25",
-          "days_left": -48,
+          "days_left": -49,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -9382,7 +9450,7 @@
           "language": "",
           "posted": "2026-10-09",
           "deadline": "2026-10-30",
-          "days_left": -43,
+          "days_left": -44,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -9445,7 +9513,7 @@
           "language": "",
           "posted": "",
           "deadline": "2026-10-25",
-          "days_left": -48,
+          "days_left": -49,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -9689,7 +9757,7 @@
           "extended": false,
           "excluded": false,
           "title_zh": "人权实习生",
-          "last_seen": "2026-12-12"
+          "last_seen": "2026-12-13"
         },
         {
           "title": "Software Development Intern, Intech",
@@ -9984,7 +10052,7 @@
           "language": "English or French",
           "posted": "2026-09-25",
           "deadline": "2026-12-31",
-          "days_left": 19,
+          "days_left": 18,
           "open": true,
           "closing": false,
           "urgent": false,
@@ -10056,7 +10124,7 @@
           "language": "English or French",
           "posted": "2026-09-21",
           "deadline": "2026-12-31",
-          "days_left": 19,
+          "days_left": 18,
           "open": true,
           "closing": false,
           "urgent": false,
@@ -10126,7 +10194,7 @@
           "language": "",
           "posted": "2026-10-03",
           "deadline": "2026-10-08",
-          "days_left": -65,
+          "days_left": -66,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -10195,7 +10263,7 @@
           "language": "English or French",
           "posted": "2026-10-03",
           "deadline": "2026-12-31",
-          "days_left": 19,
+          "days_left": 18,
           "open": true,
           "closing": false,
           "urgent": false,
@@ -10331,7 +10399,7 @@
           "language": "",
           "posted": "2026-09-11",
           "deadline": "2026-12-10",
-          "days_left": -2,
+          "days_left": -3,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -10402,7 +10470,7 @@
           "language": "English or French",
           "posted": "2026-10-03",
           "deadline": "2026-12-31",
-          "days_left": 19,
+          "days_left": 18,
           "open": true,
           "closing": false,
           "urgent": false,
@@ -10473,7 +10541,7 @@
           "language": "English or French",
           "posted": "2026-09-25",
           "deadline": "2026-12-31",
-          "days_left": 19,
+          "days_left": 18,
           "open": true,
           "closing": false,
           "urgent": false,
@@ -10540,7 +10608,7 @@
           "language": "",
           "posted": "2026-10-01",
           "deadline": "2026-10-08",
-          "days_left": -65,
+          "days_left": -66,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -10604,7 +10672,7 @@
           "language": "",
           "posted": "",
           "deadline": "2026-10-14",
-          "days_left": -59,
+          "days_left": -60,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -10668,7 +10736,7 @@
           "language": "",
           "posted": "",
           "deadline": "2026-10-14",
-          "days_left": -59,
+          "days_left": -60,
           "open": false,
           "closing": false,
           "urgent": false,
@@ -11122,7 +11190,7 @@
           "extended": false,
           "excluded": false,
           "title_zh": "联检组研究与分析实习生",
-          "last_seen": "2026-12-12"
+          "last_seen": "2026-12-13"
         },
         {
           "title": "Editorial and AI Communications Intern",
@@ -11475,7 +11543,7 @@
           "extended": false,
           "excluded": false,
           "title_zh": "实习生 - 创新与分析中心",
-          "last_seen": "2026-12-12"
+          "last_seen": "2026-12-13"
         },
         {
           "title": "INTERN - HUMAN RIGHTS, I",
@@ -11614,7 +11682,7 @@
           "extended": false,
           "excluded": false,
           "title_zh": "实习生 - 人权",
-          "last_seen": "2026-12-12"
+          "last_seen": "2026-12-13"
         },
         {
           "title": "Intern - Human Rights",
