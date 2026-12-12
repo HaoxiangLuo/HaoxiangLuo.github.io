@@ -1,32 +1,29 @@
 {
-  "updated_at": "2026-12-12T05:50:53+08:00",
+  "updated_at": "2026-12-12T11:48:22+08:00",
   "days": [
     {
       "date": "2026-12-12",
       "items": [
         {
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027"
+        },
+        {
+          "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168992"
+        },
+        {
           "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
           "title_zh": "泽伦斯基谴责俄罗斯对公共汽车的“疯狂”袭击，乌克兰袭击造成29人死亡"
-        },
-        {
-          "title": "Trump set to meet Xi for the fourth time this year at G20 summit",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/11/nx-s1-6069882/trump-set-to-meet-xi-for-the-fourth-time-this-year-at-g20-summit",
-          "title_zh": "特朗普今年将在G20峰会上第四次会见习近平"
-        },
-        {
-          "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
-          "title_zh": "乌克兰：世卫组织在伤亡人数激增之际提供创伤包"
-        },
-        {
-          "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "特朗普祝贺以色列新任总理艾森科特，内塔尼亚胡誓言继续战斗"
         },
         {
           "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
@@ -35,16 +32,14 @@
           "title_zh": "阿布扎比古根海姆博物馆开幕，点亮全球波普艺术"
         },
         {
-          "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
+          "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168983",
-          "title_zh": "这个问题是政治性的”：联合国项目事务厅负责人表示，联合国准备帮助穿越黑海运送重要货物"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168993"
         },
         {
-          "title": "Eritreans flee to the mountains as military call-up intensifies",
+          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "随着军事征召的加剧，厄立特里亚人逃往山区"
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Indonesia elects new vice president as authorities probe alleged plot",
@@ -53,10 +48,9 @@
           "title_zh": "印尼选举新副总统，当局调查涉嫌阴谋"
         },
         {
-          "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
+          "title": "Security Council LIVE: Syria’s fragile progress",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168982",
-          "title_zh": "联合国顾问警告说，随着新风险的出现，预防种族灭绝需要加大投资"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168990"
         }
       ],
       "space_items": [
@@ -79,16 +73,14 @@
           "title_zh": "亚马逊确保 Relativity 未飞行的 Terran R 火箭至少进行 70 次发射"
         },
         {
-          "title": "Space Force targets budget and procurement rules in next phase of reforms",
+          "title": "What comes next for the Space Development Agency",
           "source": "SpaceNews",
-          "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
-          "title_zh": "天军下一阶段改革的目标是预算和采购规则"
+          "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/"
         },
         {
-          "title": "The Roman's Detailed View of a Changing Galaxy",
+          "title": "Chinese Probe Collects Sample From Rocky Asteroid — So What's Next?",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/the-romans-detailed-view-of-a-changing-galaxy",
-          "title_zh": "罗马人对不断变化的银河系的详细观察"
+          "url": "https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next"
         },
         {
           "title": "Basic Object Motion",
