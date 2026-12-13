@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T04:32:52+08:00",
+  "updated_at": "2026-12-13T10:25:28+08:00",
   "days": [
     {
       "date": "2026-12-13",
@@ -11,10 +11,14 @@
           "title_zh": "塞尔维亚炸药厂爆炸造成11人死亡、1700多人受伤"
         },
         {
-          "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+          "title": "Massive explosion rips through Serbian sky early Saturday morning",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
-          "title_zh": "加泰罗尼亚分离主义者普伊格蒙特在自我流放九年后返回西班牙"
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning"
+        },
+        {
+          "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168987"
         },
         {
           "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
@@ -23,10 +27,14 @@
           "title_zh": "这是一场灾难”：瞬间爆炸席卷了塞尔维亚炸药工厂"
         },
         {
-          "title": "Will the UN enter the new year without a secretary-general?",
+          "title": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general",
-          "title_zh": "联合国将在没有秘书长的情况下进入新的一年吗？"
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril"
+        },
+        {
+          "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168992"
         },
         {
           "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
@@ -35,28 +43,15 @@
           "title_zh": "塞尔维亚爆炸幸存者描述，他们在尖叫声和爆炸声中醒来，房屋摇摇欲坠"
         },
         {
-          "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+          "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
-          "title_zh": "女司机喜欢这些机动三轮车。威廉王子的 Earthshot 奖也是如此"
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+          "title_zh": "加泰罗尼亚分离主义者普伊格蒙特在自我流放九年后返回西班牙"
         },
         {
-          "title": "Belgium's prime minister resigns after failed budget negotiations",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "预算谈判失败 比利时总理辞职"
-        },
-        {
-          "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-          "title_zh": "塞尔维亚炸药厂发生巨大爆炸，造成至少 11 人死亡、1,700 多人受伤"
-        },
-        {
-          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "加沙医生拯救在以色列空袭中丧生的母亲产下的婴儿"
+          "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168993"
         }
       ],
       "space_items": [
@@ -85,10 +80,9 @@
           "title_zh": "太空发展局的下一步是什么"
         },
         {
-          "title": "Chinese Probe Collects Sample From Rocky Asteroid — So What's Next?",
+          "title": "ALMA Data Suggests Black Holes May Not Supress Star Formation After All",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next",
-          "title_zh": "中国探测器从岩石小行星收集样本——下一步是什么？"
+          "url": "https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all"
         },
         {
           "title": "Historical Wind Tunnel Gallery",
