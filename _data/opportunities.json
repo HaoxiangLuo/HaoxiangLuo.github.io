@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T00:02:28+08:00",
+  "updated_at": "2026-12-13T22:59:11+08:00",
   "internships": [
     {
       "date": "2026-12-12",
@@ -112,7 +112,7 @@
           "language": "",
           "posted": "",
           "deadline": "2026-12-31",
-          "days_left": 19,
+          "days_left": 18,
           "open": true,
           "closing": false,
           "urgent": false,
@@ -139,7 +139,8 @@
           ],
           "extended": true,
           "excluded": false,
-          "title_zh": "传播和平面设计师顾问营养、学校膳食和社会保障"
+          "title_zh": "传播和平面设计师顾问营养、学校膳食和社会保障",
+          "last_seen": "2026-12-13"
         }
       ]
     },
