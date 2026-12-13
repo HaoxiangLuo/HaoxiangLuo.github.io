@@ -1,6 +1,98 @@
 {
-  "updated_at": "2026-12-13T21:57:36+08:00",
+  "updated_at": "2026-12-14T03:49:34+08:00",
   "days": [
+    {
+      "date": "2026-12-14",
+      "items": [
+        {
+          "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116"
+        },
+        {
+          "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168987"
+        },
+        {
+          "title": "What we know about the deadly Serbia factory blast",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "UNRWA's interim chief fights to keep the agency alive",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6070490/unrwas-interim-chief-fights-to-keep-the-agency-alive"
+        },
+        {
+          "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168992"
+        },
+        {
+          "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Protest against Israel's new government leads to arrests",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government"
+        },
+        {
+          "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168993"
+        }
+      ],
+      "space_items": [
+        {
+          "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+        },
+        {
+          "title": "On this day in space! Dec. 13, 2012: China's Chang'e-2 spacecraft flies by asteroid Toutatis",
+          "source": "Space.com",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-13-2026"
+        },
+        {
+          "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/"
+        },
+        {
+          "title": "What comes next for the Space Development Agency",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/"
+        },
+        {
+          "title": "Could a Spacecraft Surf Its Own Gravitational Waves?",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/could-a-spacecraft-surf-its-own-gravitational-waves"
+        },
+        {
+          "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/"
+        },
+        {
+          "title": "As AI advances, can we still rely on encryption to secure satellite communications? (op-ed)",
+          "source": "Space.com",
+          "url": "https://www.space.com/space-exploration/satellites/as-ai-advances-can-we-still-rely-on-encryption-to-secure-satellite-communications-op-ed"
+        },
+        {
+          "title": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/"
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "items": [
@@ -7906,66 +7998,6 @@
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/c6dj4nn0n97ro?at_medium=RSS&at_campaign=rss",
           "title_zh": "德国八位州长支持默茨，外界猜测其政治前途"
-        }
-      ],
-      "space_items": []
-    },
-    {
-      "date": "2026-09-15",
-      "items": [
-        {
-          "title": "Trump says AI safety fears a 'hoax' as he rejects calls for greater safeguards",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw980n0nd0qjo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "特朗普称对 AI 安全的担忧是“骗局”，拒绝加强监管的呼声"
-        },
-        {
-          "title": "SCOTUS rejects Trump's mail voting limits. And, the Kennedy Center financial crisis",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/15/g-s1-143294/up-first-newsletter-bernie-sanders-steve-bannon-ai-mail-in-ballots-kennedy-center-emmys",
-          "title_zh": "美国最高法院否决特朗普的邮寄投票限制；肯尼迪中心陷入财务危机"
-        },
-        {
-          "title": "Denmark says Russian warship fired flares at military helicopter",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwn8mjl31p5yo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "丹麦称俄罗斯军舰向军用直升机发射照明弹"
-        },
-        {
-          "title": "Trump says Ukraine and Russia agreed to stop attacks on energy sites",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/15/nx-s1-5968728/trump-says-ukraine-and-russia-agreed-to-stop-attacks-on-energy-sites",
-          "title_zh": "特朗普称乌克兰与俄罗斯同意停止袭击能源设施"
-        },
-        {
-          "title": "What weapon could the US have put into space?",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmy4zqgk97wlo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "美国可能在太空部署了什么武器？"
-        },
-        {
-          "title": "Air pollution spiked after the Trump administration stopped embassy monitoring",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/15/nx-s1-5966503/air-pollution-spiked-after-the-trump-administration-stopped-embassy-monitoring",
-          "title_zh": "特朗普政府停止使馆监测后空气污染指数飙升"
-        },
-        {
-          "title": "Suspected sabotage causes major Netherlands rail disruption",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c8ly49w9g1edo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "疑似蓄意破坏致荷兰铁路大面积中断"
-        },
-        {
-          "title": "NATO jets shoot down a drone in Lithuanian airspace",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/15/g-s1-143284/nato-jets-down-drone-in-lithuanian-airspace",
-          "title_zh": "北约战机在立陶宛领空击落一架无人机"
-        },
-        {
-          "title": "Two sailors missing after tanker attacked in Strait of Hormuz, Oman says",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c3n07ydqdzlvo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "阿曼称霍尔木兹海峡一艘油轮遇袭，两名船员失踪"
         }
       ],
       "space_items": []
