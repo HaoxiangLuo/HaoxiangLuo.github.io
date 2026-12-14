@@ -1,6 +1,172 @@
 {
-  "updated_at": "2026-12-07T17:56:40+08:00",
+  "updated_at": "2026-12-14T23:49:46+08:00",
   "items": [
+    {
+      "id": "doi:10.1080/10584609.2026.2764439",
+      "title": "Political Violence Against Women on X and Democratic Erosion: Mexico’s 2024 Presidential Election",
+      "abstract_excerpt": "This article examines discursive political violence against women on social media as an understudied mechanism of democratic erosion during Mexico’s 2024 presidential election, a historic contest in which, for the first time, the two leading candidates with real chances of victory were women: Claudia Sheinbaum Pardo and Xóchitl Gálvez Ruiz. Moving beyond general partisan attack discourse, we examine how such violence operates as a structural…",
+      "journal": "Political Communication",
+      "issn_l": "1058-4609",
+      "published_at": "2026-12-10",
+      "authors": [
+        "Cárdenas-Arguedas S.",
+        "Hernandez-Gutiérrez J. C",
+        "Gorostiza-Cervino A."
+      ],
+      "doi_url": "https://doi.org/10.1080/10584609.2026.2764439",
+      "landing_page_url": "https://doi.org/10.1080/10584609.2026.2764439",
+      "source_tier": "SSCI Q1",
+      "focus": [
+        "政治传播",
+        "公共舆论"
+      ]
+    },
+    {
+      "id": "doi:10.1080/1369118x.2026.2772485",
+      "title": "Platforms or content? How social media shapes adolescents’ acceptance of discrimination",
+      "abstract_excerpt": "Moving beyond traditional measures of ‘screen time’, this study explores how platform-specific social media usage and exposure to content themes shape adolescents’ moral evaluations of discrimination. Using survey data from 762 secondary school students in Belgium, we estimated linear regression models to examine discrimination acceptance across six identity dimensions: ethnicity, religion, age, gender identity, sexual orientation, and…",
+      "journal": "Information Communication & Society",
+      "issn_l": "1369-118X",
+      "published_at": "2026-12-10",
+      "authors": [
+        "Lise-Lore Steeman",
+        "David De Coninck",
+        "Willem Joris",
+        "Leen d’Haenens"
+      ],
+      "doi_url": "https://doi.org/10.1080/1369118x.2026.2772485",
+      "landing_page_url": "https://doi.org/10.1080/1369118x.2026.2772485",
+      "source_tier": "SSCI Q1",
+      "focus": [
+        "智能传播",
+        "数字传播",
+        "国际传播"
+      ]
+    },
+    {
+      "id": "doi:10.1177/14614448261513088",
+      "title": "Platforms that bind: The transformation of intimacy in three-generation European families",
+      "abstract_excerpt": "Platformization increasingly organizes family life through digital infrastructures that mediate communication, coordination, care, and relationships, yet its implications for intimacy across generations remain underexplored. Based on a qualitative, cross-national study of 74 three-generation families in the UK, Spain, Romania, and Estonia, this article examines how families sustain and negotiate intimacy in platformized environments. We…",
+      "journal": "New Media & Society",
+      "issn_l": "1461-4448",
+      "published_at": "2026-12-09",
+      "authors": [
+        "Mariya Stoilova",
+        "Paula Lozano‐Mulet",
+        "Sara Malo Cerrato",
+        "Andra Siibak",
+        "Georgiana Susa-Erdogan"
+      ],
+      "doi_url": "https://doi.org/10.1177/14614448261513088",
+      "landing_page_url": "https://doi.org/10.1177/14614448261513088",
+      "source_tier": "SSCI Q1",
+      "focus": [
+        "智能传播",
+        "平台",
+        "数字社会"
+      ]
+    },
+    {
+      "id": "doi:10.1177/14614448261509887",
+      "title": "Desiderata for theories of human–AI interaction in communication research",
+      "abstract_excerpt": "The rapid diffusion of artificial intelligence (AI) technologies has revealed a gap between empirical work and theoretical development. This study conducts a meta-theoretical audit of human–AI interaction (HAII) research through a content analysis of 120 studies (2018–2025), supplemented by expert evaluations (N = 92), assessing the prevalence, origins, and quality of theoretical constructs. Although most studies referenced theoretical…",
+      "journal": "New Media & Society",
+      "issn_l": "1461-4448",
+      "published_at": "2026-12-09",
+      "authors": [
+        "Nathan Walter",
+        "Jiyoung Lee",
+        "Jessica Zier",
+        "Gabriel Garlough-Shah",
+        "Bruce L Lambert"
+      ],
+      "doi_url": "https://doi.org/10.1177/14614448261509887",
+      "landing_page_url": "https://doi.org/10.1177/14614448261509887",
+      "source_tier": "SSCI Q1",
+      "focus": [
+        "智能传播",
+        "平台",
+        "数字社会"
+      ]
+    },
+    {
+      "id": "doi:10.1177/19401612261511091",
+      "title": "(Re)Assessing Bias in Group Access to the News Media: From Appearances to Voice",
+      "abstract_excerpt": "The news media has long been considered an important avenue for interest groups to inform, shape or even frame the debate on issues that are of vital importance to their members and supporters. This has motivated a long-standing program of research which enumerates the scope of group access to the media, leading to important findings of ‘bias’ in favour of economic interests, almost regardless of country context or time-period. But access has…",
+      "journal": "The International Journal of Press/Politics",
+      "issn_l": "1940-1612",
+      "published_at": "2026-12-08",
+      "authors": [
+        "Anne Sofie Cornelius Nielsen",
+        "Max Grömping",
+        "Darren R. Halpin"
+      ],
+      "doi_url": "https://doi.org/10.1177/19401612261511091",
+      "landing_page_url": "https://doi.org/10.1177/19401612261511091",
+      "source_tier": "SSCI Q1",
+      "focus": [
+        "政治传播",
+        "比较政治传播"
+      ]
+    },
+    {
+      "id": "doi:10.1080/10584609.2026.2763436",
+      "title": "A Taxonomy of Artificial Intelligence (AI) Systems: Classifying Functions, Approaches, Capabilities, and Explainability (FACE)",
+      "abstract_excerpt": "AI is reshaping the boundaries of human-machine interaction, including the field of political communication, with examples ranging from AI-generated campaign content and political chatbots to algorithmic content moderation and opaque disinformation-detection systems. Yet the field lacks a framework for classifying these systems, their functions, and their societal implications. This paper introduces the FACE taxonomy, a four-dimensional…",
+      "journal": "Political Communication",
+      "issn_l": "1058-4609",
+      "published_at": "2026-12-08",
+      "authors": [
+        "Timilehin Durotoye",
+        "Manuel Goyanes",
+        "Homero Gil de Zúñiga"
+      ],
+      "doi_url": "https://doi.org/10.1080/10584609.2026.2763436",
+      "landing_page_url": "https://doi.org/10.1080/10584609.2026.2763436",
+      "source_tier": "SSCI Q1",
+      "focus": [
+        "政治传播",
+        "公共舆论"
+      ]
+    },
+    {
+      "id": "doi:10.1177/14614448261510603",
+      "title": "Metaphors of integrity work at Meta",
+      "abstract_excerpt": "This article examines how platform governance is conceptualised and justified within Meta through the metaphors used by employees dedicated to what the company terms ‘integrity’ or the practices aimed at mitigating platform harms. Drawing primarily on the leaked internal documents from the Facebook Files/Papers and interviews with former employees, the analysis identifies three recurring metaphors – urban planners, firefighters and doctors –…",
+      "journal": "New Media & Society",
+      "issn_l": "1461-4448",
+      "published_at": "2026-12-08",
+      "authors": [
+        "Matías Valderrama"
+      ],
+      "doi_url": "https://doi.org/10.1177/14614448261510603",
+      "landing_page_url": "https://doi.org/10.1177/14614448261510603",
+      "source_tier": "SSCI Q1",
+      "focus": [
+        "智能传播",
+        "平台",
+        "数字社会"
+      ]
+    },
+    {
+      "id": "doi:10.1080/1369118x.2026.2774260",
+      "title": "‘If I can’t communicate with my family, I’m going to do it in my own way’: Contraband cell phones and alternative communication infrastructures in prison",
+      "abstract_excerpt": "In the United States prison system, cell phone possession is prohibited, and being caught can lead to several consequences, including extended prison time. Yet despite these risks, cell phones remain widespread in many prisons. This raises questions about how communication is regulated within prisons and how incarcerated people gain and maintain access to cell phones in this environment. Drawing on 16 interviews with formerly incarcerated…",
+      "journal": "Information Communication & Society",
+      "issn_l": "1369-118X",
+      "published_at": "2026-12-08",
+      "authors": [
+        "Annika Caroline Pinch"
+      ],
+      "doi_url": "https://doi.org/10.1080/1369118x.2026.2774260",
+      "landing_page_url": "https://doi.org/10.1080/1369118x.2026.2774260",
+      "source_tier": "SSCI Q1",
+      "focus": [
+        "智能传播",
+        "数字传播",
+        "国际传播"
+      ]
+    },
     {
       "id": "doi:10.1177/01634437261514357",
       "title": "Netflix, quality television, and the emergence of anti-prestige streaming discourse",
