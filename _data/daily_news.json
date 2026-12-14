@@ -1,6 +1,98 @@
 {
-  "updated_at": "2026-12-14T22:59:23+08:00",
+  "updated_at": "2026-12-15T06:13:26+08:00",
   "days": [
+    {
+      "date": "2026-12-15",
+      "items": [
+        {
+          "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies"
+        },
+        {
+          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
+        },
+        {
+          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing"
+        },
+        {
+          "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Trump's Florida G20 summit begins Monday with some notable absences",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit"
+        },
+        {
+          "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "space_items": [
+        {
+          "title": "Cyclones Spinning in Opposite Directions",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/"
+        },
+        {
+          "title": "On this day in space! Dec. 14, 1962: NASA's Mariner 2 spacecraft flies by Venus to make the 1st successful interplanetary flyby",
+          "source": "Space.com",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-14-2026"
+        },
+        {
+          "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
+        },
+        {
+          "title": "What comes next for the Space Development Agency",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/"
+        },
+        {
+          "title": "Hunting Hidden Black Holes With Space-Based Atomic Clocks",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/hunting-hidden-black-holes-with-space-based-atomic-clocks"
+        },
+        {
+          "title": "NASA Data to Discovery Challenge",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/"
+        },
+        {
+          "title": "SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (video, photos)",
+          "source": "Space.com",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos"
+        },
+        {
+          "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/"
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "items": [
@@ -7968,66 +8060,6 @@
           "source": "UN News",
           "url": "https://news.un.org/feed/view/en/story/2026/09/1168353",
           "title_zh": "谁来为 AI 制定规则？联合国推动构建更安全的数字未来"
-        }
-      ],
-      "space_items": []
-    },
-    {
-      "date": "2026-09-16",
-      "items": [
-        {
-          "title": "EU chief backs plan for Canada to become 'associate member'",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cjwyzrr9d3dko?at_medium=RSS&at_campaign=rss",
-          "title_zh": "欧盟领导人支持加拿大成为“准成员”的方案"
-        },
-        {
-          "title": "Russia seizes Ukrainian POWs, then it demands favors from their relatives",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/16/nx-s1-5904423/russia-seizes-ukrainian-pows-then-it-demands-favors-from-their-relatives",
-          "title_zh": "俄罗斯扣押乌克兰战俘，随后向战俘亲属索要好处"
-        },
-        {
-          "title": "Eight children among 21 killed after war-damaged Gaza building collapses, rescuers say",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cvp8d00j9gg5o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "救援人员称加沙一栋受战损建筑倒塌致 21 人死亡，其中包括 8 名儿童"
-        },
-        {
-          "title": "Fed expected to raise interest rates. And, board votes to close Kennedy Center",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/16/g-s1-143569/up-first-newsletter-fed-reserve-interest-rates-iran-war-kennedy-center-contraception",
-          "title_zh": "美联储预计加息；董事会投票决定关闭肯尼迪中心"
-        },
-        {
-          "title": "US accuses Russia of trying to kill Ukrainian allies overseas",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cjp3077led9qo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "美国指称俄罗斯试图在海外杀害乌克兰盟友"
-        },
-        {
-          "title": "EU's Ursula von der Leyen says she wants Canada to become an associate member",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/16/nx-s1-5970985/canada-become-eu-associate-member",
-          "title_zh": "欧盟的冯德莱恩表示希望加拿大成为准成员"
-        },
-        {
-          "title": "OpenAI boss says world 'right to be afraid' but should trust AI firms",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqx2zpj4y525o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "OpenAI 负责人称世人“有理由感到担忧”，但应信任 AI 企业"
-        },
-        {
-          "title": "Kosovo's ex-President Thaci convicted of war crimes, sentenced to 25 years in prison",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/16/g-s1-143560/kosovo-former-president-war-crimes",
-          "title_zh": "科索沃前总统塔奇因战争罪被判处 25 年监禁"
-        },
-        {
-          "title": "Eight German state premiers back Merz amid speculation over future",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6dj4nn0n97ro?at_medium=RSS&at_campaign=rss",
-          "title_zh": "德国八位州长支持默茨，外界猜测其政治前途"
         }
       ],
       "space_items": []
