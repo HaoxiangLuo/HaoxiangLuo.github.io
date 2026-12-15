@@ -15,6 +15,21 @@
     "show_details": true
   },
   {
+    "sha": "83e9036",
+    "url": "https://github.com/HaoxiangLuo/HaoxiangLuo.github.io/commit/83e9036bd89fd6f1dedd320e48e96b4875891d45",
+    "date": "2026-12-15",
+    "message": "为艾恩格朗特增加开发与学习笔记、主题检索和公开出处",
+    "title_zh": "艾恩格朗特的开发与学习笔记",
+    "title_en": "Development and learning notes for Aincrad",
+    "story_zh": "增加了艾恩格朗特的开发与学习笔记，该功能用于按主题检索制作方法和资源出处。",
+    "story_en": "Added Aincrad development notes so readers can search production techniques and sources by topic.",
+    "purpose_zh": "从开发作品页进入游戏笔记，按主题查找制作中的问题、试验过程和可供核对的资料。",
+    "purpose_en": "Readers can open the notebook from Projects and trace each technique back to the experiments and references behind it.",
+    "details_zh": "整理了 9 个主题下的 28 篇中文笔记和 100 条资源。搜索可分别筛选笔记和资源，匹配文字会高亮。桌面端保留侧边目录，手机端可折叠目录。保留步态示意图，移除本机链接和不宜公开的图片，无法核验的网址仅留文字出处。用 7 种屏幕宽度检查了中英文入口、展开收起、检索和返回项目的路径。",
+    "details_en": "The notebook groups 28 Chinese entries and 100 resources into nine topics. Search highlights matches in notes or resources. The desktop sidebar folds into a topic menu on phones. The gait diagram remains, while local links and images unsuitable for publication were removed. Unverified references appear as text. Checks covered navigation in both languages, search and expandable entries at seven viewport widths.",
+    "show_details": true
+  },
+  {
     "sha": "759c7fd",
     "url": "https://github.com/HaoxiangLuo/HaoxiangLuo.github.io/commit/759c7fd67d288ad7672f361238a6bee3a4621e70",
     "date": "2026-12-15",
