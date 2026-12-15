@@ -60,6 +60,21 @@
     "show_details": true
   },
   {
+    "sha": "49ce447",
+    "url": "https://github.com/HaoxiangLuo/HaoxiangLuo.github.io/commit/49ce4474fab1ecfe869ea1606b2ecf3aa576da01",
+    "date": "2026-12-15",
+    "message": "替换艾恩格朗特 V1 原片，首页和开发作品页共用末帧封面",
+    "title_zh": "艾恩格朗特 V1 宣传片",
+    "title_en": "Aincrad V1 trailer",
+    "story_zh": "对艾恩格朗特项目的视频和封面进行了更新，使首页和开发作品页均可播放 V1 宣传片。",
+    "story_en": "Updated the Aincrad video and poster so the homepage and Projects both play the V1 trailer.",
+    "purpose_zh": "观众可以先对照动画与游戏中的同一场景，再观看横屏实机片段。",
+    "purpose_en": "The trailer compares scenes from the animation and the game before switching to widescreen gameplay.",
+    "details_zh": "新片长约 14 秒，沿用点击播放。开头上下分屏，约 6.23 秒后转入横屏。保留原始画幅与立体声音轨，封面选用第 424 帧，定格人物眺望浮城的画面。已在桌面和手机尺寸下检查中英文页面的播放与画面边缘。",
+    "details_en": "The 14-second trailer plays on request. The stacked comparison switches to widescreen at about 6.23 seconds. The original framing and stereo soundtrack are intact. The poster uses the final frame, showing the character looking toward the floating city. Playback and frame edges were checked on both language versions at desktop and phone widths.",
+    "show_details": true
+  },
+  {
     "sha": "00d2542",
     "url": "https://github.com/HaoxiangLuo/HaoxiangLuo.github.io/commit/00d254249dcf2c509e0bec62838ef7dbfd96a018",
     "date": "2026-12-15",
@@ -1345,15 +1360,5 @@
     "message": "Refine publication reading experience",
     "sha": "6033b1f",
     "url": "https://github.com/HaoxiangLuo/HaoxiangLuo.github.io/commit/6033b1fcf127744ab068017e879c53fd81abd229"
-  },
-  {
-    "date": "2026-09-14",
-    "title_zh": "人物面板终于看得清了",
-    "title_en": "A profile panel with clearer contrast",
-    "story_zh": "深色人物面板曾让文字和图标显得含混。我提升了对比度，并为论文卡片换上更协调的自然风景。",
-    "story_en": "Text and icons once faded into the dark profile panel. I improved the contrast and paired publication cards with calmer landscape imagery.",
-    "message": "Improve profile contrast and publication covers",
-    "sha": "2e6d31b",
-    "url": "https://github.com/HaoxiangLuo/HaoxiangLuo.github.io/commit/2e6d31b6e33fb397318edd00c69b12ffbf63fa33"
   }
 ]
