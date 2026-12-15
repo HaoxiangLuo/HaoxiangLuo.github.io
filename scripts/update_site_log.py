@@ -24,7 +24,6 @@ import subprocess
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
@@ -40,7 +39,6 @@ except Exception:  # Fallback for hosts without the IANA tz database.
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "_data" / "site_updates.json"
-MAX_ENTRIES = 100
 
 # Commits written by the site's own robots. Their data files are rewritten many
 # times a day, so recording them would bury the entries a reader cares about.
@@ -218,7 +216,7 @@ FEWSHOT_ASSISTANT = json.dumps(
 
 
 def git(*args: str) -> str:
-    return subprocess.check_output(["git", *args], cwd=ROOT, text=True).strip()
+    return subprocess.check_output(["git", *args], cwd=ROOT, encoding="utf-8", errors="replace").strip()
 
 
 def changed_files(sha: str) -> list[str]:
@@ -568,6 +566,23 @@ def make_entry(sha: str) -> dict[str, object] | None:
     }
 
 
+def push_commits(head: str) -> list[str]:
+    """Cover the full push, even if its last commit only records the log."""
+    event_file = os.getenv("GITHUB_EVENT_PATH")
+    if not event_file or os.getenv("GITHUB_EVENT_NAME") != "push":
+        return [head]
+    event = json.loads(Path(event_file).read_text(encoding="utf-8"))
+    before = event.get("before", "")
+    if event.get("after") != head or not re.fullmatch(r"[0-9a-f]{40}", before) or before == "0" * 40:
+        return [head]
+    try:
+        return git("rev-list", "--no-merges", f"{before}..{head}").splitlines()
+    except subprocess.CalledProcessError:
+        # A force push can leave the old tip unreachable.
+        ids = [item.get("id", "") for item in event.get("commits", [])]
+        return [sha for sha in reversed(ids) if re.fullmatch(r"[0-9a-f]{40}", sha)] or [head]
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--sha", default="HEAD")
@@ -589,7 +604,8 @@ def main() -> int:
     if not isinstance(current, list):
         current = []
 
-    shas = [args.sha]
+    head = git("rev-parse", "--verify", args.sha + "^{commit}")
+    shas = [head] if args.refresh or args.only_shas or args.backfill else push_commits(head)
     if args.backfill:
         shas = git("rev-list", f"--max-count={args.backfill}", args.sha).splitlines()
 
@@ -612,10 +628,18 @@ def main() -> int:
         if isinstance(entry, dict)
         and not str(entry.get("message", "")).startswith(IGNORED_PREFIXES)
     }
+    archived, invalid = archive_data.read_archive(ROOT, "site_updates")
+    if invalid:
+        raise ValueError("Repair invalid site log records before writing")
+    recorded = {entry.get("id") for entry in archived}
+    new_entries = []
     for sha in reversed(shas):
+        if not args.refresh and ("commit:" + sha in recorded or git("rev-parse", "--short=7", sha) in by_sha):
+            continue
         entry = make_entry(sha)
         if entry and entry["sha"] not in by_sha:
             by_sha[entry["sha"]] = entry
+            new_entries.append(entry)
 
     entries = sorted(by_sha.values(), key=lambda entry: (entry["date"], entry["sha"]), reverse=True)
     if args.dry_run:
@@ -636,7 +660,10 @@ def main() -> int:
 
     # The long-term archive is authoritative: file every entry there and let it
     # regenerate the short index Jekyll builds from (the newest 100).
-    stats = archive_data.upsert(ROOT, "site_updates", entries)
+    if not new_entries:
+        print("No new website update to record.")
+        return 0
+    stats = archive_data.upsert(ROOT, "site_updates", new_entries)
     print(f"saved {stats.index_count} site updates ({stats.added} added, {stats.updated} updated)")
     return 0
 
