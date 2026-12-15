@@ -8,7 +8,7 @@
  * dataset.
  *
  * Rules that keep the pages light:
- *  - nothing is fetched until a visitor asks for an earlier period;
+ *  - only the manifest is fetched before a visitor selects a period;
  *  - partitions are cached in memory, so the same file is never downloaded twice;
  *  - a failed load leaves everything already on screen untouched.
  *
@@ -29,13 +29,11 @@
     en: {
       loading: "Loading archived records…",
       error: "The archived records could not be loaded.",
-      empty: "No archived records are available for this period.",
       retry: "Retry",
       headlines: "headlines",
       headline: "headline",
       updates: "updates",
       update: "update",
-      authorsMissing: "Authors are not listed in the metadata.",
       abstractMissing: "No abstract excerpt is available in the metadata.",
       abstractLabel: "Abstract excerpt",
       originalAbstract: "Original abstract",
@@ -45,13 +43,11 @@
     zh: {
       loading: "正在读取历史归档…",
       error: "历史归档暂时无法读取。",
-      empty: "该时间段没有可读取的归档记录。",
       retry: "重试",
       headlines: "条简讯",
       headline: "条简讯",
       updates: "项更新",
       update: "项更新",
-      authorsMissing: "元数据中未列出作者。",
       abstractMissing: "元数据中暂无摘要节选。",
       abstractLabel: "摘要节选",
       originalAbstract: "英文原文",
@@ -127,36 +123,33 @@
     return cache[url];
   }
 
-  function partitionKeys(dataset, year, month) {
-    var spec = datasetSpec(dataset);
-    if (!spec) return [];
-    if (spec.partition === "monthly") {
-      return month && month !== "all" ? [year + "-" + month] : [year + "-"]; // prefix: every month of the year
-    }
-    return [year];
+  // A recent projection can end halfway through a month, year or even a
+  // single log day. Count archive records, not day cards or news columns.
+  function renderedCounts(dataset, spec) {
+    var counts = {};
+    var container = containerFor(dataset);
+    if (!container) return counts;
+    container.querySelectorAll("[data-filter-date]").forEach(function (item) {
+      var key = item.dataset.filterDate.slice(0, spec.partition === "monthly" ? 7 : 4);
+      var size = dataset === "site_updates" ? item.querySelectorAll(".site-log-entry").length : 1;
+      counts[key] = (counts[key] || 0) + size;
+    });
+    return counts;
   }
 
-  /*!
-   * Load every partition that can answer the selected period.
-   *
-   * `covered` holds the periods the recent index already shows; those are
-   * skipped so a visitor never downloads data the page already rendered.
-   */
-  function loadRange(dataset, year, month, covered) {
-    var wanted = partitionKeys(dataset, year, month);
-    if (!wanted.length) return Promise.resolve([]);
+  function loadRange(dataset, year, month) {
+    var spec = datasetSpec(dataset);
+    if (!spec || (year === "all" && month === "all")) return Promise.resolve([]);
 
     return loadManifest().then(function (archives) {
       var entry = archives[dataset] || {};
-      var available = entry.available || [];
+      var counts = renderedCounts(dataset, spec);
       var urls = [];
-      available.forEach(function (part) {
+      (entry.available || []).forEach(function (part) {
         var key = String(part.key || "");
-        var matches = wanted.some(function (need) {
-          return need.slice(-1) === "-" ? key.indexOf(need) === 0 : key === need;
-        });
-        if (!matches) return;
-        if (covered && covered[key]) return; // already on the page
+        if (year !== "all" && key.slice(0, 4) !== year) return;
+        if (spec.partition === "monthly" && month !== "all" && key.slice(5, 7) !== month) return;
+        if (part.records === counts[key]) return;
         if (part.url) urls.push(part.url);
       });
       if (!urls.length) return [];
@@ -224,7 +217,7 @@
     items.forEach(function (item) {
       var row = document.createElement("li");
       var link = document.createElement("a");
-      link.href = item.url || "#";
+      link.href = /^https?:\/\//i.test(item.url) ? item.url : "#";
       link.target = "_blank";
       link.rel = "noopener noreferrer";
       var title = document.createElement("span");
@@ -247,19 +240,30 @@
     return section;
   }
 
+  // Visitors may request older partitions in any order.
+  function insertDay(container, day) {
+    var older = Array.from(container.querySelectorAll("[data-filter-date]")).find(function (item) {
+      return item.dataset.filterDate < day.dataset.filterDate;
+    });
+    container.insertBefore(day, older || null);
+  }
+
   function renderDailyNews(container, records, options) {
     var rendered = 0;
+    var space = document.querySelector(".space-news-archive");
+    function addDay(column, date, items, isSpace) {
+      if (!column || column.querySelector('[data-filter-date="' + date + '"]')) return;
+      var section = buildDaySection(date, items, options, isSpace);
+      if (!section) return;
+      var empty = column.querySelector(".daily-news-empty");
+      if (empty) empty.hidden = true;
+      insertDay(column, section);
+      rendered += 1;
+    }
     records.forEach(function (record) {
-      var date = record.date || "";
-      if (!date) return;
-      if (container.querySelector('[data-filter-date="' + date + '"]')) return; // already shown
-
-      var general = buildDaySection(date, record.items || [], options, false);
-      if (general) { container.appendChild(general); rendered += 1; }
-      // The aerospace feeds power a separate "Space & Aerospace" section; a day
-      // that carries space items renders as a second, flagged card.
-      var space = buildDaySection(date, record.space_items || [], options, true);
-      if (space) { container.appendChild(space); rendered += 1; }
+      if (!record.date) return;
+      addDay(container, record.date, record.items, false);
+      addDay(space, record.date, record.space_items, true);
     });
     return rendered;
   }
@@ -353,7 +357,8 @@
     var day = document.createElement("strong");
     var year = document.createElement("small");
     if (parts.length === 3) {
-      setText(month, language === "zh" ? Number(parts[1]) + "月" : parts[1]);
+      setText(month, language === "zh" ? parts[1] + "月"
+        : new Intl.DateTimeFormat("en", { month: "short" }).format(new Date(2000, Number(parts[1]) - 1, 1)));
       setText(day, parts[2]);
       setText(year, parts[0]);
     }
@@ -375,7 +380,7 @@
     issue.className = "site-log-entry__issue";
     setText(issue, record.sha || "");
     head.appendChild(issue);
-    if (record.url) {
+    if (/^https?:\/\//i.test(record.url)) {
       var edit = document.createElement("a");
       edit.className = "site-log-entry__edit";
       edit.href = record.url;
@@ -438,6 +443,7 @@
       if (!day || !items) {
         day = document.createElement("article");
         day.className = "site-log-day";
+        day.id = "updates-" + date;
         day.setAttribute("data-filter-date", date);
         day.setAttribute("data-archive-record", "true");
         day.appendChild(dayMarker(date, options.language));
@@ -456,7 +462,7 @@
         card.appendChild(header);
         card.appendChild(items);
         day.appendChild(card);
-        container.appendChild(day);
+        insertDay(container, day);
         created = true;
       }
 
@@ -467,7 +473,7 @@
         added += 1;
       });
 
-      var counter = day.querySelector(".site-log-day__count");
+      var counter = day.querySelector(".site-log-day__header > span");
       if (counter) {
         var total = items.querySelectorAll(".site-log-entry").length;
         setText(counter, options.language === "zh"

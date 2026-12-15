@@ -2,8 +2,14 @@
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        <button><span class="navicon"></span></button>
+      <nav id="site-nav" aria-label="{% if page.lang == 'zh' %}主导航{% else %}Main navigation{% endif %}">
+        <a class="site-brand" aria-label="{{ site.name | escape }}" href="{{ base_path }}{% if page.lang == 'zh' %}/zh/{% else %}/{% endif %}">
+          <svg aria-hidden="true" viewBox="0 0 40 40" fill="none">
+            <path fill="#1787fb" d="M1 32 16 6l5 9-10 17Z"/>
+            <path fill="#073b83" d="M14 32 26 11l13 21H29l-3-6-3 6Z"/>
+          </svg>
+          <span>{{ site.name | escape }}</span>
+        </a>
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == '/' or page.url == '/index.html' or page.url == '/zh/' %}selected{% endif %}">
             <a href="{{ base_path }}{% if page.lang == 'zh' %}/zh/{% else %}/{% endif %}"{% if page.url == '/' or page.url == '/index.html' or page.url == '/zh/' %} aria-current="page"{% endif %}>{% if page.lang == 'zh' %}首页{% else %}Home{% endif %}</a>
@@ -35,7 +41,6 @@
             </div>
           </li>
         </ul>
-        <ul class="hidden-links hidden"></ul>
       </nav>
     </div>
   </div>

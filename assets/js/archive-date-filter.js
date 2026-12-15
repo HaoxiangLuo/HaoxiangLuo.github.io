@@ -1,6 +1,6 @@
 (function () {
-    "use strict";
-    function initializeDateFilter() {
+  "use strict";
+  function initializeDateFilter() {
     var filter = document.querySelector("[data-date-filter]");
     if (!filter) return;
     var empty = document.querySelector(".archive-date-filter__empty");
@@ -8,7 +8,6 @@
     var shortLanguage = filter.getAttribute("data-language") === "zh" ? "zh" : "en";
     var dataset = filter.getAttribute("data-archive-dataset");
     var isFrontiers = dataset === "academic_frontiers";
-    var loadedFrontierYears = {};
     var allLabel = filter.getAttribute("data-all-label");
     var yearLabel = filter.getAttribute("data-year-label");
     var monthLabel = filter.getAttribute("data-month-label");
@@ -19,17 +18,9 @@
     function dateOf(item) { return item.getAttribute("data-filter-date") || ""; }
     function dates() { return allItems().map(dateOf); }
 
-    // Periods the page already renders from its recent index. Historical
-    // partitions covering these are never downloaded.
-    var covered = {};
-    allItems().forEach(function (item) {
-      var date = dateOf(item);
-      if (date.length >= 4) covered[date.slice(0, 4)] = true;
-      if (date.length >= 7) covered[date.slice(0, 7)] = true;
-    });
-
     var status = document.createElement("p");
     status.className = "archive-history-status";
+    status.setAttribute("role", "status");
     status.hidden = true;
     if (filter.parentNode) filter.parentNode.insertBefore(status, filter.nextSibling);
 
@@ -37,13 +28,11 @@
     function historyEnabled() { return !!(dataset && window.SiteArchiveHistory); }
 
     function showStatus(kind) {
-      var copy = window.SiteArchiveHistory
-        ? window.SiteArchiveHistory.labels(shortLanguage)
-        : { loading: "", error: "", empty: "", retry: "Retry" };
+      var copy = window.SiteArchiveHistory.labels(shortLanguage);
       status.className = "archive-history-status is-" + kind;
       status.textContent = "";
       var text = document.createElement("span");
-      text.textContent = kind === "loading" ? copy.loading : (kind === "error" ? copy.error : copy.empty);
+      text.textContent = copy[kind];
       status.appendChild(text);
       if (kind === "error") {
         var retry = document.createElement("button");
@@ -53,6 +42,7 @@
         retry.addEventListener("click", function () { refreshHistory(); });
         status.appendChild(retry);
       }
+      if (empty) empty.hidden = true;
       status.hidden = false;
     }
     function hideStatus() {
@@ -73,6 +63,8 @@
       filter.appendChild(wrapper);
       return select;
     }
+    var years = Array.from(new Set(dates().map(function (date) { return date.slice(0, 4); }))).sort().reverse();
+    if (!years.length && !historyEnabled()) { filter.hidden = true; return; }
     var yearSelect = makeSelect(yearLabel, "archive-date-filter__select archive-date-filter__year");
     var monthSelect = makeSelect(monthLabel, "archive-date-filter__select archive-date-filter__month");
     function addOption(select, value, label) {
@@ -81,21 +73,18 @@
       option.textContent = label;
       select.appendChild(option);
     }
-    var years = Array.from(new Set(dates().map(function (date) { return date.slice(0, 4); }))).sort().reverse();
-    if (!years.length && !historyEnabled()) return;
 
     // Years and months the archive holds but the recent index dropped. They are
     // added as soon as the (very small) manifest has been read.
-    var archiveMonths = {};
+    var archiveMonths = { all: [] };
     function rebuildYearOptions() {
       var current = yearSelect.value;
       yearSelect.textContent = "";
-      addOption(yearSelect, "all", allLabel + " " + yearLabel);
+      addOption(yearSelect, "all", language === "zh-CN" ? allLabel + yearLabel : "All years");
       years.forEach(function (year) { addOption(yearSelect, year, year); });
       yearSelect.value = years.indexOf(current) !== -1 ? current : "all";
     }
-    addOption(yearSelect, "all", allLabel + " " + yearLabel);
-    years.forEach(function (year) { addOption(yearSelect, year, year); });
+    rebuildYearOptions();
 
     function extendFromManifest() {
       if (!historyEnabled()) return;
@@ -109,6 +98,7 @@
           if (key.length >= 7) {
             if (!archiveMonths[year]) archiveMonths[year] = [];
             var month = key.slice(5, 7);
+            if (archiveMonths.all.indexOf(month) === -1) archiveMonths.all.push(month);
             if (archiveMonths[year].indexOf(month) === -1) archiveMonths[year].push(month);
           }
         });
@@ -127,7 +117,7 @@
         return year === "all" || date.slice(0, 4) === year;
       }).map(function (date) { return date.slice(5, 7); }).concat(archiveMonths[year] || []))).sort().reverse();
       monthSelect.textContent = "";
-      addOption(monthSelect, "all", allLabel + " " + monthLabel);
+      addOption(monthSelect, "all", language === "zh-CN" ? allLabel + monthLabel : "All months");
       months.forEach(function (month) {
         var label = new Intl.DateTimeFormat(language, { month: "long" }).format(new Date(2000, Number(month) - 1, 1));
         addOption(monthSelect, month, label);
@@ -150,7 +140,6 @@
           detail: { active: year !== "all" || month !== "all" }
         }));
       }
-      return visibleCount;
     }
 
     /* Pull an earlier period out of the JSONL archive, but only when the
@@ -159,27 +148,19 @@
       if (!historyEnabled()) return;
       var year = yearSelect.value;
       var token = ++historyToken;
-      if (year === "all" || (isFrontiers && loadedFrontierYears[year])) { hideStatus(); return; }
+      var month = monthSelect.value;
+      if (year === "all" && month === "all") { hideStatus(); return; }
       showStatus("loading");
-      // A recent paper does not imply that the whole yearly partition is loaded.
-      var coveredPeriods = isFrontiers ? loadedFrontierYears : covered;
-      window.SiteArchiveHistory.loadRange(dataset, year, monthSelect.value, coveredPeriods)
+      window.SiteArchiveHistory.loadRange(dataset, year, month)
         .then(function (records) {
           if (token !== historyToken) return;  // a newer selection won
+          hideStatus();
           var container = window.SiteArchiveHistory.containerFor(dataset);
-          if (!container) { hideStatus(); return; }
-          records.forEach(function (record) {
-            var date = record.date || record.published_at || "";
-            if (date.length >= 4) covered[date.slice(0, 4)] = true;
-            if (date.length >= 7) covered[date.slice(0, 7)] = true;
-          });
-          var rendered = window.SiteArchiveHistory.render(dataset, container, records, { language: shortLanguage });
-          populateMonths();
-          if (isFrontiers) loadedFrontierYears[year] = true;
-          var visibleCount = applyFilter();
-          if (rendered || (isFrontiers && visibleCount)) hideStatus();
-          else if (!records.length) showStatus("empty");
-          else hideStatus();
+          if (container && records.length) {
+            window.SiteArchiveHistory.render(dataset, container, records, { language: shortLanguage });
+            populateMonths();
+          }
+          applyFilter();
         })
         .catch(function () {
           // Keep whatever is already on screen; the retry button re-runs this.
@@ -193,10 +174,10 @@
     populateMonths();
     applyFilter();
     extendFromManifest();
-    }
-    if (document.readyState === "loading") {
-      document.addEventListener("DOMContentLoaded", initializeDateFilter, { once: true });
-    } else {
-      initializeDateFilter();
-    }
-  }());
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initializeDateFilter, { once: true });
+  } else {
+    initializeDateFilter();
+  }
+}());

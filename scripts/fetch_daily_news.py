@@ -15,12 +15,9 @@ from __future__ import annotations
 
 import html
 import argparse
-import json
-import os
 import re
 import sys
 import time
-import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime
@@ -52,8 +49,6 @@ SPACE_SOURCES = (
 )
 MAX_SPACE_PER_DAY = 8
 
-TRANSLATE_TIMEOUT = 20
-GTX_ENDPOINT = "https://translate.googleapis.com/translate_a/single"
 MAX_TRANSLATIONS_PER_RUN = 60
 CJK_RE = re.compile(r"[\u3400-\u9fff]")
 
@@ -129,7 +124,7 @@ def tidy_translation(value: str) -> str:
     return text
 
 
-def translate_via_models(text: str, token: str) -> str:
+def translate_via_models(text: str) -> str:
     return model_client.chat(
         [
             {
@@ -143,42 +138,23 @@ def translate_via_models(text: str, token: str) -> str:
             },
             {"role": "user", "content": text},
         ],
-        timeout=TRANSLATE_TIMEOUT,
     )
-
-
-def translate_via_gtx(text: str) -> str:
-    query = urllib.parse.urlencode(
-        {"client": "gtx", "sl": "en", "tl": "zh-CN", "dt": "t", "q": text}
-    )
-    request = urllib.request.Request(
-        f"{GTX_ENDPOINT}?{query}",
-        headers={"User-Agent": "HaoxiangLuo.github.io daily-news translator/1.0"},
-    )
-    with urllib.request.urlopen(request, timeout=TRANSLATE_TIMEOUT) as response:
-        body = json.loads(response.read().decode("utf-8"))
-    segments = body[0] if body else []
-    return "".join(segment[0] for segment in segments if segment and segment[0])
 
 
 def build_translator():
     """Return a callable that maps an English headline to Chinese (or "")."""
-    token = model_client.api_key()
-    # The original provider (GitHub Models) was retired on 2026-07-30, so a bare
-    # GITHUB_TOKEN is not a provider any more; without one the unauthenticated
-    # endpoint below stays the only source, exactly as before.
     enabled = model_client.configured()
 
     def translate(text: str) -> str:
-        if token and enabled:
+        if enabled:
             try:
-                result = tidy_translation(translate_via_models(text, token))
+                result = tidy_translation(translate_via_models(text))
                 if result:
                     return result
             except Exception as exc:
-                print(f"warning: github models translation failed: {exc}", file=sys.stderr)
+                print(f"warning: configured translation failed: {exc}", file=sys.stderr)
         try:
-            return tidy_translation(translate_via_gtx(text))
+            return tidy_translation(model_client.public_translate(text))
         except Exception as exc:
             print(f"warning: translate endpoint failed: {exc}", file=sys.stderr)
         return ""
@@ -240,9 +216,8 @@ def main() -> int:
     )
     args = parser.parse_args()
 
-    days = archived_days()
-
     if args.translate_only:
+        days = archived_days()
         filled = backfill_translations(days, build_translator())
         if args.dry_run:
             print(f"dry run: {filled} headlines would be translated")
@@ -279,7 +254,7 @@ def main() -> int:
     )
 
     if args.dry_run:
-        print(f"dry run: {len(items)} headlines and {len(space_items)} space items for {today}; archive holds {len(days)} days")
+        print(f"dry run: {len(items)} headlines and {len(space_items)} space items for {today}; archive holds {len(archived_days())} days")
         return 0
 
     # Archive first: the recent index is only ever generated from it.

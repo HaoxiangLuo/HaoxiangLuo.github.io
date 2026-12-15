@@ -13,15 +13,11 @@ Configuration (all read from the environment, never committed):
     TRANSLATE_BASE_URL   base URL of an OpenAI-compatible service, e.g.
                          https://api.groq.com/openai/v1
                          `/chat/completions` is appended when missing.
-    TRANSLATE_API_KEY    its API key. Falls back to GITHUB_MODELS_TOKEN and
-                         then GITHUB_TOKEN when those are all that is set.
+    TRANSLATE_API_KEY    the provider's own key; never use repository tokens.
     TRANSLATE_MODEL      the model id, default "gpt-4o-mini".
 
-Nothing is sent unless a provider is configured: `TRANSLATE_BASE_URL` or
-`TRANSLATE_API_KEY` must be present, otherwise `configured()` is False and the
-callers leave their fields pending. That keeps the old GITHUB_TOKEN-only
-workflows from spending a request per field on an endpoint that no longer
-serves inference.
+The model service requires both a URL and its own key. Collectors can still
+use their existing public translation fallback when either value is absent.
 """
 
 from __future__ import annotations
@@ -32,7 +28,6 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-DEFAULT_ENDPOINT = "https://models.github.ai/inference/chat/completions"
 DEFAULT_MODEL = "gpt-4o-mini"
 TIMEOUT = 20
 USER_AGENT = "HaoxiangLuo.github.io model client/1.0"
@@ -43,17 +38,14 @@ class ModelUnavailable(RuntimeError):
 
 
 def endpoint() -> str:
-    base = (os.environ.get("TRANSLATE_BASE_URL") or DEFAULT_ENDPOINT).strip().rstrip("/")
+    base = os.environ.get("TRANSLATE_BASE_URL", "").strip().rstrip("/")
+    if not base:
+        return ""
     return base if base.endswith("/chat/completions") else base + "/chat/completions"
 
 
 def api_key() -> str:
-    return (
-        os.environ.get("TRANSLATE_API_KEY")
-        or os.environ.get("GITHUB_MODELS_TOKEN")
-        or os.environ.get("GITHUB_TOKEN")
-        or ""
-    ).strip()
+    return os.environ.get("TRANSLATE_API_KEY", "").strip()
 
 
 def model() -> str:
@@ -61,12 +53,7 @@ def model() -> str:
 
 
 def configured() -> bool:
-    """True when a provider has been pointed at explicitly.
-
-    The default endpoint is the retired GitHub one, so a bare GITHUB_TOKEN is
-    not treated as a working provider.
-    """
-    return bool(os.environ.get("TRANSLATE_BASE_URL") or os.environ.get("TRANSLATE_API_KEY"))
+    return bool(endpoint() and api_key())
 
 
 def snippet(raw: bytes | str, limit: int = 200) -> str:
@@ -76,6 +63,8 @@ def snippet(raw: bytes | str, limit: int = 200) -> str:
 
 def chat(messages: list[dict], timeout: int = TIMEOUT, response_format: dict | None = None) -> str:
     """Return the assistant reply, or raise ModelUnavailable with the reason."""
+    if not configured():
+        raise ModelUnavailable("Missing provider URL or translation API key")
     request_body = {"model": model(), "messages": messages, "temperature": 0.2}
     if response_format:
         request_body["response_format"] = response_format

@@ -6,7 +6,6 @@
   if (!bar) return;
 
   var buttons = Array.prototype.slice.call(bar.querySelectorAll(".publication-filter__btn"));
-  var cards = Array.prototype.slice.call(document.querySelectorAll(".publication-card[data-year]"));
   var columns = Array.prototype.slice.call(document.querySelectorAll(".publication-column"));
   var articleList = document.querySelector(".publication-column--articles .publication-card-list");
   function rank(card) {
@@ -19,24 +18,44 @@
     }).forEach(function (card) { articleList.appendChild(card); });
   }
 
-  // Remember each column's count suffix ("work", "articles", "项成果", "篇论文")
-  // so the visible count can be recomputed on every filter change.
-  columns.forEach(function (column) {
-    var count = column.querySelector(".publication-section-heading small");
-    if (count) count.setAttribute("data-suffix", count.textContent.replace(/^\d+\s*/, ""));
-  });
+  const more = document.createElement("button");
+  more.type = "button";
+  more.className = "publication-more";
+  const zh = document.documentElement.lang.startsWith("zh");
+  let expanded = false;
+  let currentYear = "all";
+  if (articleList) {
+    articleList.id = "publication-articles";
+    more.setAttribute("aria-controls", articleList.id);
+    articleList.closest(".publication-board").appendChild(more);
+    more.addEventListener("click", function () {
+      expanded = !expanded;
+      applyFilter(currentYear);
+    });
+  }
 
   function applyFilter(year) {
-    cards.forEach(function (card) {
-      card.hidden = year !== "all" && card.getAttribute("data-year") !== year;
-    });
+    currentYear = year;
+    const matches = card => year === "all" || card.dataset.year === year;
     columns.forEach(function (column) {
-      var visible = column.querySelectorAll(".publication-card:not([hidden])").length;
-      column.hidden = visible === 0;
-      var count = column.querySelector(".publication-section-heading small");
-      if (count) {
-        var suffix = count.getAttribute("data-suffix") || "";
-        count.textContent = visible + (suffix ? " " + suffix : "");
+      const list = Array.from(column.querySelectorAll(".publication-card"));
+      const visible = list.filter(matches);
+      const articles = column.contains(articleList);
+      column.hidden = !visible.length;
+      list.forEach(card => {
+        card.hidden = !matches(card);
+        card.classList.remove("start-row");
+      });
+      if (articles) {
+        const extra = visible.slice(4);
+        extra.forEach((card, i) => {
+          card.hidden = !expanded;
+          card.classList.toggle("start-row", i % 2 === 0);
+        });
+        more.hidden = !extra.length;
+        more.setAttribute("aria-expanded", String(expanded));
+        more.textContent = expanded ? (zh ? "收起论文 −" : "Show fewer −")
+          : (zh ? "再看 " + extra.length + " 篇论文 ＋" : "Show " + extra.length + " more ＋");
       }
     });
   }
@@ -48,6 +67,7 @@
         other.classList.toggle("is-active", active);
         other.setAttribute("aria-pressed", active ? "true" : "false");
       });
+      expanded = false;
       applyFilter(button.getAttribute("data-year"));
     });
   });

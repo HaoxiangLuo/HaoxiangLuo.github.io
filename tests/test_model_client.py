@@ -21,7 +21,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 import model_client  # noqa: E402
 
-ENV_KEYS = ("TRANSLATE_BASE_URL", "TRANSLATE_API_KEY", "TRANSLATE_MODEL", "GITHUB_TOKEN")
+ENV_KEYS = ("TRANSLATE_BASE_URL", "TRANSLATE_API_KEY", "TRANSLATE_MODEL", "GITHUB_TOKEN", "GITHUB_MODELS_TOKEN")
 
 
 class FakeResponse(io.BytesIO):
@@ -49,14 +49,18 @@ class ClientTests(unittest.TestCase):
     def test_no_provider_configured_by_default(self):
         self.assertFalse(model_client.configured())
 
-    def test_base_url_alone_configures_a_provider(self):
+    def test_base_url_never_uses_repository_tokens(self):
         os.environ["TRANSLATE_BASE_URL"] = "https://api.example.com/v1"
-        self.assertTrue(model_client.configured())
+        os.environ["GITHUB_TOKEN"] = "example"
+        os.environ["GITHUB_MODELS_TOKEN"] = "example"
+        self.assertFalse(model_client.configured())
+        self.assertEqual(model_client.api_key(), "")
         self.assertEqual(model_client.endpoint(), "https://api.example.com/v1/chat/completions")
 
-    def test_api_key_alone_configures_a_provider(self):
+    def test_key_alone_has_no_default_destination(self):
         os.environ["TRANSLATE_API_KEY"] = "sk-test"
-        self.assertTrue(model_client.configured())
+        self.assertFalse(model_client.configured())
+        self.assertEqual(model_client.endpoint(), "")
 
     def test_github_token_written_into_the_key_variable_still_counts_as_unset(self):
         """The workflows must not pipe GITHUB_TOKEN into TRANSLATE_API_KEY.
@@ -71,7 +75,7 @@ class ClientTests(unittest.TestCase):
     def test_bare_github_token_is_not_a_provider(self):
         os.environ["GITHUB_TOKEN"] = "gho_example"
         self.assertFalse(model_client.configured())
-        self.assertEqual(model_client.api_key(), "gho_example")
+        self.assertEqual(model_client.api_key(), "")
 
     def test_explicit_key_wins_over_github_token(self):
         os.environ["GITHUB_TOKEN"] = "gho_example"
@@ -113,6 +117,14 @@ class ChatTests(unittest.TestCase):
             return FakeResponse(payload)
 
         model_client.urllib.request.urlopen = fake
+
+    def test_missing_provider_key_never_sends_a_request(self):
+        self.stub("unexpected")
+        os.environ["TRANSLATE_API_KEY"] = "  "
+        os.environ["GITHUB_TOKEN"] = "example"
+        with self.assertRaises(model_client.ModelUnavailable):
+            model_client.chat([])
+        self.assertEqual(self.sent, [])
 
     def test_reply_is_returned(self):
         self.stub("联合国儿童基金会实习生")

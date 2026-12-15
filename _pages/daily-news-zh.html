@@ -41,7 +41,7 @@ translation_url: /daily-news/
 
   <section class="daily-news-column daily-news-column--world">
     <h2 class="world-news-title">全球简讯</h2>
-    <p class="world-news-intro">来自 BBC、NPR、联合国新闻等公开信源的全球要闻，同样按日期归集，与左侧航天动态互为补充。</p>
+    <p class="world-news-intro">来自 BBC、NPR、联合国新闻等公开信源的全球要闻。</p>
     <div class="daily-news-archive">
       {% if news_days.size > 0 %}
         {% for day in news_days %}
@@ -63,3 +63,5 @@ translation_url: /daily-news/
 </div>
 
 <p class="daily-news-note">新闻标题由机器自动翻译，仅供参考，可能与原文有出入；点击标题可阅读来源语言原文。标题与链接归原发布机构所有；收录不代表本站赞同其观点。</p>
+
+<script src="{{ '/assets/js/news-columns.js' | relative_url }}" defer></script>

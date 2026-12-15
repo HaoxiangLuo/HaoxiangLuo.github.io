@@ -1,4 +1,4 @@
-<script type="module" src="{{ base_path }}/assets/js/main.min.js"></script>
+{% unless page.translation_url and page.path contains '_pages/' %}<script type="module" src="{{ base_path }}/assets/js/main.min.js"></script>{% endunless %}
 
 {% include analytics.html %}
 

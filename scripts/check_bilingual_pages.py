@@ -56,6 +56,7 @@ def navigation_sections() -> dict[str, list[tuple[str, str]]]:
         elif stripped.startswith("url:"):
             url = stripped.split(":", 1)[1].strip().strip('"').strip("'")
             sections[current].append((title, url))
+            title = ""
     return sections
 
 
@@ -78,12 +79,16 @@ def main() -> int:
     # silently disappears on one side of the site.
     sections = navigation_sections()
     main, main_zh = sections.get("main", []), sections.get("main_zh", [])
+    # Home is rendered separately in the masthead. Matching only the last
+    # path segment missed duplicate links, wrong locale prefixes and pages
+    # accidentally dropped from both menus.
+    expected = {en: zh for _, _, en, zh in PAIRS if en != "/"}
+    if len(main) != len(expected) or {url for _, url in main} != set(expected):
+        errors.append("_data/navigation.yml: main must link each non-home page exactly once")
     if len(main) != len(main_zh):
-        errors.append(
-            f"_data/navigation.yml: main has {len(main)} entries but main_zh has {len(main_zh)}"
-        )
+        errors.append("_data/navigation.yml: main and main_zh differ in length")
     for (en_title, en_url), (zh_title, zh_url) in zip(main, main_zh):
-        if en_url.rsplit("/", 2)[-2] != zh_url.rsplit("/", 2)[-2]:
+        if not en_title or not zh_title or expected.get(en_url) != zh_url:
             errors.append(
                 f"_data/navigation.yml: '{en_title}' ({en_url}) and '{zh_title}' ({zh_url}) do not match"
             )

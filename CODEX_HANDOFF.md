@@ -59,8 +59,10 @@
 - `_pages/academic-frontiers.html`、`_pages/academic-frontiers-zh.html`：十本核心期刊的最新论文归档。
 - `_data/navigation.yml`：导航项目。
 - `_includes/masthead.html`：顶部导航和语言控件。
-- `_sass/_content-refinements.scss`：当前主要页面组件和响应式样式。
-- `assets/css/main.scss`：全站基础样式及历史覆盖规则。
+- `_sass/_content-refinements.scss`：日期筛选、日志和新闻。
+- `_sass/_site-shell.scss`：共享导航、宽度、标题、页脚与动效。
+- `_sass/_home-reference.scss`、`_sass/_current-pages.scss`：分别维护首页及开发作品，按组件修改，不在入口叠加覆盖层。
+- `assets/css/main.scss`：基础主题与页面模块的导入入口。
 
 注意：英文 Study Notes 为兼容模板历史链接，源文件仍名为 `_pages/year-archive.html`，但其正式网址是 `/study-notes/`。不要因为文件名而误删或另建重复页面。修改双语路由后运行 `python3 scripts/check_bilingual_pages.py`。
 
@@ -107,8 +109,8 @@
 
 - 英文名称 Projects，沿用原 Study Notes 的源文件与路由；页面不再显示笔记、上传或添加链接入口，历史文章保留。
 - 使用 `_data/skills.yml` 与 `_includes/skills-library.html` 展示艾恩葛朗特和贾维斯，桌面双列、手机单列；实机媒体为卡片主体，功能概览默认在卡片底部展开，桌面双列卡片等高。
-- 游戏使用《从进入游戏到装备单手剑》约 29 秒实机录像，保留原声，手动播放，封面取自装备单手剑的画面；贾维斯展示用户选定的单张双语阅读截图，点击可看原图。
-- 首页论文下方的基金项目依据用户明确授权，仅显示 1 项主持与 2 项署名第四参与项目；原简历不得随网站发布。
+- 游戏使用 30 秒 Aincrad Pulse 实机预告片与配套封面，手动播放；贾维斯展示用户选定的单张双语阅读截图，点击可看原图。
+- 首页论文下方的基金项目依据用户明确授权，仅显示 1 项主持与 2 项署名第四参与项目；角色与基金全称同排，名称读取 fund_zh 和 fund_en，不加级别标签。原简历不得随网站发布。
 
 ## 9. 网站日志自动化
 
@@ -136,7 +138,7 @@
 - 数据文件：`_data/daily_news.json`
 - 抓取脚本：`scripts/fetch_daily_news.py`
 - 自动任务：`.github/workflows/daily-news.yml`
-- 首页组件：`_includes/daily-news-widget.html`
+- 仅每日新闻页使用，窄屏用 `assets/js/news-columns.js` 切换航天与全球新闻。
 
 工作流每天三次（上海时间 09:00 / 13:00 / 19:00）从公开 RSS 新闻源整理标题，按上海时区日期保存。数据先写入长期归档 `assets/data/archive/daily-news/YYYY-MM.jsonl`，再由归档生成近期索引。数据结构为：
 
@@ -178,7 +180,7 @@
 - 首页正文没有被人物面板强行拉高，没有异常底部留白。
 - Publications 卡片在桌面端双列、手机端单列，标签位置一致。
 - Site Log 能显示最新人工发布记录。
-- Daily News 能按日期显示历史记录，首页能显示当天或最近一期。
+- Daily News 能按日期显示历史记录，窄屏可切换航天与全球新闻。
 - Academic Frontiers 中英文页面卡片字段一致：英文页显示原文；中文页显示中文标题与中文摘要，并把英文原文一并保留（标题原文紧随译文，摘要原文在折叠块内），年月筛选可用。
 - Daily News、Academic Frontiers、Site Log 选中近期索引之外的年份或月份时，能显示"正在读取历史归档…"并加载出该分卷；失败时保留已有记录并给出重试按钮。
 - **`git push` 之后必须确认 Pages 构建成功**（见第 17 节）：本机没有 Ruby/Jekyll，模板错误在本地跑测试是查不出来的，只有线上构建会报。
@@ -229,7 +231,7 @@
 条目在原文之外带译文字段：`title` / `detail` 永远保留发布方原文，`title_zh` / `detail_zh` 由采集阶段的模型服务增量写入（`title_en` / `detail_en` 为将来的中文来源预留）。英文页按 `title_en → title`、`detail_en → detail` 显示，中文页按 `title_zh → title`、`detail_zh → detail` 显示，译文暂缺时回退原文。
 
 - 翻译只在 GitHub Actions 里进行，密钥放在仓库 secret 里，不会出现在仓库文件、页面或前端脚本中（配置方式见第 16 节）。
-- **没有未认证公共翻译接口作为静默兜底**：未配置模型服务或请求失败时该字段留为待翻译，下次运行继续补齐，页面临时显示原文并在说明里注明。
+- 未配置模型服务或请求失败时按第 16 节使用公共翻译接口。仍无译文时保留原文，下次继续补齐。
 - 每次运行最多翻译 `--max-translations`（默认 40）个文本字段，先补历史缺失再译当天新增；同一文本一次运行只请求一次；已有译文绝不覆盖。
 - `--translate-only` 只补译文不抓取，`--dry-run` 不写文件。
 - Opportunities 目前**不在** `scripts/archive_data.py` 的三层归档里（那里只有每日新闻、学界前沿、网站日志），`_data/opportunities.json` 仍是唯一存储；接入归档时把 `write_archive()` 换成 `archive_data.upsert(ROOT, "opportunities", records)` 即可，记录结构无需改变。
@@ -288,8 +290,8 @@ python tests/test_archive_data.py                 # 归档层单元测试
 
 | 环境变量 | 含义 | 未设置时 |
 | --- | --- | --- |
-| `TRANSLATE_BASE_URL` | OpenAI 兼容服务地址，如 `https://api.groq.com/openai/v1`；缺 `/chat/completions` 时自动补齐 | 回落到已下线的 GitHub Models 地址 |
-| `TRANSLATE_API_KEY` | 该服务的密钥 | 依次回落到 `GITHUB_MODELS_TOKEN`、`GITHUB_TOKEN` |
+| `TRANSLATE_BASE_URL` | OpenAI 兼容服务地址，如 `https://api.groq.com/openai/v1`；缺 `/chat/completions` 时自动补齐 | 不请求模型服务 |
+| `TRANSLATE_API_KEY` | 该服务的密钥 | 不请求模型服务，不使用仓库令牌 |
 | `TRANSLATE_MODEL` | 模型 id | `gpt-4o-mini` |
 
 工作流里读取的是仓库变量/密钥（`daily-news.yml`、`opportunities.yml`、`academic-frontiers.yml`、`site-log.yml` 四个文件的相关步骤）：
@@ -301,7 +303,7 @@ env:
   TRANSLATE_MODEL: ${{ vars.TRANSLATE_MODEL }}
 ```
 
-- **只设置 `GITHUB_TOKEN` 不算已配置**：旧 provider 已下线，脚本会直接跳过请求，字段留为待翻译，不会每天白跑几十次请求。
+- **必须同时设置 `TRANSLATE_BASE_URL` 与专用 `TRANSLATE_API_KEY`**：旧 provider 已下线，脚本会直接跳过请求，字段留为待翻译，不会每天白跑几十次请求。
 - 密钥只存在于仓库 secret，不会进入仓库文件、页面或前端脚本；页面只读已保存的数据。
 - 未配置或请求失败时：日志条目使用按改动区域生成的回退句，资讯字段走下面的公共接口。**任何情况下都不会写入错误译文**。
 - 每日新闻仍保留原有的未认证公共接口作为兜底，所以配置模型服务后质量会更好，不配置也不会中断。

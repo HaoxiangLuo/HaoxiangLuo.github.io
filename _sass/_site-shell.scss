@@ -1,0 +1,164 @@
+// Shared geometry. The canvas width includes neither the gutter nor the scrollbar.
+:root {
+  --ink: #121e32;
+  --muted: #566477;
+  --accent: #0064c9;
+  --line: rgba(30,62,106,.12);
+  --sky: #e5f1ff;
+  --gap: clamp(16px,1.45vw,24px);
+  --gutter: clamp(24px,4vw,80px);
+  --radius: 23px;
+  --canvas: 1520px;
+  --light: 0 6px 24px rgba(22,51,90,.045), 0 1px 3px rgba(22,51,90,.035);
+}
+@mixin surface {
+  background: #fff;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  box-shadow: var(--light);
+}
+html { font-size: 100%; scroll-padding-top: 90px; }
+@media (min-width: 1024px) { html { scrollbar-gutter: stable; } }
+body {
+  // Legacy posts set these two offsets inline for a fixed header and footer.
+  margin: 0; padding: 0; padding-top: 0 !important; margin-bottom: 0 !important; min-height: 100vh; display: flex; flex-direction: column;
+  background: linear-gradient(168deg,#e9f2ff 0%,#f8faff 35%,#f4f6fa 68%) no-repeat, #f4f6fa;
+  background-size: 100% 820px;
+  color: var(--ink); line-height: 1.55;
+  font-family: -apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;
+}
+h1,h2,h3,h4,button,select,input { font-family: inherit; }
+h1,h2,h3 { color: inherit; text-wrap: balance; }
+a, a:visited { color: var(--accent); text-underline-offset: .18em; }
+a:hover { color: #004a99; }
+button, summary { cursor: pointer; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid #2181e1; outline-offset: 3px; border-radius: 5px; }
+#main, .masthead__inner-wrap, .page__footer footer {
+  box-sizing: border-box;
+  width: calc(100% - 2 * var(--gutter));
+  max-width: var(--canvas);
+  padding: 0; margin: 0 auto;
+}
+#main { flex: 1 0 auto; animation: none; padding-block: clamp(26px,3vw,50px) 4rem; }
+#main::before, #main::after { display: none; }
+#main > .archive, #main > .page { float: none; width: 100%; padding: 0; margin: 0; min-width: 0; }
+#main > .page { max-width: 80ch; margin-inline: auto; }
+.archive :where(.projects-page,.frontiers-archive,.site-timeline,.site-log-toolbar,.daily-news-columns,.opps-protected) a { text-decoration: none; }
+.archive a:hover { text-decoration: underline; }
+.masthead {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(255,255,255,.82);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(24px) saturate(170%);
+  -webkit-backdrop-filter: blur(24px) saturate(170%);
+}
+#site-nav {
+  display: flex; align-items: center; gap: 3vw;
+  width: 100%; background: none; min-height: 68px;
+  .site-brand { display: inline-flex; align-items: center; color: var(--ink); font-size: 1.18rem; font-weight: 720; gap: .55rem; letter-spacing: -.035em; }
+  .site-brand svg { width: 34px; height: 34px; }
+  a { text-decoration: none; white-space: nowrap; margin: 0; }
+
+  .visible-links {
+    display: flex; align-items: center; justify-content: space-between;
+    list-style: none; padding: 0; margin: 0; flex: 1; gap: .25rem;
+  }
+  .visible-links > li { display: block; padding: 0; margin: 0; }
+  .visible-links > li > a {
+    display: block; font-size: clamp(.85rem,1vw,.97rem); font-weight: 550;
+    color: #334055; border-radius: 12px; padding: .6rem .85rem; line-height: 1.3;
+  }
+  .visible-links > li > a:hover, .language-toggle a:hover { color: var(--accent); background: #eff6ff; }
+  .visible-links > li.selected > a { background: var(--sky); color: #0059b6; font-weight: 700; }
+}
+.language-toggle__control {
+  display: grid; grid-template-columns: 1fr 1fr; border-radius: 50px;
+  background: #e9eef5; padding: 3px;
+}
+.language-toggle__option {
+  text-align: center; min-width: 40px; font-size: .8rem; font-weight: 650; line-height: 32px; border-radius: inherit;
+  &.is-active { color: white; background: linear-gradient(135deg,#1789f9,#005dc7); box-shadow: 0 2px 5px #006bbb38; }
+}
+.page__footer {
+  border-top: 1px solid var(--line); background: #eaf0f7; color: var(--muted);
+  font-size: .8rem; line-height: 1.7; padding-block: 1.65rem;
+  footer { display: flex; flex-wrap: wrap; gap: .7rem 2rem; align-items: center; justify-content: space-between; }
+  ul { list-style: none; display: flex; margin: 0; padding: 0; gap: 1rem; }
+  li { margin: 0; }
+  a { text-decoration: none; color: #27496c; }
+  a:hover { text-decoration: underline; }
+}
+// A single horizon across the five archive headings.
+.archive > .page__title {
+  display: flex; align-items: center; isolation: isolate; overflow: hidden; position: relative;
+  background: linear-gradient(105deg,#0b1c36,#143c71 54%,#2484cf 100%);
+  color: #fff; padding: 1.6rem clamp(24px,3.2vw,56px);
+  min-height: clamp(116px,10vw,160px);
+  font-size: clamp(2.2rem,3.3vw,3.55rem); line-height: 1.1; font-weight: 720; letter-spacing: -.038em;
+  margin: 0 0 1.6rem; border-radius: var(--radius); box-shadow: 0 12px 30px #0f3e7714;
+  &::after {
+    content: ""; position: absolute; inset: 0; z-index: -1;
+    background: url("/images/ridgeline.svg") no-repeat right center / auto 100%;
+    mask-image: linear-gradient(90deg,transparent 20%,#000 65%);
+  }
+}
+// Keep the section mark decorative and independent of the accessible title.
+@mixin section-mark($path) {
+  &::before {
+    content: ""; display: inline-block; width: 1.05em; height: 1.05em;
+    vertical-align: -.14em; margin-right: .38em;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23006cca' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.7'%3E%3Cpath d='#{$path}'/%3E%3C/svg%3E") center / contain no-repeat;
+  }
+}
+#home-publications-title { @include section-mark("M2 7L12 2.5 22 7 12 11.5Z M2 12L12 16.5 22 12 M2 17L12 21.5 22 17"); }
+#home-grants-title { @include section-mark("M2 8L12 2 22 8H2Z M5 11V18 M10 11V18 M14 11V18 M19 11V18 M2 21H22"); }
+#home-development-title { @include section-mark("M7 6L1.5 12 7 18 M17 6L22.5 12 17 18 M14 3L10 21"); }
+.world-news-title { @include section-mark("M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12 M2 12H22 M12 2Q3 12 12 22Q21 12 12 2"); }
+.space-news-title { @include section-mark("M20 12A8 8 0 1 1 4 12A8 8 0 1 1 20 12 M4 12C-9 33 32 5 20 7"); }
+:lang(zh) .page__title { letter-spacing: .015em; }
+@media (min-width: 768px) and (max-width: 1100px) {
+  #site-nav { gap: .65rem; }
+  #site-nav .site-brand span { display: none; }
+  #site-nav .visible-links > li > a { font-size: .8rem; padding-inline: .32rem; }
+  :root { --gutter: 20px; }
+}
+@media (max-width: 767px) {
+  :root { --gutter: 16px; --radius: 18px; --gap: 14px; }
+  html { scroll-padding-top: 109px; }
+  #site-nav { min-height: 0; gap: .4rem; }
+  #site-nav .site-brand { display: none; }
+  #site-nav .visible-links {
+    display: grid; grid-template-columns: auto auto auto min-content; gap: 2px; padding: 5px 0; justify-content: stretch;
+  }
+  #site-nav .visible-links > li > a {
+    font-size: clamp(.73rem,3.3vw,.91rem); padding: .15rem; min-height: 38px;
+    display: grid; place-items: center; border-radius: 10px; text-align: center; white-space: normal;
+  }
+  #site-nav .language-toggle { grid-column: 4; grid-row: 1 / 3; }
+  .language-toggle__control { grid-template-columns: 1fr; }
+  .language-toggle__option { min-width: 35px; line-height: 34px; }
+  #main { padding-block: 18px 2.5rem; }
+  .archive > .page__title { font-size: clamp(1.6rem,6.7vw,2rem); padding: 1rem; min-height: 94px; margin-bottom: 1rem; }
+  .archive > .page__title::after { mask-image: linear-gradient(90deg,transparent 37%,#000); }
+  .page__footer { font-size: .74rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #site-nav a, .disclosure-mark, .frontier-journal, .home-development__preview img, .publication-cover {
+    transition: color .2s, background-color .2s, border-color .2s, box-shadow .2s, transform .35s;
+  }
+  @media (hover: hover) {
+    .frontier-journal:hover { border-color: #99bfe3; box-shadow: 0 10px 34px #244e8512; }
+    .home-development__preview:hover img, .publication-card:hover .publication-cover { transform: scale(1.035); }
+  }
+  .archive > .page__title::after { animation: horizon-in .85s ease-out; }
+  .home-about::before { animation: summit-in 1s ease-out; }
+  @keyframes summit-in { from { transform: scale(1.045); } }
+  .home-media-dialog[open], .publication-title-dialog[open] { animation: enter-dialog .22s ease-out; }
+  @keyframes enter-dialog { from { opacity: 0; transform: translateY(10px) scale(.98); } }
+  @keyframes horizon-in { from { transform: translateX(3%); opacity: .4; } }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

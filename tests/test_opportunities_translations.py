@@ -16,6 +16,7 @@ import json
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -65,6 +66,25 @@ def item(**overrides) -> dict:
     }
     base.update(overrides)
     return base
+
+
+class ArchiveRepairTests(unittest.TestCase):
+    def test_duplicate_only_repair_is_saved_once(self):
+        with (
+            patch.object(opps, "OUTPUT") as output,
+            patch.object(opps, "build_translator", return_value=FakeTranslator()),
+            patch.object(opps, "collect_un_candidates", return_value=([], set())),
+            patch.object(opps, "gather", return_value=[]),
+            patch.object(opps, "write_archive") as save,
+        ):
+            output.read_text.return_value = json.dumps(sections_with(item(), item()))
+            self.assertEqual(opps.main([]), 0)
+            save.assert_called_once()
+            repaired = save.call_args.args[0]
+            self.assertEqual(repaired["internships"], sections_with(item())["internships"])
+            output.read_text.return_value = json.dumps(repaired)
+            self.assertEqual(opps.main([]), 0)
+            save.assert_called_once()
 
 
 class BackfillTests(unittest.TestCase):
@@ -167,9 +187,11 @@ class TranslatorSafetyTests(unittest.TestCase):
         translator = opps.Translator(token="fake")
         self.assertFalse(translator.translatable("x" * (opps.MAX_SOURCE_CHARS + 1)))
 
-    def test_without_a_token_nothing_is_requested(self):
+    @patch.object(opps.model_client, "public_translate", return_value="")
+    def test_without_a_token_only_the_public_endpoint_is_used(self, public):
         translator = opps.Translator(token="")
         self.assertEqual(translator.translate("WHS Intern", "zh"), "")
+        public.assert_called_once_with("WHS Intern", "zh")
         self.assertEqual(translator.calls, 0)
         self.assertEqual(translator.pending, 1)
 
@@ -183,13 +205,15 @@ class TranslatorSafetyTests(unittest.TestCase):
         self.assertEqual(seen, ["WHS Intern"])
         self.assertEqual(translator.calls, 1)
 
-    def test_a_failed_request_is_not_retried_forever(self):
+    @patch.object(opps.model_client, "public_translate", return_value="")
+    def test_a_failed_request_is_not_retried_forever(self, public):
         translator = opps.Translator(token="fake")
         attempts: list[str] = []
         translator._request = lambda text, target: attempts.append(text) or "WHS Intern"
 
         self.assertEqual(translator.translate("WHS Intern", "zh"), "")
         self.assertEqual(len(attempts), opps.TRANSLATE_ATTEMPTS)
+        public.assert_called_once_with("WHS Intern", "zh")
         self.assertEqual(translator.pending, 1)
 
 

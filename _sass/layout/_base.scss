@@ -341,10 +341,10 @@ nav {
     }
   }
 
-/* Global animation transition */
-b, i, strong, em, blockquote, p, q, span, figure, img, h1, h2, header, input, a, tr, td, form button, input[type="submit"], .btn, .highlight, .archive__item-teaser {
-  -webkit-transition: $global-transition;
-  transition: $global-transition;
+/* Only interactive elements transition. Size transitions break line-clamp
+   measurements and move grid rows during responsive layout changes. */
+a, .btn, button, summary {
+  transition: color .18s, background-color .18s, border-color .18s;
 }
 
 /* ==========================================================================

@@ -176,6 +176,10 @@ exclude:
   - assets/js/_main.js
   - assets/js/plugins
   - assets/js/vendor
+  - AGENTS.md
+  - CODEX_HANDOFF.md
+  - tests
+  - scripts
   - CHANGELOG
   - Capfile
   - config

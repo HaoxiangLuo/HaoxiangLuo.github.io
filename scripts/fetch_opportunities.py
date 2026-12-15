@@ -308,11 +308,10 @@ class Translator:
             address = socket.gethostbyname(host)
         except Exception as exc:  # noqa: BLE001
             address = f"dns failed: {exc}"
-        proxies = {
-            name: os.environ[name]
-            for name in ("http_proxy", "https_proxy", "HTTP_PROXY", "HTTPS_PROXY")
+        proxies = [
+            name for name in ("http_proxy", "https_proxy", "HTTP_PROXY", "HTTPS_PROXY")
             if os.environ.get(name)
-        }
+        ]
         print(
             f"warning: translation host {host} -> {address}; proxy env {proxies or 'none'}",
             file=sys.stderr,
@@ -320,11 +319,7 @@ class Translator:
 
 
 def build_translator() -> Translator:
-    """Build the translator from the provider the workflow configured.
-
-    Without a configured provider the translator stays offline, so the run
-    leaves every field pending instead of spending a request per field.
-    """
+    """Use the configured provider first, then the public translation fallback."""
     if not model_client.configured():
         print(
             "note: no translation provider configured (set TRANSLATE_BASE_URL and "
@@ -777,18 +772,18 @@ def append_new(days: list[dict], candidates: list[dict], today: str) -> int:
     known = archive_keys(days)
     fresh: list[dict] = []
     for candidate in candidates:
-        if item_key(candidate) in known:
+        key = item_key(candidate)
+        if key in known:
             continue
-        known.add(item_key(candidate))
+        known.add(key)
         fresh.append(candidate)
     if not fresh:
         return 0
     for day in days:
         if day.get("date") == today:
-            existing = archive_keys([day])
-            fresh_today = [item for item in fresh if item_key(item) not in existing]
-            day["items"].extend(fresh_today)
-            return len(fresh_today)
+            # archive_keys(days) already covers today's bucket.
+            day["items"].extend(fresh)
+            return len(fresh)
     days.insert(0, {"date": today, "items": fresh})
     days.sort(key=lambda day: day.get("date", ""), reverse=True)
     del days[MAX_DAYS:]
@@ -816,12 +811,10 @@ def main(argv: list[str] | None = None) -> int:
         "internships": raw.get("internships") if isinstance(raw.get("internships"), list) else [],
         "academia": raw.get("academia") if isinstance(raw.get("academia"), list) else [],
     }
-    normalised = {name: normalise_days(days) for name, days in sections.items()}
-    # A copy, not the same list: append_new edits in place, so the "did
-    # normalising repair anything" comparison needs the pre-normalised state.
-    before = {name: copy.deepcopy(value) for name, value in normalised.items()}
-    sections.update(normalised)
-    migrated = migrate_un_items(sections)
+    # Compare with the unmodified input, including duplicate-only repairs.
+    before = copy.deepcopy(sections)
+    sections = {name: normalise_days(days) for name, days in sections.items()}
+    migrate_un_items(sections)
 
     translator = build_translator()
 
@@ -899,8 +892,7 @@ def main(argv: list[str] | None = None) -> int:
     # stays exactly as it was. It is only rewritten when the day added
     # something, when normalising repaired a duplicate date or item, or when a
     # translation was filled in.
-    repaired = any(before[name] != sections[name] for name in before) or migrated or refreshed
-    if added_intern == 0 and added_academia == 0 and not repaired and not (fresh["titles"] or fresh["details"]):
+    if sections == before:
         print("nothing new to record; archive left unchanged")
         return 0
 
