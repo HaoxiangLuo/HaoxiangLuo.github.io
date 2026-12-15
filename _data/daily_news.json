@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T17:00:49+08:00",
+  "updated_at": "2026-12-15T22:09:32+08:00",
   "days": [
     {
       "date": "2026-12-15",
@@ -11,10 +11,28 @@
           "title_zh": "普京在 G20 峰会上发表讲话后，特朗普表示“需要两个人跳探戈”才能结束乌克兰战争"
         },
         {
-          "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+          "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
-          "title_zh": "为亚马逊全球而战的巴西酋长拉奥尼去世，享年 94 岁"
+          "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+          "title_zh": "印度地雷爆炸后，救援人员竞相救援数十名被困地下的人"
+        },
+        {
+          "title": "Child homicide rates in Latin America and Caribbean triple global average",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169003",
+          "title_zh": "拉丁美洲和加勒比地区的儿童凶杀率是全球平均水平的三倍"
+        },
+        {
+          "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "特朗普和习近平今年第四次会面有何利害关系？"
+        },
+        {
+          "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+          "title_zh": "G20 峰会一开始就出现了明显缺席的情况。并且，青少年在梁杀害中将被指控为成年人"
         },
         {
           "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
@@ -23,54 +41,36 @@
           "title_zh": "监督机构告诉安理会，叙利亚又发现两枚疑似化学炸弹"
         },
         {
-          "title": "US signs trade deals with Vietnam and India at G20",
+          "title": "Russia and Ukraine to swap 3,000 prisoners in largest exchange of war",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "美国在G20峰会上与越南和印度签署贸易协议"
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "俄罗斯和乌克兰将交换3000名囚犯，这是最大规模的交战"
         },
         {
-          "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+          "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
-          "title_zh": "以色列新政府与内塔尼亚胡决裂，10月7日启动调查"
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+          "title_zh": "英伟达合作伙伴超微在芯片走私审查中加大游说力度"
         },
         {
           "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
           "source": "UN News",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169001",
           "title_zh": "世界新闻简讯：乌克兰战争“针对平民”、刚果民主共和国战斗扰乱医疗保健、阿富汗冬季困难"
-        },
-        {
-          "title": "Diplomacy and Trump branding collide at G20 summit",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-          "title_zh": "G20峰会上外交与特朗普品牌的碰撞"
-        },
-        {
-          "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
-          "title_zh": "特朗普在佛罗里达州主持 G20 峰会。而且，白宫为丽莎·库克举行了“听证会"
-        },
-        {
-          "title": "‘Imperfect, yes. But indispensable’: Guterres reflects on a decade leading the UN",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169000",
-          "title_zh": "‘不完美，是的。但不可或缺”：古特雷斯回顾领导联合国的十年"
         }
       ],
       "space_items": [
         {
-          "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+          "title": "Hubble Reveals the Darker Side of Star Formation",
           "source": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
-          "title_zh": "APOD：2026 年 12 月 15 日——旋转太阳上的细丝"
+          "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+          "title_zh": "哈勃揭示了恒星形成的黑暗面"
         },
         {
-          "title": "On this day in space! Dec. 14, 1962: NASA's Mariner 2 spacecraft flies by Venus to make the 1st successful interplanetary flyby",
+          "title": "Kazakhstan, home of Baikonur Cosmodrome, signs US-led Artemis Accords for moon exploration",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-14-2026",
-          "title_zh": "在太空的这一天！ 1962 年 12 月 14 日：美国宇航局水手 2 号宇宙飞船飞越金星，完成第一次成功的行星际飞越"
+          "url": "https://www.space.com/space-exploration/artemis/kazakhstan-home-of-baikonur-cosmodrome-signs-us-led-artemis-accords-for-moon-exploration",
+          "title_zh": "拜科努尔航天发射场所在地哈萨克斯坦签署了美国主导的月球探索阿耳忒弥斯协议"
         },
         {
           "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
@@ -85,22 +85,22 @@
           "title_zh": "太空发展局的下一步是什么"
         },
         {
-          "title": "The Rise of Astrosociology: The Human Condition and AI Stress Tools in Space",
+          "title": "Trappist-1 System Could Be Plagued By False Positive Biosignatures, Says Paper",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/the-rise-of-astrosociology-the-human-condition-and-ai-stress-tools-in-space",
-          "title_zh": "天体社会学的兴起：太空中的人类状况和人工智能压力工具"
+          "url": "https://www.universetoday.com/articles/trappist-1-system-could-be-plagued-by-false-positive-biosignatures-says-paper",
+          "title_zh": "论文称 Trappist-1 系统可能受到假阳性生物特征的困扰"
         },
         {
-          "title": "Many Shades of Lake Magadi",
+          "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
           "source": "NASA",
-          "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
-          "title_zh": "马加迪湖的多种色调"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+          "title_zh": "APOD：2026 年 12 月 15 日——旋转太阳上的细丝"
         },
         {
-          "title": "SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (video, photos)",
+          "title": "Astronomers discover 2 supermassive black holes are locked in a record-breaking cosmic embrace",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos",
-          "title_zh": "SpaceX 发射超级重型火箭，欢迎不同的星舰助推器抵达佛罗里达州进行第一次太空海岸发射（视频、照片）"
+          "url": "https://www.space.com/astronomy/black-holes/astronomers-discover-2-supermassive-black-holes-are-locked-in-a-record-breaking-cosmic-embrace",
+          "title_zh": "天文学家发现两个超大质量黑洞被锁定在破纪录的宇宙拥抱中"
         },
         {
           "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
