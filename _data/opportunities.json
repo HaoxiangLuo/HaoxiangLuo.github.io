@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T00:19:12+08:00",
+  "updated_at": "2026-12-15T11:16:16+08:00",
   "internships": [
     {
       "date": "2026-12-15",
@@ -74,7 +74,8 @@
             "明确接受博士候选人申请。"
           ],
           "extended": false,
-          "excluded": false
+          "excluded": false,
+          "title_zh": "无薪实习 - OCIO 运营人工智能代理和调度支持实习生（瑞士日内瓦）"
         },
         {
           "title": "Communication and Social Media Intern",
@@ -141,7 +142,9 @@
             "明确接受博士候选人申请。"
           ],
           "extended": false,
-          "excluded": false
+          "excluded": false,
+          "title_zh": "传播和社交媒体实习生",
+          "last_seen": "2026-12-15"
         },
         {
           "title": "CITES Intern - Outreach and Projects Unit (2 positions)",
@@ -209,7 +212,150 @@
             "明确接受博士候选人申请。"
           ],
           "extended": false,
-          "excluded": false
+          "excluded": false,
+          "title_zh": "CITES 实习生 - 外展和项目部门（2 个职位）",
+          "last_seen": "2026-12-15"
+        },
+        {
+          "title": "Communications Intern",
+          "url": "https://careers.un.org/job/289956",
+          "detail": "UN Secretariat · NEW YORK · Onsite · Deadline not stated · 4-6 months · Stipend not stated",
+          "detail_zh": "联合国秘书处 · 纽约 · 现场办公 · 截止日期未说明 · 4-6 个月 · 津贴未说明",
+          "source": "UN Secretariat",
+          "source_zh": "联合国秘书处",
+          "org": "un",
+          "group": "un",
+          "job_id": "289956",
+          "type": "internship",
+          "type_label": "Internship",
+          "type_zh": "实习",
+          "areas": [
+            "communication",
+            "governance",
+            "media",
+            "research"
+          ],
+          "areas_zh": "传播、数字治理、传媒、研究",
+          "location": "NEW YORK",
+          "city": "NEW YORK",
+          "country": "NEW YORK",
+          "region": "",
+          "mode": "onsite",
+          "mode_zh": "现场办公",
+          "department": "Department of Global Communications",
+          "eligibility": [
+            "phd",
+            "master",
+            "graduate"
+          ],
+          "eligibility_zh": "博士在读、硕士在读、应届毕业生",
+          "phd_ok": true,
+          "duration": "4-6 months",
+          "stipend": "unknown",
+          "stipend_zh": "津贴未说明",
+          "stipend_amount": "",
+          "language": "English or French",
+          "posted": "",
+          "deadline": "",
+          "days_left": null,
+          "open": true,
+          "closing": false,
+          "urgent": false,
+          "score90": true,
+          "score80": true,
+          "score70": true,
+          "status": "open",
+          "status_zh": "开放申请",
+          "sort_date": "2026-12-15",
+          "found": "2026-12-15",
+          "score": 100,
+          "tier": "exceptional",
+          "tier_zh": "极高匹配",
+          "tier_en": "Exceptional match",
+          "reasons": [
+            "The post sits in communication, which matches the profile directly.",
+            "The description covers social media, audience, global communication.",
+            "Doctoral candidates are explicitly eligible."
+          ],
+          "reasons_zh": [
+            "岗位属于传播方向，与申请者背景直接对口。",
+            "岗位职责涉及社交媒体、受众、全球传播。",
+            "明确接受博士候选人申请。"
+          ],
+          "extended": false,
+          "excluded": false,
+          "title_zh": "通讯实习生",
+          "last_seen": "2026-12-15"
+        },
+        {
+          "title": "PSP Fundraising Intern (Donor Care & Development)",
+          "url": "https://unhcr.wd3.myworkdayjobs.com/en-US/External/job/Kuala-Lumpur-Malaysia/PSP-Fundraising-Intern--Donor-Care---Development-_JR2670403-1",
+          "detail": "UNHCR · Kuala Lumpur, Malaysia · Remote · Apply by 2026-12-27 · 8 months · Stipend not stated",
+          "detail_zh": "联合国难民署 · 马来西亚吉隆坡 · 远程 · 截止 2026-12-27 · 8 个月 · 津贴未说明",
+          "source": "UNHCR",
+          "source_zh": "联合国难民署",
+          "org": "unhcr",
+          "group": "un",
+          "job_id": "JR2670403",
+          "type": "internship",
+          "type_label": "Internship",
+          "type_zh": "实习",
+          "areas": [
+            "communication",
+            "data",
+            "media",
+            "research"
+          ],
+          "areas_zh": "传播、数据、传媒、研究",
+          "location": "Kuala Lumpur, Malaysia",
+          "city": "Kuala Lumpur",
+          "country": "Malaysia",
+          "region": "Asia",
+          "mode": "remote",
+          "mode_zh": "远程",
+          "department": "",
+          "eligibility": [
+            "master",
+            "graduate"
+          ],
+          "eligibility_zh": "硕士在读、应届毕业生",
+          "phd_ok": false,
+          "duration": "8 months",
+          "stipend": "unknown",
+          "stipend_zh": "津贴未说明",
+          "stipend_amount": "",
+          "language": "",
+          "posted": "",
+          "deadline": "2026-12-27",
+          "days_left": 12,
+          "open": true,
+          "closing": false,
+          "urgent": false,
+          "score90": false,
+          "score80": false,
+          "score70": true,
+          "status": "open",
+          "status_zh": "开放申请",
+          "sort_date": "2026-12-15",
+          "found": "2026-12-15",
+          "score": 70,
+          "tier": "good",
+          "tier_zh": "较高匹配",
+          "tier_en": "Good match",
+          "reasons": [
+            "The post sits in communication, which matches the profile directly.",
+            "The description covers social media, audience.",
+            "It accepts Master's / PhD students."
+          ],
+          "reasons_zh": [
+            "岗位属于传播方向，与申请者背景直接对口。",
+            "岗位职责涉及社交媒体、受众。",
+            "明确接受硕士或博士在读学生。"
+          ],
+          "extended": false,
+          "excluded": false,
+          "title_zh": "PSP 筹款实习生（捐助者关怀与发展）",
+          "last_seen": "2026-12-15"
         }
       ]
     },
