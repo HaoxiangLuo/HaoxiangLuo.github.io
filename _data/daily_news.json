@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-15T11:03:04+08:00",
+  "updated_at": "2026-12-15T16:04:03+08:00",
   "days": [
     {
       "date": "2026-12-15",
       "items": [
         {
-          "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "普京告诉G20乌克兰战争不是入侵，伯纳姆敦促他“立即停止杀戮"
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+          "title_zh": "普京在 G20 峰会上发表讲话后，特朗普表示“需要两个人跳探戈”才能结束乌克兰战争"
         },
         {
           "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
@@ -23,10 +23,10 @@
           "title_zh": "监督机构告诉安理会，叙利亚又发现两枚疑似化学炸弹"
         },
         {
-          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "title": "US signs trade deals with Vietnam and India at G20",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-          "title_zh": "中国地震已造成61人死亡 救援人员在寒冷天气中搜寻幸存者"
+          "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "美国在G20峰会上与越南和印度签署贸易协议"
         },
         {
           "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
@@ -41,10 +41,10 @@
           "title_zh": "世界新闻简讯：乌克兰战争“针对平民”、刚果民主共和国战斗扰乱医疗保健、阿富汗冬季困难"
         },
         {
-          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+          "title": "Diplomacy and Trump branding collide at G20 summit",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "以色列新内阁批准对 2023 年 10 月 7 日袭击事件进行调查"
+          "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+          "title_zh": "G20峰会上外交与特朗普品牌的碰撞"
         },
         {
           "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
@@ -61,10 +61,10 @@
       ],
       "space_items": [
         {
-          "title": "NASA Invites Media to Boeing’s Starliner Launch",
+          "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
           "source": "NASA",
-          "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-          "title_zh": "美国宇航局邀请媒体观看波音公司的星际客机发射"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+          "title_zh": "APOD：2026 年 12 月 15 日——旋转太阳上的细丝"
         },
         {
           "title": "On this day in space! Dec. 14, 1962: NASA's Mariner 2 spacecraft flies by Venus to make the 1st successful interplanetary flyby",
@@ -91,10 +91,10 @@
           "title_zh": "天体社会学的兴起：太空中的人类状况和人工智能压力工具"
         },
         {
-          "title": "Cyclones Spinning in Opposite Directions",
+          "title": "Many Shades of Lake Magadi",
           "source": "NASA",
-          "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
-          "title_zh": "旋风分离器沿相反方向旋转"
+          "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+          "title_zh": "马加迪湖的多种色调"
         },
         {
           "title": "SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (video, photos)",
