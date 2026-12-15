@@ -36,10 +36,10 @@
         {% if skill.notes_path %}
           {% assign reader_url = skill.notes_path %}
           {% if page.lang == 'zh' %}{% assign reader_url = reader_url | prepend: '/zh' %}{% endif %}
-          <a class="skill-entry__reader" href="{{ reader_url | relative_url }}">
+          <a class="skill-entry__reader" href="{{ reader_url | relative_url }}"
+             title="{% if page.lang == 'zh' %}{{ site.data.aincrad_notes.size }} 个主题{% else %}{{ site.data.aincrad_notes.size }} topics in Chinese{% endif %}">
             <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>
-            <span>{% if page.lang == 'zh' %}开发与学习笔记{% else %}Development &amp; Learning Notes{% endif %}</span>
-            <small>{% if page.lang == 'zh' %}{{ site.data.aincrad_notes.size }} 个主题{% else %}中文{% endif %}</small>
+            <span>{% if page.lang == 'zh' %}开发历程{% else %}Development Journey{% endif %}</span>
             <span aria-hidden="true">›</span>
           </a>
         {% endif %}

@@ -98,21 +98,25 @@
 
 .skill-entry__footer .skill-entry__reader {
   grid-area: 2 / 1;
-  display: flex;
-  align-items: center;
-  gap: .65rem;
-  padding: .7rem .85rem;
+  justify-self: center;
+  display: inline-grid;
+  grid-template-columns: 1.25rem minmax(0, auto) 1.25rem;
+  place-items: center;
+  gap: .6rem;
+  max-width: 100%;
+  min-height: 44px;
+  text-align: center;
+  padding: .7rem 1rem;
   margin: .4rem 0;
   background: rgba(136,194,255,.12);
   border: 1px solid rgba(179,215,255,.21);
-  border-radius: 13px;
+  border-radius: 999px;
   font-weight: 600;
   font-size: .95rem;
   color: #fff;
   line-height: 1.4;
   &:hover { background: rgba(136,194,255,.22); text-decoration: none; }
-  svg, small { color: #b8dcff; flex-shrink: 0; }
-  small { margin-left: auto; font-size: .78rem; font-weight: 500; }
+  svg, span:last-child { color: #b8dcff; }
   span:last-child { font-size: 1.4rem; line-height: 1; }
 }
 
