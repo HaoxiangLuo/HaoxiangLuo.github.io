@@ -45,6 +45,21 @@
     "show_details": true
   },
   {
+    "sha": "4b5212f",
+    "url": "https://github.com/HaoxiangLuo/HaoxiangLuo.github.io/commit/4b5212f3bce44fa1bf7ab58cc897d2b413b7c55e",
+    "date": "2026-12-15",
+    "message": "将艾恩格朗特入口和阅读页改名为开发历程，居中项目按钮",
+    "title_zh": "艾恩格朗特入口改名为“开发历程”并居中",
+    "title_en": "A centered Development Journey button for Aincrad",
+    "story_zh": "对艾恩格朗特的入口进行了更名和居中调整，使“开发历程”按钮与项目卡片的中线对齐。",
+    "story_en": "Renamed and centered the Development Journey button in the Aincrad project card.",
+    "purpose_zh": "让项目入口与打开后的页面标题一致，方便读者确认自己所在的栏目。",
+    "purpose_en": "The button and reading page share a title so readers can recognize the section they opened.",
+    "details_zh": "中英文按钮和阅读页标题分别改为“开发历程”和“Development Journey”。按钮沿用书本图标，左右图标等宽，主题数移至悬停提示。原有链接、分类与搜索保持不变。",
+    "details_en": "The project button and page title now read “开发历程” in Chinese and “Development Journey” in English. Equal space on each side centers the text between the book and arrow icons. The tooltip shows the topic count. Links, categories and search remain unchanged.",
+    "show_details": true
+  },
+  {
     "date": "2026-12-14",
     "title_zh": "调整了网站内容",
     "title_en": "Refined site content",
