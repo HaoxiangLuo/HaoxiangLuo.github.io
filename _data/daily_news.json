@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T06:13:26+08:00",
+  "updated_at": "2026-12-15T11:03:04+08:00",
   "days": [
     {
       "date": "2026-12-15",
@@ -7,89 +7,106 @@
         {
           "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "普京告诉G20乌克兰战争不是入侵，伯纳姆敦促他“立即停止杀戮"
         },
         {
           "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies"
+          "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+          "title_zh": "为亚马逊全球而战的巴西酋长拉奥尼去世，享年 94 岁"
+        },
+        {
+          "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169002",
+          "title_zh": "监督机构告诉安理会，叙利亚又发现两枚疑似化学炸弹"
         },
         {
           "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "title_zh": "中国地震已造成61人死亡 救援人员在寒冷天气中搜寻幸存者"
         },
         {
           "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+          "title_zh": "以色列新政府与内塔尼亚胡决裂，10月7日启动调查"
+        },
+        {
+          "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169001",
+          "title_zh": "世界新闻简讯：乌克兰战争“针对平民”、刚果民主共和国战斗扰乱医疗保健、阿富汗冬季困难"
         },
         {
           "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "以色列新内阁批准对 2023 年 10 月 7 日袭击事件进行调查"
         },
         {
           "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing"
+          "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+          "title_zh": "特朗普在佛罗里达州主持 G20 峰会。而且，白宫为丽莎·库克举行了“听证会"
         },
         {
-          "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Trump's Florida G20 summit begins Monday with some notable absences",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit"
-        },
-        {
-          "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
+          "title": "‘Imperfect, yes. But indispensable’: Guterres reflects on a decade leading the UN",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169000",
+          "title_zh": "‘不完美，是的。但不可或缺”：古特雷斯回顾领导联合国的十年"
         }
       ],
       "space_items": [
         {
-          "title": "Cyclones Spinning in Opposite Directions",
+          "title": "NASA Invites Media to Boeing’s Starliner Launch",
           "source": "NASA",
-          "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/"
+          "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+          "title_zh": "美国宇航局邀请媒体观看波音公司的星际客机发射"
         },
         {
           "title": "On this day in space! Dec. 14, 1962: NASA's Mariner 2 spacecraft flies by Venus to make the 1st successful interplanetary flyby",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-14-2026"
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-14-2026",
+          "title_zh": "在太空的这一天！ 1962 年 12 月 14 日：美国宇航局水手 2 号宇宙飞船飞越金星，完成第一次成功的行星际飞越"
         },
         {
           "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
+          "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+          "title_zh": "SpaceX 的 Starship Super Heavy 助推器抵达佛罗里达州进行发射前测试"
         },
         {
           "title": "What comes next for the Space Development Agency",
           "source": "SpaceNews",
-          "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/"
+          "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
+          "title_zh": "太空发展局的下一步是什么"
         },
         {
-          "title": "Hunting Hidden Black Holes With Space-Based Atomic Clocks",
+          "title": "The Rise of Astrosociology: The Human Condition and AI Stress Tools in Space",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/hunting-hidden-black-holes-with-space-based-atomic-clocks"
+          "url": "https://www.universetoday.com/articles/the-rise-of-astrosociology-the-human-condition-and-ai-stress-tools-in-space",
+          "title_zh": "天体社会学的兴起：太空中的人类状况和人工智能压力工具"
         },
         {
-          "title": "NASA Data to Discovery Challenge",
+          "title": "Cyclones Spinning in Opposite Directions",
           "source": "NASA",
-          "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/"
+          "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+          "title_zh": "旋风分离器沿相反方向旋转"
         },
         {
           "title": "SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (video, photos)",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos"
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos",
+          "title_zh": "SpaceX 发射超级重型火箭，欢迎不同的星舰助推器抵达佛罗里达州进行第一次太空海岸发射（视频、照片）"
         },
         {
           "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/"
+          "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+          "title_zh": "SpaceX 为太空军发射卫星以帮助追踪空中目标"
         }
       ]
     },
@@ -288,7 +305,8 @@
         {
           "title": "Could a Spacecraft Surf Its Own Gravitational Waves?",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/could-a-spacecraft-surf-its-own-gravitational-waves"
+          "url": "https://www.universetoday.com/articles/could-a-spacecraft-surf-its-own-gravitational-waves",
+          "title_zh": "宇宙飞船能在自身的引力波中冲浪吗？"
         },
         {
           "title": "APOD: 2026 December 12 – Phaethon’s Brood",
