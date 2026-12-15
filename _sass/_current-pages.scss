@@ -96,6 +96,26 @@
 }
 .skill-entry__features ul { margin: 0 0 .65rem; padding-top: .65rem; border-top: 1px solid #e8e9ec; }
 
+.skill-entry__footer .skill-entry__reader {
+  grid-area: 2 / 1;
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  padding: .7rem .85rem;
+  margin: .4rem 0;
+  background: rgba(136,194,255,.12);
+  border: 1px solid rgba(179,215,255,.21);
+  border-radius: 13px;
+  font-weight: 600;
+  font-size: .95rem;
+  color: #fff;
+  line-height: 1.4;
+  &:hover { background: rgba(136,194,255,.22); text-decoration: none; }
+  svg, small { color: #b8dcff; flex-shrink: 0; }
+  small { margin-left: auto; font-size: .78rem; font-weight: 500; }
+  span:last-child { font-size: 1.4rem; line-height: 1; }
+}
+
 /* A shared plus/minus affordance for controls with native disclosure state. */
 .disclosure-mark {
   display: inline-grid;

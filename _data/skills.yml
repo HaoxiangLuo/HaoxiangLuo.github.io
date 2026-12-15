@@ -1,6 +1,7 @@
 # Projects are listed in display order.
 - name_zh: "艾恩格朗特"
   name_en: "Aincrad"
+  notes_path: "/study-notes/aincrad/"
   section_zh: "游戏开发"
   section_en: "Game Development"
   title_zh: "3D可交互游戏：艾恩格朗特"

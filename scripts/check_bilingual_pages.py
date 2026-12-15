@@ -21,6 +21,10 @@ PAIRS = (
         "/zh/academic-frontiers/",
     ),
 )
+# Project readers have reciprocal routes but no top-level navigation item.
+READERS = (
+    ("_pages/aincrad-notes.html", "_pages/aincrad-notes-zh.html", "/study-notes/aincrad/", "/zh/study-notes/aincrad/"),
+)
 
 
 def front_matter(path: Path) -> dict[str, str]:
@@ -62,7 +66,7 @@ def navigation_sections() -> dict[str, list[tuple[str, str]]]:
 
 def main() -> int:
     errors: list[str] = []
-    for en_name, zh_name, en_url, zh_url in PAIRS:
+    for en_name, zh_name, en_url, zh_url in PAIRS + READERS:
         en_path, zh_path = ROOT / en_name, ROOT / zh_name
         en, zh = front_matter(en_path), front_matter(zh_path)
         checks = (
@@ -102,7 +106,7 @@ def main() -> int:
         for error in errors:
             print(f"- {error}")
         return 1
-    print(f"Bilingual route check passed for {len(PAIRS)} page pairs and {len(main)} navigation entries.")
+    print(f"Bilingual route check passed for {len(PAIRS + READERS)} page pairs and {len(main)} navigation entries.")
     return 0
 
 
