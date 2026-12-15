@@ -60,6 +60,21 @@
     "show_details": true
   },
   {
+    "sha": "49ce447",
+    "url": "https://github.com/HaoxiangLuo/HaoxiangLuo.github.io/commit/49ce4474fab1ecfe869ea1606b2ecf3aa576da01",
+    "date": "2026-12-15",
+    "message": "替换艾恩格朗特 V1 原片，首页和开发作品页共用末帧封面",
+    "title_zh": "艾恩格朗特 V1 宣传片",
+    "title_en": "Aincrad V1 trailer",
+    "story_zh": "对艾恩格朗特项目的视频和封面进行了更新，使首页和开发作品页均可播放 V1 宣传片。",
+    "story_en": "Updated the Aincrad video and poster so the homepage and Projects both play the V1 trailer.",
+    "purpose_zh": "观众可以先对照动画与游戏中的同一场景，再观看横屏实机片段。",
+    "purpose_en": "The trailer compares scenes from the animation and the game before switching to widescreen gameplay.",
+    "details_zh": "新片长约 14 秒，沿用点击播放。开头上下分屏，约 6.23 秒后转入横屏。保留原始画幅与立体声音轨，封面选用第 424 帧，定格人物眺望浮城的画面。已在桌面和手机尺寸下检查中英文页面的播放与画面边缘。",
+    "details_en": "The 14-second trailer plays on request. The stacked comparison switches to widescreen at about 6.23 seconds. The original framing and stereo soundtrack are intact. The poster uses the final frame, showing the character looking toward the floating city. Playback and frame edges were checked on both language versions at desktop and phone widths.",
+    "show_details": true
+  },
+  {
     "date": "2026-12-14",
     "title_zh": "调整了网站内容",
     "title_en": "Refined site content",
@@ -1340,15 +1355,5 @@
     "message": "Improve profile contrast and publication covers",
     "sha": "2e6d31b",
     "url": "https://github.com/HaoxiangLuo/HaoxiangLuo.github.io/commit/2e6d31b6e33fb397318edd00c69b12ffbf63fa33"
-  },
-  {
-    "date": "2026-09-14",
-    "title_zh": "创建了这个网站",
-    "title_en": "The website begins",
-    "story_zh": "创建了本网站。初版设计包括中英双语首页、个人信息面板、论文发表、学习札记，以及一套黑白灰的视觉系统。",
-    "story_en": "I created this website. Its first edition included bilingual home pages, a profile panel, Publications, Study Notes, and a black-white-gray visual system.",
-    "message": "Document the site design system",
-    "sha": "0ddd9ab",
-    "url": "https://github.com/HaoxiangLuo/HaoxiangLuo.github.io/commit/0ddd9abb897d60758adbffa3ed87adc6262c4043"
   }
 ]
