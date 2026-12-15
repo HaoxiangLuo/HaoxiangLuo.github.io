@@ -60,6 +60,21 @@
     "show_details": true
   },
   {
+    "sha": "00d2542",
+    "url": "https://github.com/HaoxiangLuo/HaoxiangLuo.github.io/commit/00d254249dcf2c509e0bec62838ef7dbfd96a018",
+    "date": "2026-12-15",
+    "message": "每日新闻新增 AI重大新闻，按发布时间筛选、翻译和归档",
+    "title_zh": "每日新闻新增 AI重大新闻",
+    "title_en": "Major AI News joins Daily News",
+    "story_zh": "增加了每日新闻的“AI重大新闻”栏目，该功能用于按年月查阅模型发布、研究突破和监管动态。",
+    "story_en": "Added Major AI News to Daily News so readers can browse model launches, research advances and regulation by month.",
+    "purpose_zh": "将重要的人工智能消息单独列出，方便读者对照不同信源，在查找旧报道时保留原文入口。",
+    "purpose_en": "Readers can follow AI developments separately, compare publishers and revisit original reports from earlier months.",
+    "details_zh": "桌面端三栏并排，手机端可切换航天、AI 和全球新闻。沿用每天三次的采集任务，从 10 个公开订阅源按标题筛选，检查当天和前两天的报道，按北京时间归档。相近标题和重复链接会被过滤，每天最多 6 条，同一来源最多 2 条。首批收录 10 条，保留英文标题、中文译文与来源链接。在 6 种屏幕宽度下核对了双语页面和年月筛选。",
+    "details_en": "Three columns appear on desktop and a topic switcher on smaller screens. The existing job checks ten feeds three times daily for stories published today or in the preceding two days, using Shanghai time. Headline rules filter for major events and remove similar stories and duplicate links. Each day holds up to six articles, with at most two per source. The first ten include English headlines, Chinese translations and original links. Checks covered both languages and date filters at six screen widths.",
+    "show_details": true
+  },
+  {
     "date": "2026-12-14",
     "title_zh": "调整了网站内容",
     "title_en": "Refined site content",
@@ -1340,15 +1355,5 @@
     "message": "Improve profile contrast and publication covers",
     "sha": "2e6d31b",
     "url": "https://github.com/HaoxiangLuo/HaoxiangLuo.github.io/commit/2e6d31b6e33fb397318edd00c69b12ffbf63fa33"
-  },
-  {
-    "date": "2026-09-14",
-    "title_zh": "创建了这个网站",
-    "title_en": "The website begins",
-    "story_zh": "创建了本网站。初版设计包括中英双语首页、个人信息面板、论文发表、学习札记，以及一套黑白灰的视觉系统。",
-    "story_en": "I created this website. Its first edition included bilingual home pages, a profile panel, Publications, Study Notes, and a black-white-gray visual system.",
-    "message": "Document the site design system",
-    "sha": "0ddd9ab",
-    "url": "https://github.com/HaoxiangLuo/HaoxiangLuo.github.io/commit/0ddd9abb897d60758adbffa3ed87adc6262c4043"
   }
 ]
