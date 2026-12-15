@@ -192,6 +192,49 @@ class DailyNewsTests(ArchiveTestCase):
         # The archive itself never drops anything for being old.
         self.assertEqual(len(self.archive_records("daily_news")), len(days))
 
+    def test_ai_only_days_keep_history_outside_the_recent_index(self):
+        days = [{"date": day(offset), "ai_items": [news_item(offset)]} for offset in (0, 100)]
+        archive_data.upsert(self.root, "daily_news", days)
+
+        stored = {record["date"]: record["ai_items"] for record in self.archive_records("daily_news")}
+        self.assertEqual(stored, {entry["date"]: entry["ai_items"] for entry in days})
+        self.assertEqual(self.read_index("daily_news")["days"], [dict(days[0], items=[], space_items=[])])
+        self.assertEqual(archive_data.process_dataset(self.root, "daily_news").rewritten, 0)
+
+    def test_empty_ai_collection_does_not_rewrite_legacy_days(self):
+        legacy = {"date": day(0), "items": [news_item(1)], "space_items": [news_item(2)]}
+        archive_data.upsert(self.root, "daily_news", [legacy])
+        stats = archive_data.upsert(self.root, "daily_news", [{"date": day(0), "ai_items": []}])
+
+        self.assertEqual(stats.rewritten, 0)
+        self.assertNotIn("ai_items", self.archive_records("daily_news")[0])
+        self.assertEqual(self.read_index("daily_news")["days"], [legacy])
+
+    def test_ai_backfill_and_recollection_preserve_the_other_sections(self):
+        legacy = {"date": day(0), "items": [news_item(1)], "space_items": [news_item(2)]}
+        archive_data.upsert(self.root, "daily_news", [legacy])
+        untranslated = news_item(3)
+        untranslated.pop("title_zh")
+        archive_data.upsert(self.root, "daily_news", [{"date": day(0), "ai_items": [untranslated]}])
+        self.assertEqual(archive_data.process_dataset(self.root, "daily_news").rewritten, 0)
+
+        def collect(ai_items):
+            archive_data.upsert(self.root, "daily_news", [{"date": day(0), "ai_items": ai_items}])
+
+        collect([news_item(3), news_item(4)])
+        collect([untranslated])  # A new selection keeps the translation of the matching URL.
+        collect([])
+        archive_data.upsert(self.root, "daily_news", [legacy])
+        expected = dict(legacy, ai_items=[news_item(3)])
+        self.assertEqual(self.read_index("daily_news")["days"], [expected])
+        self.assertEqual(archive_data.public_record("daily_news", self.archive_records("daily_news")[0]), expected)
+
+    def test_ai_items_can_migrate_from_the_index(self):
+        entry = {"date": day(0), "ai_items": [None, news_item(3)]}
+        self.write_index("daily_news", {"days": [entry]})
+        archive_data.process_dataset(self.root, "daily_news")
+        self.assertEqual(self.archive_records("daily_news")[0]["ai_items"], [news_item(3)])
+
     def test_space_items_are_carried_into_index_and_archive(self):
         day_entry = {
             "date": day(0),

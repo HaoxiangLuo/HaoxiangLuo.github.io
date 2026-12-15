@@ -20,7 +20,7 @@
   var MANIFEST_URL = "/assets/data/archive/manifest.json";
 
   var DATASETS = {
-    daily_news: { container: ".daily-news-archive", partition: "monthly" },
+    daily_news: { container: ".daily-news-columns", partition: "monthly" },
     academic_frontiers: { container: ".frontiers-archive", partition: "yearly" },
     site_updates: { container: ".site-timeline", partition: "yearly" }
   };
@@ -129,7 +129,12 @@
     var counts = {};
     var container = containerFor(dataset);
     if (!container) return counts;
+    var seenDates = new Set();
     container.querySelectorAll("[data-filter-date]").forEach(function (item) {
+      if (dataset === "daily_news") {
+        if (seenDates.has(item.dataset.filterDate)) return;
+        seenDates.add(item.dataset.filterDate);
+      }
       var key = item.dataset.filterDate.slice(0, spec.partition === "monthly" ? 7 : 4);
       var size = dataset === "site_updates" ? item.querySelectorAll(".site-log-entry").length : 1;
       counts[key] = (counts[key] || 0) + size;
@@ -182,11 +187,11 @@
     }).format(date);
   }
 
-  function buildDaySection(date, items, options, isSpace) {
+  function buildDaySection(date, items, options) {
     if (!items || !items.length) return null;
     var words = labels(options.language);
     var section = document.createElement("section");
-    section.className = "daily-news-day" + (isSpace ? " is-space" : "");
+    section.className = "daily-news-day";
     section.setAttribute("data-filter-date", date);
     section.setAttribute("data-archive-record", "true");
 
@@ -195,23 +200,10 @@
     time.dateTime = date;
     setText(time, formatDate(date, options.language));
     var count = document.createElement("span");
-    if (isSpace) {
-      setText(count, options.language === "zh"
-        ? items.length + " 条航天简讯"
-        : items.length + " space headlines");
-    } else {
-      setText(count, options.language === "zh"
-        ? items.length + " " + words.headlines
-        : items.length + " " + (items.length === 1 ? words.headline : words.headlines));
-    }
+    var unit = options.language === "zh" || items.length !== 1 ? words.headlines : words.headline;
+    setText(count, items.length + " " + unit);
     header.appendChild(time);
     header.appendChild(count);
-    if (isSpace) {
-      var tag = document.createElement("span");
-      tag.className = "space-tag";
-      setText(tag, options.language === "zh" ? "航天" : "Space");
-      count.appendChild(tag);
-    }
 
     var list = document.createElement("ol");
     items.forEach(function (item) {
@@ -250,20 +242,16 @@
 
   function renderDailyNews(container, records, options) {
     var rendered = 0;
-    var space = document.querySelector(".space-news-archive");
-    function addDay(column, date, items, isSpace) {
-      if (!column || column.querySelector('[data-filter-date="' + date + '"]')) return;
-      var section = buildDaySection(date, items, options, isSpace);
-      if (!section) return;
-      var empty = column.querySelector(".daily-news-empty");
-      if (empty) empty.hidden = true;
-      insertDay(column, section);
-      rendered += 1;
-    }
+    var columns = container.querySelectorAll("[data-news-field]");
     records.forEach(function (record) {
-      if (!record.date) return;
-      addDay(container, record.date, record.items, false);
-      addDay(space, record.date, record.space_items, true);
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(record.date)) return;
+      columns.forEach(function (column) {
+        var items = record[column.dataset.newsField];
+        if (!Array.isArray(items) || !items.length) return;
+        if (column.querySelector('[data-filter-date="' + record.date + '"]')) return;
+        insertDay(column, buildDaySection(record.date, items, options));
+        rendered += 1;
+      });
     });
     return rendered;
   }

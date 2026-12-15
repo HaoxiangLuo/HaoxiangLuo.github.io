@@ -207,6 +207,10 @@ def normalize_daily_news(entry: dict) -> dict | None:
         "space_items": space_items,
         "schema_version": SCHEMA_VERSION,
     }
+    # Old partitions and days without AI headlines keep their existing shape.
+    ai_items = [item for item in (entry.get("ai_items") or []) if isinstance(item, dict)]
+    if ai_items:
+        record["ai_items"] = ai_items
     if entry.get("fetched_at"):
         record["fetched_at"] = str(entry["fetched_at"])
     return record
@@ -313,11 +317,8 @@ def merge_records(old: dict, new: dict, dataset: str) -> dict:
             continue
         if _is_empty(value):
             continue
-        if key == "items" and dataset == "daily_news":
-            merged["items"] = merge_items(old.get("items") or [], value)
-            continue
-        if key == "space_items" and dataset == "daily_news":
-            merged["space_items"] = merge_items(old.get("space_items") or [], value)
+        if dataset == "daily_news" and key in ("items", "space_items", "ai_items"):
+            merged[key] = merge_items(old.get(key) or [], value)
             continue
         merged[key] = value
 
@@ -325,6 +326,9 @@ def merge_records(old: dict, new: dict, dataset: str) -> dict:
     # incoming value must never replace the stamp already stored.
     previous_stamp = str(old.get("fetched_at") or "")
     incoming_stamp = str(new.get("fetched_at") or "")
+    if dataset == "daily_news":
+        # Keep the stamp last even when adding a new section to a stored day.
+        merged.pop("fetched_at", None)
     merged["fetched_at"] = max(previous_stamp, incoming_stamp) or now_iso()
     merged["schema_version"] = SCHEMA_VERSION
     if "sha_source" in old and "sha_source" not in merged:
@@ -422,6 +426,7 @@ def build_index_payload(dataset: str, records: list[dict]) -> object:
                     "date": record["date"],
                     "items": record.get("items") or [],
                     "space_items": record.get("space_items") or [],
+                    **({"ai_items": record["ai_items"]} if record.get("ai_items") else {}),
                 }
                 for record in kept
             ],

@@ -1,4 +1,4 @@
-// Both lists stay in the DOM so date filters and history work across topics.
+// Date filters apply to all three topics, including dynamically loaded months.
 (() => {
   const grid = document.querySelector(".daily-news-columns");
   if (!grid) return;
@@ -8,32 +8,29 @@
   bar.className = "news-switch";
   bar.setAttribute("role", "group");
   bar.setAttribute("aria-label", document.querySelector(".page__title").textContent.trim());
-  let selected = 0;
-  const buttons = columns.map((column, i) => {
-    column.id = "news-column-" + i;
-    // A month can contain world headlines without any space reports.
-    const empty = document.querySelector(".archive-date-filter__empty");
-    if (empty && !column.querySelector(".daily-news-empty")) {
-      const note = document.createElement("p");
-      note.className = "daily-news-empty";
-      note.textContent = empty.textContent;
-      column.append(note);
-    }
+  const language = document.querySelector("a.language-toggle__option");
+  const buttons = columns.map(column => {
     const button = document.createElement("button");
     button.type = "button";
-    button.textContent = column.querySelector("h2").textContent;
+    button.textContent = column.dataset.tab;
     button.setAttribute("aria-controls", column.id);
-    button.addEventListener("click", () => { selected = i; render(); });
+    button.addEventListener("click", () => {
+      history.replaceState(null, "", "#" + column.id);
+      render();
+    });
     bar.append(button);
     return button;
   });
   function render() {
+    const selected = columns.find(c => "#" + c.id === location.hash) || columns[0];
     columns.forEach((column, i) => {
-      column.hidden = compact.matches && selected !== i;
-      buttons[i].setAttribute("aria-pressed", String(i === selected));
+      column.hidden = compact.matches && column !== selected;
+      buttons[i].setAttribute("aria-pressed", String(column === selected));
     });
+    if (language) language.hash = location.hash ? selected.id : "";
   }
   grid.before(bar);
   compact.addEventListener("change", render);
+  window.addEventListener("hashchange", render);
   render();
 })();

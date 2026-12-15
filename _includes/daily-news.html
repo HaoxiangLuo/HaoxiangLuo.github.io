@@ -1,0 +1,72 @@
+{% assign zh = false %}
+{% if page.lang == 'zh' %}{% assign zh = true %}{% endif %}
+<p class="daily-news-intro">{% if zh %}每日更新三次{% else %}Updated three times daily{% endif %}</p>
+{% include archive-date-filter.html dataset="daily_news" %}
+
+<div class="daily-news-columns">
+  {% assign topics = "space,ai,world" | split: "," %}
+  {% for topic in topics %}
+    {% case topic %}
+      {% when "space" %}
+        {% assign field = "space_items" %}
+        {% assign archive = "space-news-archive" %}
+        {% assign label = "Space & Aerospace" %}
+        {% assign tab_label = "Space" %}
+        {% assign intro = "Launches, space missions and discoveries." %}
+        {% if zh %}
+          {% assign label = "航天动态" %}
+          {% assign tab_label = label %}
+          {% assign intro = "火箭发射、太空探索与天文发现" %}
+        {% endif %}
+      {% when "ai" %}
+        {% assign field = "ai_items" %}
+        {% assign archive = "ai-news-archive" %}
+        {% assign label = "Major AI News" %}
+        {% assign tab_label = "AI News" %}
+        {% assign intro = "AI breakthroughs, industry shifts and regulation." %}
+        {% if zh %}
+          {% assign label = "AI重大新闻" %}
+          {% assign tab_label = label %}
+          {% assign intro = "模型突破、产业动向与全球治理" %}
+        {% endif %}
+      {% when "world" %}
+        {% assign field = "items" %}
+        {% assign archive = "daily-news-archive" %}
+        {% assign label = "World Headlines" %}
+        {% assign tab_label = "World" %}
+        {% assign intro = "World events from the BBC, NPR and UN News." %}
+        {% if zh %}
+          {% assign label = "全球简讯" %}
+          {% assign tab_label = label %}
+          {% assign intro = "来自 BBC、NPR 和联合国新闻的全球要闻" %}
+        {% endif %}
+    {% endcase %}
+    <section class="daily-news-column daily-news-column--{{ topic }}" id="news-{{ topic }}" data-tab="{{ tab_label | escape }}" aria-label="{{ label | escape }}">
+      <h2 class="{{ topic }}-news-title">{{ label | escape }}</h2>
+      <p>{{ intro | escape }}</p>
+      <div class="{{ archive }}" data-news-field="{{ field }}">
+        {% for day in site.data.daily_news.days %}
+          {% assign headlines = day[field] %}
+          {% if headlines.size > 0 %}
+            <section class="daily-news-day" data-filter-date="{{ day.date }}">
+              <header>
+                <time datetime="{{ day.date }}">{% if zh %}{{ day.date | date: "%Y年%-m月%-d日" }}{% else %}{{ day.date | date: "%B %-d, %Y" }}{% endif %}</time>
+                <span>{{ headlines.size }} {% if zh %}条简讯{% elsif headlines.size == 1 %}headline{% else %}headlines{% endif %}</span>
+              </header>
+              <ol>
+                {% for item in headlines %}
+                  {% assign headline = item.title %}
+                  {% if zh %}{% assign headline = item.title_zh | default: item.title %}{% endif %}
+                  <li><a href="{{ item.url | escape }}" target="_blank" rel="noopener noreferrer"><span>{{ headline | escape }}</span><small>{{ item.source | escape }} <b aria-hidden="true">↗</b></small></a></li>
+                {% endfor %}
+              </ol>
+            </section>
+          {% endif %}
+        {% endfor %}
+      </div>
+      <p class="daily-news-empty">{% if zh %}该时段暂无{{ label }}。{% else %}No stories for this period.{% endif %}</p>
+    </section>
+  {% endfor %}
+</div>
+<p class="daily-news-note">{% if zh %}新闻标题由机器自动翻译，仅供参考，可能与原文有出入。点击标题可阅读来源语言原文。标题与链接归原发布机构所有，收录不代表本站赞同其观点。{% else %}Headlines and links belong to their respective publishers. Inclusion does not imply endorsement.{% endif %}</p>
+<script src="{{ '/assets/js/news-columns.js' | relative_url }}" defer></script>

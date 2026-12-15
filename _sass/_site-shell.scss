@@ -115,6 +115,7 @@ button, summary { cursor: pointer; }
 #home-grants-title { @include section-mark("M2 8L12 2 22 8H2Z M5 11V18 M10 11V18 M14 11V18 M19 11V18 M2 21H22"); }
 #home-development-title { @include section-mark("M7 6L1.5 12 7 18 M17 6L22.5 12 17 18 M14 3L10 21"); }
 .world-news-title { @include section-mark("M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12 M2 12H22 M12 2Q3 12 12 22Q21 12 12 2"); }
+.ai-news-title { @include section-mark("M9 2V5 M15 2V5 M9 19V22 M15 19V22 M2 9H5 M2 15H5 M19 9H22 M19 15H22 M7 5H17Q19 5 19 7V17Q19 19 17 19H7Q5 19 5 17V7Q5 5 7 5Z M9 9H15V15H9Z"); }
 .space-news-title { @include section-mark("M20 12A8 8 0 1 1 4 12A8 8 0 1 1 20 12 M4 12C-9 33 32 5 20 7"); }
 :lang(zh) .page__title { letter-spacing: .015em; }
 @media (min-width: 768px) and (max-width: 1100px) {

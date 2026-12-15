@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T16:04:03+08:00",
+  "updated_at": "2026-12-15T17:00:49+08:00",
   "days": [
     {
       "date": "2026-12-15",
@@ -107,6 +107,44 @@
           "source": "Spaceflight Now",
           "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
           "title_zh": "SpaceX 为太空军发射卫星以帮助追踪空中目标"
+        }
+      ],
+      "ai_items": [
+        {
+          "title": "Dangerous AI incident could be weeks away, warns PM",
+          "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Technology",
+          "title_zh": "英国首相警告，几周内就可能发生危险的 AI 事件"
+        },
+        {
+          "title": "Burnham plans to embed AI across UK public services and economy",
+          "url": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
+          "source": "The Guardian",
+          "title_zh": "伯纳姆拟将 AI 广泛应用于英国公共服务和经济领域"
+        },
+        {
+          "title": "Hygon rolls out new AI chip and supernode design as US curbs push China to replace Nvidia",
+          "url": "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia",
+          "source": "SCMP",
+          "title_zh": "美国限制推动中国寻找英伟达替代方案，海光推出新款 AI 芯片和超节点设计"
+        },
+        {
+          "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "source": "TechCrunch",
+          "title_zh": "OpenAI 推出 Skydive，可通过语音快速操作电脑"
+        },
+        {
+          "title": "The free Gemini Agent begins rolling out in Gemini app today",
+          "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+          "source": "Ars Technica",
+          "title_zh": "免费版 Gemini Agent 开始在 Gemini 应用内推送"
+        },
+        {
+          "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
+          "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+          "source": "The Guardian",
+          "title_zh": "伯纳姆推动二十国集团达成 AI 协议，称争取中美支持将是难题"
         }
       ]
     },
@@ -216,6 +254,32 @@
           "source": "Spaceflight Now",
           "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
           "title_zh": "SpaceX 为太空军发射卫星以帮助追踪空中目标"
+        }
+      ],
+      "ai_items": [
+        {
+          "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
+          "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+          "source": "The Guardian",
+          "title_zh": "各国领导人抵达迈阿密出席 G20 峰会，AI 巨头被敦促提出网络攻击应对方案"
+        },
+        {
+          "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+          "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+          "source": "The Verge",
+          "title_zh": "出版商称 Meta 曾计划扫描数百万种图书用于训练 AI"
+        },
+        {
+          "title": "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips",
+          "url": "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips",
+          "source": "SCMP",
+          "title_zh": "DeepSeek 披露新款 AI 模型，训练同时使用华为和英伟达芯片"
+        },
+        {
+          "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+          "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+          "source": "Ars Technica",
+          "title_zh": "AI 公司盯上破产企业的剩余资产，大量获取员工数据"
         }
       ]
     },

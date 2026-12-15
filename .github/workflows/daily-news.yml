@@ -11,6 +11,7 @@ on:
     branches: [master]
     paths:
       - "scripts/fetch_daily_news.py"
+      - "scripts/ai_news.py"
       - ".github/workflows/daily-news.yml"
 
 permissions:
@@ -37,7 +38,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Collect world headlines
+      - name: Collect world, space and AI headlines
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           # GitHub Models was retired on 2026-07-30, so the configured

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Collect a compact, date-keyed world-news index from public RSS feeds.
+"""Collect a compact, date-keyed news index from public RSS feeds.
 
 Every headline is stored twice: `title` keeps the publisher's original wording
 and `title_zh` holds a Simplified Chinese rendering so the two language
@@ -13,8 +13,10 @@ that Jekyll builds from. Nothing is trimmed out of history here.
 
 from __future__ import annotations
 
-import html
 import argparse
+import gzip
+import html
+import io
 import re
 import sys
 import time
@@ -27,6 +29,7 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+import ai_news
 import archive_data
 import model_client
 
@@ -74,23 +77,43 @@ def link_of(item: ET.Element) -> str:
     return ""
 
 
-def read_feed(source: str, url: str, limit: int = 8) -> list[dict[str, str]]:
+def read_feed(source: str, url: str, limit: int = 8, *, dated: bool = False) -> list[dict[str, str]]:
     request = urllib.request.Request(
         url,
-        headers={"User-Agent": "HaoxiangLuo.github.io daily-news collector/1.0"},
+        headers={
+            "User-Agent": "HaoxiangLuo.github.io daily-news collector/1.0",
+            "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*",
+        },
     )
-    with urllib.request.urlopen(request, timeout=20) as response:
-        root = ET.fromstring(response.read())
+    max_bytes = 8 * 1024 * 1024
+    with urllib.request.urlopen(request, timeout=12 if dated else 20) as response:
+        payload = response.read(max_bytes + 1)
+    if payload.startswith(b"\x1f\x8b"):
+        with gzip.GzipFile(fileobj=io.BytesIO(payload)) as compressed:
+            payload = compressed.read(max_bytes + 1)
+    if len(payload) > max_bytes:
+        raise ValueError("RSS feed exceeds size limit")
+    root = ET.fromstring(payload)
 
+    # Strip only feed namespaces. Other extensions (media:title, etc.) must
+    # never override a publisher's headline or canonical link.
+    for element in root.iter():
+        if element.tag.startswith(("{http://www.w3.org/2005/Atom}", "{http://purl.org/rss/1.0/}")):
+            element.tag = element.tag.split("}", 1)[1]
     results: list[dict[str, str]] = []
-    nodes = root.findall(".//item") or root.findall(".//{http://purl.org/rss/1.0/}item")
+    nodes = root.findall(".//item")
     if not nodes:
         nodes = root.findall(".//entry")  # Atom
     for item in nodes[:limit]:
         title = clean_text(item.findtext("title", ""))
         link = link_of(item)
-        if title and urlparse(link).scheme in {"http", "https"}:
-            results.append({"title": title, "source": source, "url": link})
+        parsed = urlparse(link)
+        if title and parsed.scheme in {"http", "https"} and parsed.hostname and not parsed.username:
+            row = {"title": title, "source": source, "url": link}
+            if dated:
+                row["published"] = (item.findtext("pubDate") or item.findtext("published")
+                                    or item.findtext("updated") or "").strip()
+            results.append(row)
     return results
 
 
@@ -183,14 +206,13 @@ def _fill_list(items: list[dict], translate, cache: dict[str, str], counter: lis
 def backfill_translations(days: list[dict], translate) -> int:
     """Fill in `title_zh` for every archived headline that still lacks one.
 
-    Both the general digest (`items`) and the aerospace section (`space_items`)
-    are translated, so the Chinese page reads naturally in every zone.
+    All three sections share one cache and the same per-run budget.
     """
     cache: dict[str, str] = {}
     counter = [0]
     for day in days:
-        _fill_list(day.get("items") or [], translate, cache, counter)
-        _fill_list(day.get("space_items") or [], translate, cache, counter)
+        for field in ("items", "space_items", "ai_items"):
+            _fill_list(day.get(field) or [], translate, cache, counter)
     return counter[0]
 
 
@@ -234,9 +256,6 @@ def main() -> int:
             print(f"warning: {source}: {exc}", file=sys.stderr)
 
     items = interleave(groups)
-    if not items:
-        print("error: no news items were collected", file=sys.stderr)
-        return 1
 
     # Aerospace news is collected from dedicated space feeds and kept separate so
     # it can power its own section on the page.
@@ -248,24 +267,32 @@ def main() -> int:
             print(f"warning: {source}: {exc}", file=sys.stderr)
     space_items = interleave(space_groups, MAX_SPACE_PER_DAY)
 
-    today = datetime.now(ZoneInfo("Asia/Shanghai")).strftime("%Y-%m-%d")
-    record = archive_data.normalize_daily_news(
-        {"date": today, "items": items, "space_items": space_items}
-    )
+    now = datetime.now(ZoneInfo("Asia/Shanghai"))
+    today = now.date().isoformat()
+    history = archived_days()
+    changes = ai_news.collect(read_feed, history, now)
+    if not (items or space_items or changes):
+        print("error: no news items were collected", file=sys.stderr)
+        return 1
 
+    # World and space are daily snapshots. AI items use the publication day,
+    # so a late feed update can also complete a previous day.
+    incoming = {day["date"]: day for day in changes}
+    if items or space_items:
+        incoming.setdefault(today, {"date": today}).update(items=items, space_items=space_items)
+    summary = f"{len(items)} world, {len(space_items)} space, {len(changes)} updated AI days"
     if args.dry_run:
-        print(f"dry run: {len(items)} headlines and {len(space_items)} space items for {today}; archive holds {len(archived_days())} days")
+        print(f"dry run: {summary} as of {today}; archive holds {len(history)} days")
         return 0
 
-    # Archive first: the recent index is only ever generated from it.
-    stats = archive_data.upsert(ROOT, "daily_news", [record])
+    stats = archive_data.upsert(ROOT, "daily_news", list(incoming.values()))
 
     translated = archived_days()
     filled = backfill_translations(translated, build_translator())
     if filled:
         # Translations are part of the record, so they go straight back in.
         stats = archive_data.upsert(ROOT, "daily_news", translated)
-    print(f"saved {len(items)} headlines and {len(space_items)} space items for {today}; translated {filled} headlines; {stats.as_line()}")
+    print(f"saved {summary} as of {today}; translated {filled} headlines; {stats.as_line()}")
     return 0
 
 
