@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:57:55+08:00",
+  "updated_at": "2026-12-16T23:53:21+08:00",
   "days": [
     {
       "date": "2026-12-16",
@@ -9,6 +9,42 @@
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
           "title_zh": "特朗普在 G20 峰会闭幕时称普京希望达成协议，但泽连斯基不同意"
+        },
+        {
+          "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
+          "title_zh": "来自遍布“鬼屋”的印度喜马拉雅村庄的问候"
+        },
+        {
+          "title": "Ukraine: War and cold forced nearly 4 million to flee",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169012",
+          "title_zh": "乌克兰：战争和严寒迫使近400万人逃离"
+        },
+        {
+          "title": "G20 exposes rifts between Trump and allies on Russia",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+          "title_zh": "G20暴露特朗普与盟友在俄罗斯问题上的分歧"
+        },
+        {
+          "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+          "title_zh": "警察被指控谋杀亚历克斯·普雷蒂。 G20 的要点"
+        },
+        {
+          "title": "Bhutan certified malaria-free by WHO",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169011",
+          "title_zh": "世界卫生组织认证不丹已消除疟疾"
+        },
+        {
+          "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "最高法院同意审理特朗普对 E Jean Carroll 案的上诉"
         },
         {
           "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
@@ -21,56 +57,14 @@
           "source": "UN News",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169009",
           "title_zh": "大会主席：对人工智能风险保持“清醒”，拥抱机遇"
-        },
-        {
-          "title": "G20 exposes rifts between Trump and allies on Russia",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-          "title_zh": "G20暴露特朗普与盟友在俄罗斯问题上的分歧"
-        },
-        {
-          "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
-          "title_zh": "萨达姆·侯赛因的审讯者透露了这位倒台独裁者的私密细节"
-        },
-        {
-          "title": "Cuba facing its ‘most difficult year’ in decades",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169010",
-          "title_zh": "古巴面临几十年来“最困难的一年"
-        },
-        {
-          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "俄罗斯和乌克兰开始战争中最大规模的战俘交换"
-        },
-        {
-          "title": "Takeaways from the Trump-hosted G20 summit",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
-          "title_zh": "特朗普主持的 G20 峰会要点"
-        },
-        {
-          "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169008",
-          "title_zh": "安理会直播：年轻的和平建设者需要在谈判桌上占有一席之地、资金和保护"
         }
       ],
       "space_items": [
         {
-          "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
-          "source": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
-          "title_zh": "APOD：2026 年 12 月 16 日 – LBN 777：小鹰星云"
-        },
-        {
-          "title": "NASA's Roman Space Telescope could solve a mystery that the JWST couldn't: the universe's mysterious Little Red Dots",
+          "title": "Astronaut captures rare red sprite from ISS | Space photo of the day for Dec. 16, 2026",
           "source": "Space.com",
-          "url": "https://www.space.com/astronomy/james-webb-space-telescope/nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst-couldnt-the-universes-mysterious-little-red-dots",
-          "title_zh": "NASA 的罗马太空望远镜可以解开 JWST 无法解开的谜团：宇宙中神秘的小红点"
+          "url": "https://www.space.com/stargazing/meteor-showers/astronaut-captures-rare-red-sprite-from-iss-space-photo-of-the-day-for-dec-16-2026",
+          "title_zh": "宇航员从国际空间站捕捉到罕见的红色精灵| 2026 年 12 月 16 日当天的太空照片"
         },
         {
           "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
@@ -79,10 +73,10 @@
           "title_zh": "现场报道：SpaceX 猎鹰将为美国太空军发射数据卫星"
         },
         {
-          "title": "What comes next for the Space Development Agency",
+          "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
           "source": "SpaceNews",
-          "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
-          "title_zh": "太空发展局的下一步是什么"
+          "url": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
+          "title_zh": "Seagate Space 与 LEAP 合作拓展海上发射能力"
         },
         {
           "title": "Lightning on Venus? Good Question",
@@ -91,22 +85,28 @@
           "title_zh": "金星上有闪电吗？好问题"
         },
         {
-          "title": "Aqua Satellite Eyes Punjab Fires",
-          "source": "NASA",
-          "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
-          "title_zh": "水色卫星眼旁遮普火灾"
-        },
-        {
-          "title": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
+          "title": "Building blocks of life found in asteroid samples NASA returned to Earth: 'This may be the biggest discovery of the mission'",
           "source": "Space.com",
-          "url": "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life",
-          "title_zh": "美国宇航局死亡的火星轨道飞行器可能有助于寻找红色星球生命的“圣杯"
+          "url": "https://www.space.com/astronomy/asteroids/building-blocks-of-life-found-in-asteroid-samples-nasa-returned-to-earth-this-may-be-the-biggest-discovery-of-the-mission",
+          "title_zh": "美国宇航局返回地球的小行星样本中发现了生命的组成部分：“这可能是这次任务中最大的发现"
         },
         {
           "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
           "source": "Spaceflight Now",
           "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
           "title_zh": "SpaceX 的 Starship Super Heavy 助推器抵达佛罗里达州进行发射前测试"
+        },
+        {
+          "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
+          "title_zh": "航天工业的下一个巨大飞跃始于普渡大学"
+        },
+        {
+          "title": "Carbon-Rich Molecules Write the Rules of Enceladus’s Ocean Floor",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/carbon-rich-molecules-write-the-rules-of-enceladuss-ocean-floor",
+          "title_zh": "富含碳的分子书写了土卫二海底的规则"
         }
       ],
       "ai_items": [
