@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T04:52:41+08:00",
+  "updated_at": "2026-12-16T20:52:50+08:00",
   "internships": [
     {
       "date": "2026-12-16",
@@ -71,7 +71,80 @@
             "明确接受博士候选人申请。"
           ],
           "extended": false,
-          "excluded": false
+          "excluded": false,
+          "title_zh": "实习生 - 公共信息：通信和社交媒体（全国）",
+          "last_seen": "2026-12-16"
+        },
+        {
+          "title": "Intern - Public Information, UNIC Jakarta",
+          "url": "https://careers.un.org/job/290175",
+          "detail": "UN Secretariat · JAKARTA · Hybrid · Deadline not stated · 6 Months · Unpaid",
+          "detail_zh": "联合国秘书处 · 雅加达 · 混合办公 · 截止日期未说明 · 6 Months · 无津贴",
+          "source": "UN Secretariat",
+          "source_zh": "联合国秘书处",
+          "org": "un",
+          "group": "un",
+          "job_id": "290175",
+          "type": "internship",
+          "type_label": "Internship",
+          "type_zh": "实习",
+          "areas": [
+            "ai",
+            "communication",
+            "governance",
+            "media",
+            "policy",
+            "research"
+          ],
+          "areas_zh": "人工智能、传播、数字治理、传媒、政策、研究",
+          "location": "JAKARTA",
+          "city": "JAKARTA",
+          "country": "JAKARTA",
+          "region": "",
+          "mode": "hybrid",
+          "mode_zh": "混合办公",
+          "department": "Department of Global Communications",
+          "eligibility": [
+            "master",
+            "graduate"
+          ],
+          "eligibility_zh": "硕士在读、应届毕业生",
+          "phd_ok": false,
+          "duration": "6 Months",
+          "stipend": "unpaid",
+          "stipend_zh": "无津贴",
+          "stipend_amount": "",
+          "language": "",
+          "posted": "",
+          "deadline": "",
+          "days_left": null,
+          "open": true,
+          "closing": false,
+          "urgent": false,
+          "score90": true,
+          "score80": true,
+          "score70": true,
+          "status": "open",
+          "status_zh": "开放申请",
+          "sort_date": "2026-12-16",
+          "found": "2026-12-16",
+          "score": 100,
+          "tier": "exceptional",
+          "tier_zh": "极高匹配",
+          "tier_en": "Exceptional match",
+          "reasons": [
+            "The post sits in communication, which matches the profile directly.",
+            "The description covers social media, public communication, global communication.",
+            "It accepts Master's / PhD students."
+          ],
+          "reasons_zh": [
+            "岗位属于传播方向，与申请者背景直接对口。",
+            "岗位职责涉及社交媒体、公共传播、全球传播。",
+            "明确接受硕士或博士在读学生。"
+          ],
+          "extended": false,
+          "excluded": false,
+          "title_zh": "公共信息实习生，UNIC 雅加达"
         }
       ]
     },
@@ -7969,14 +8042,14 @@
           "posted": "",
           "deadline": "",
           "days_left": null,
-          "open": false,
+          "open": true,
           "closing": false,
           "urgent": false,
           "score90": true,
           "score80": true,
           "score70": true,
-          "status": "closed",
-          "status_zh": "已截止",
+          "status": "open",
+          "status_zh": "开放申请",
           "sort_date": "2026-10-21",
           "found": "2026-10-21",
           "score": 94,
@@ -7996,7 +8069,7 @@
           "extended": false,
           "excluded": false,
           "title_zh": "实习生 - 人权（社交媒体实习）",
-          "last_seen": "2026-11-02"
+          "last_seen": "2026-12-16"
         },
         {
           "title": "Intern- Data Management and Administrative Support",
