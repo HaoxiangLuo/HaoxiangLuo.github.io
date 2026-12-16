@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:53:00+08:00",
+  "updated_at": "2026-12-16T19:57:55+08:00",
   "days": [
     {
       "date": "2026-12-16",
@@ -7,106 +7,138 @@
         {
           "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+          "title_zh": "特朗普在 G20 峰会闭幕时称普京希望达成协议，但泽连斯基不同意"
         },
         {
-          "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
+          "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro"
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+          "title_zh": "俄罗斯和乌克兰称双方已交换 500 名囚犯"
         },
         {
           "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169009"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169009",
+          "title_zh": "大会主席：对人工智能风险保持“清醒”，拥抱机遇"
         },
         {
           "title": "G20 exposes rifts between Trump and allies on Russia",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+          "title_zh": "G20暴露特朗普与盟友在俄罗斯问题上的分歧"
         },
         {
-          "title": "Takeaways from the Trump-hosted G20 summit",
+          "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+          "title_zh": "萨达姆·侯赛因的审讯者透露了这位倒台独裁者的私密细节"
         },
         {
           "title": "Cuba facing its ‘most difficult year’ in decades",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169010"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169010",
+          "title_zh": "古巴面临几十年来“最困难的一年"
         },
         {
           "title": "Russia and Ukraine begin largest prisoner exchange of the war",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "俄罗斯和乌克兰开始战争中最大规模的战俘交换"
         },
         {
-          "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+          "title": "Takeaways from the Trump-hosted G20 summit",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast"
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+          "title_zh": "特朗普主持的 G20 峰会要点"
         },
         {
           "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169008"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169008",
+          "title_zh": "安理会直播：年轻的和平建设者需要在谈判桌上占有一席之地、资金和保护"
         }
       ],
       "space_items": [
         {
-          "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+          "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
           "source": "NASA",
-          "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+          "title_zh": "APOD：2026 年 12 月 16 日 – LBN 777：小鹰星云"
         },
         {
-          "title": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
+          "title": "NASA's Roman Space Telescope could solve a mystery that the JWST couldn't: the universe's mysterious Little Red Dots",
           "source": "Space.com",
-          "url": "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life"
+          "url": "https://www.space.com/astronomy/james-webb-space-telescope/nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst-couldnt-the-universes-mysterious-little-red-dots",
+          "title_zh": "NASA 的罗马太空望远镜可以解开 JWST 无法解开的谜团：宇宙中神秘的小红点"
         },
         {
           "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/"
+          "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+          "title_zh": "现场报道：SpaceX 猎鹰将为美国太空军发射数据卫星"
         },
         {
           "title": "What comes next for the Space Development Agency",
           "source": "SpaceNews",
-          "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/"
+          "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
+          "title_zh": "太空发展局的下一步是什么"
         },
         {
           "title": "Lightning on Venus? Good Question",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/lightning-on-venus-good-question"
+          "url": "https://www.universetoday.com/articles/lightning-on-venus-good-question",
+          "title_zh": "金星上有闪电吗？好问题"
         },
         {
-          "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+          "title": "Aqua Satellite Eyes Punjab Fires",
           "source": "NASA",
-          "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/"
+          "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+          "title_zh": "水色卫星眼旁遮普火灾"
         },
         {
-          "title": "'Fallout' season 3 teaser trailer shows off the series' iconic giant robot, Liberty Prime (video)",
+          "title": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
           "source": "Space.com",
-          "url": "https://www.space.com/entertainment/space-movies-shows/fallout-season-3-teaser-trailer-shows-off-the-series-iconic-giant-robot-liberty-prime-video"
+          "url": "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life",
+          "title_zh": "美国宇航局死亡的火星轨道飞行器可能有助于寻找红色星球生命的“圣杯"
         },
         {
           "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
+          "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+          "title_zh": "SpaceX 的 Starship Super Heavy 助推器抵达佛罗里达州进行发射前测试"
         }
       ],
       "ai_items": [
         {
           "title": "Google announces Lyria 4 music AI with more \"creative control\"",
           "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-          "source": "Ars Technica"
+          "source": "Ars Technica",
+          "title_zh": "谷歌宣布推出具有更多“创意控制”功能的 Lyria 4 音乐 AI"
         },
         {
           "title": "Gemini’s computer use is now free on Mac",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-          "source": "The Verge"
+          "source": "The Verge",
+          "title_zh": "Gemini 的电脑现在在 Mac 上免费使用"
         },
         {
           "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
           "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-          "source": "TechCrunch"
+          "source": "TechCrunch",
+          "title_zh": "OpenAI 的安全审计师之一 Goodfire 以 2.1B 美元的估值筹集了 2 亿美元"
+        },
+        {
+          "title": "‘Stupid chip’: Trump marvels at Anthropic’s rise at G20 dinner with Xi",
+          "url": "https://www.scmp.com/tech/big-tech/article/3378338/stupid-chip-trump-marvels-anthropics-rise-g20-dinner-xi",
+          "source": "SCMP",
+          "title_zh": "愚蠢的芯片”：特朗普对 Anthropic 在与习近平的 G20 晚宴上的崛起感到惊讶"
+        },
+        {
+          "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+          "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+          "source": "The Guardian",
+          "title_zh": "特朗普在 G20 峰会结束时会见习近平时表示，美国对人工智能护栏的态度取决于中国"
         }
       ]
     },
