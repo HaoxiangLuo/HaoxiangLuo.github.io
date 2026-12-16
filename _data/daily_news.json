@@ -1,6 +1,115 @@
 {
-  "updated_at": "2026-12-16T23:53:21+08:00",
+  "updated_at": "2026-12-17T04:03:59+08:00",
   "days": [
+    {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "title_zh": "尼泊尔称，三名联合国维和人员在叙利亚南部被以色列炮火炸死"
+        },
+        {
+          "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
+          "title_zh": "来自遍布“鬼屋”的印度喜马拉雅村庄的问候"
+        },
+        {
+          "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169015",
+          "title_zh": "从人工智能到全球冲突，古特雷斯反思“极端的十年"
+        },
+        {
+          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "美国特使库什纳和威特科夫出席乌克兰与俄罗斯最大规模的囚犯交换"
+        },
+        {
+          "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+          "title_zh": "警察被指控谋杀亚历克斯·普雷蒂。 G20 的要点"
+        },
+        {
+          "title": "Security Council LIVE: How do we make peace last?",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169013",
+          "title_zh": "安理会直播：我们如何实现持久和平？"
+        },
+        {
+          "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "美国最高法院同意审理特朗普对 E Jean Carroll 案的上诉"
+        },
+        {
+          "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+          "title_zh": "俄罗斯和乌克兰称双方已交换 500 名囚犯"
+        },
+        {
+          "title": "Ukraine: War and cold forced nearly 4 million to flee",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169012",
+          "title_zh": "乌克兰：战争和严寒迫使近400万人逃离"
+        }
+      ],
+      "space_items": [
+        {
+          "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+          "title_zh": "EIC：BioSCape – 使用 NASA 卫星追踪生物多样性"
+        },
+        {
+          "title": "A distant alien worlds could be 'faking' signs of habitability, fooling scientists in the hunt for life",
+          "source": "Space.com",
+          "url": "https://www.space.com/astronomy/exoplanets/a-distant-alien-worlds-could-be-faking-signs-of-habitability-fooling-scientists-in-the-hunt-for-life",
+          "title_zh": "遥远的外星世界可能会“伪造”宜居迹象，欺骗寻找生命的科学家"
+        },
+        {
+          "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+          "title_zh": "现场报道：SpaceX 猎鹰将为美国太空军发射数据卫星"
+        },
+        {
+          "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
+          "title_zh": "MVPCU：改变游戏规则的集中式功率调节装置"
+        },
+        {
+          "title": "The Importance of Finding Carbon in a Prestellar Core",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/the-importance-of-finding-carbon-in-a-prestellar-core",
+          "title_zh": "在恒星核心中寻找碳的重要性"
+        },
+        {
+          "title": "OSIRIS-APEX Sees Earth from a Distance",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+          "title_zh": "OSIRIS-APEX 从远处观察地球"
+        },
+        {
+          "title": "A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028",
+          "source": "Space.com",
+          "url": "https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028",
+          "title_zh": "火星科学的新时代？公司将于 2028 年发射第一个完全商业化的红色星球轨道飞行器"
+        },
+        {
+          "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+          "title_zh": "SpaceX 的 Starship Super Heavy 助推器抵达佛罗里达州进行发射前测试"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "items": [
@@ -8163,66 +8272,6 @@
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cjkg71e67k17o?at_medium=RSS&at_campaign=rss",
           "title_zh": "被谋杀妇女的可怕发现在南非引发恐惧"
-        }
-      ],
-      "space_items": []
-    },
-    {
-      "date": "2026-09-18",
-      "items": [
-        {
-          "title": "Russian hybrid attacks against Europe intensifying, says Macron",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm2dw1w9d3yjo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "马克龙表示，俄罗斯对欧洲的混合攻击正在加剧"
-        },
-        {
-          "title": "Judge says Trump can't demolish Kennedy Center. And, lawsuits target voter intimidation",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/18/g-s1-143913/up-first-newsletter-kennedy-center-trump-voter-intimidation-lawsuit-poland-russia-ukraine",
-          "title_zh": "法官称特朗普不能拆除肯尼迪中心。而且，诉讼的目标是恐吓选民"
-        },
-        {
-          "title": "Haiti: Child malnutrition crisis worsens amid escalating violence",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/09/1168366",
-          "title_zh": "海地：暴力升级导致儿童营养不良危机加剧"
-        },
-        {
-          "title": "Three dead and eight injured in Philippines school shooting",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6x2z4dlzyr0o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "菲律宾校园枪击案三死八伤"
-        },
-        {
-          "title": "Ms. Rachel has entered her album era, and she is so happy about it",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/18/nx-s1-5938847/ms-rachel-mr-aron-new-album-im-so-happy",
-          "title_zh": "Rachel女士进入了她的专辑时代，她对此感到非常高兴"
-        },
-        {
-          "title": "Nepal floods: ‘Apocalyptic’ destruction signals wider climate threat across Himalayas",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/09/1168365",
-          "title_zh": "尼泊尔洪水：“世界末日”的破坏预示着喜马拉雅山脉更广泛的气候威胁"
-        },
-        {
-          "title": "Police begin operation to move migrants from Ceuta beaches",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6vgy80ge1z7o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "警方开始行动从休达海滩转移移民"
-        },
-        {
-          "title": "South Africa 'feels like a prison' for women amid spate of femicides",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/18/nx-s1-5973822/south-africa-feels-like-a-prison-for-women-amid-spate-of-femicides",
-          "title_zh": "南非发生大量女性杀戮事件，女性“感觉就像一座监狱"
-        },
-        {
-          "title": "Yemen’s humanitarian crisis growing by the hour amid spike in displacement",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/09/1168364",
-          "title_zh": "由于流离失所人数激增，也门的人道主义危机日益加剧"
         }
       ],
       "space_items": []
