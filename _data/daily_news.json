@@ -1,65 +1,185 @@
 {
-  "updated_at": "2026-12-17T19:32:14+08:00",
+  "updated_at": "2026-12-18T00:58:29+08:00",
   "days": [
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "items": [
         {
-          "title": "Trump vetoes Epstein files bill minutes before deadline",
+          "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "萨拉·杜特尔特 (Sara Duterte) 被罢黜菲律宾副总统职务并被禁止从政"
+        },
+        {
+          "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+          "title_zh": "特朗普否决了爱泼斯坦法案。并且，最高法院将听取司法部对 E. Jean Carroll 案件的上诉"
+        },
+        {
+          "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
+          "title_zh": "安理会直播：从戈兰高地到加沙，中东仍处于紧张状态"
+        },
+        {
+          "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "以色列新政府因推进 3,000 套定居者住房计划而受到谴责"
         },
         {
           "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+          "title_zh": "菲律宾参议员认定萨拉·杜特尔特犯有不明财富罪"
+        },
+        {
+          "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169020",
+          "title_zh": "联合国人权事务高级专员警告被围困的塔伊兹将发生人道主义灾难"
+        },
+        {
+          "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "泽伦斯基表示，特朗普称乌克兰不希望达成和平协议是“无稽之谈"
+        },
+        {
+          "title": "Four states are suing AI giants. New Mexico's attorney general explains why",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
+          "title_zh": "四个州正在起诉人工智能巨头。新墨西哥州总检察长解释原因"
         },
         {
           "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169018"
-        },
-        {
-          "title": "Sara Duterte ousted as Philippines Vice-President and banned from politics",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners"
-        },
-        {
-          "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169017"
-        },
-        {
-          "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Cuba frees 700 prisoners as Trump turns up pressure",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure"
-        },
-        {
-          "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169016"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169018",
+          "title_zh": "海地：暴力袭击首都，两周内超过 30,000 人流离失所"
         }
       ],
       "space_items": [
         {
           "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
           "source": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+          "title_zh": "APOD：2026 年 12 月 17 日 – 冬季核桃树之间的双子座流星雨"
+        },
+        {
+          "title": "Satellites spot hidden wildfires in the Amazon | Space photo of the day for Dec. 17, 2026",
+          "source": "Space.com",
+          "url": "https://www.space.com/astronomy/earth/satellites-spot-hidden-wildfires-in-the-amazon-space-photo-of-the-day-for-dec-17-2026",
+          "title_zh": "卫星发现亚马逊地区隐藏的野火2026 年 12 月 17 日当天的太空照片"
+        },
+        {
+          "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+          "title_zh": "SpaceX 猎鹰为美国太空部队发射数据卫星"
+        },
+        {
+          "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
+          "title_zh": "Spirit Electronics 与 ForwardEdge ASIC 合作，加强其国内半导体生态系统"
+        },
+        {
+          "title": "The Hubble Probes a Dark Nebula and Finds frEGGs",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/the-hubble-probes-a-dark-nebula-and-finds-freggs",
+          "title_zh": "哈勃探测暗星云并发现 frEGG"
+        },
+        {
+          "title": "Terra’s Parting Shot",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+          "title_zh": "泰拉的离别镜头"
+        },
+        {
+          "title": "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
+          "source": "Space.com",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss",
+          "title_zh": "ULA 开始为前往国际空间站的新 Starliner 任务准备 Atlas V 火箭"
+        },
+        {
+          "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+          "title_zh": "SpaceX 的 Starship Super Heavy 助推器抵达佛罗里达州进行发射前测试"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "title": "Trump vetoes Epstein files bill minutes before deadline",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "特朗普在截止日期前几分钟否决了爱泼斯坦提交的法案"
+        },
+        {
+          "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+          "title_zh": "菲律宾参议员认定萨拉·杜特尔特犯有不明财富罪"
+        },
+        {
+          "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169018",
+          "title_zh": "海地：暴力袭击首都，两周内超过 30,000 人流离失所"
+        },
+        {
+          "title": "Sara Duterte ousted as Philippines Vice-President and banned from politics",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "萨拉·杜特尔特 (Sara Duterte) 被解除菲律宾副总统职务并被禁止从政"
+        },
+        {
+          "title": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
+          "title_zh": "迫于美国压力，古巴同意释放700多名囚犯"
+        },
+        {
+          "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169017",
+          "title_zh": "以色列军事打击戈兰高地联合国阵地后四名尼泊尔维和人员丧生"
+        },
+        {
+          "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+          "title_zh": "特朗普重塑全球贸易，印度和欧盟签署“所有协议之母"
+        },
+        {
+          "title": "Cuba frees 700 prisoners as Trump turns up pressure",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+          "title_zh": "特朗普加大施压古巴释放700名囚犯"
+        },
+        {
+          "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169016",
+          "title_zh": "联合国人权事务主管敦促执行全球规则，因为人工智能特工面临“掩盖踪迹”的风险"
+        }
+      ],
+      "space_items": [
+        {
+          "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+          "title_zh": "APOD：2026 年 12 月 17 日 – 冬季核桃树之间的双子座流星雨"
         },
         {
           "title": "This immersive star projector gets you closer to space — now 20% off in this Walmart deal just in time for the Holidays",
           "source": "Space.com",
-          "url": "https://www.space.com/stargazing/skywatching-kit/this-immersive-star-projector-gets-you-closer-to-space-now-20-percent-off-in-this-walmart-deal"
+          "url": "https://www.space.com/stargazing/skywatching-kit/this-immersive-star-projector-gets-you-closer-to-space-now-20-percent-off-in-this-walmart-deal",
+          "title_zh": "这款身临其境的星空投影仪让您更接近太空 - 现在在沃尔玛促销活动中，节日期间可享受 20% 的折扣"
         },
         {
           "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
@@ -76,17 +196,20 @@
         {
           "title": "A Dead White Dwarf and a Failed Brown Dwarf Make an Unlikely Pair",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/a-dead-white-dwarf-and-a-failed-brown-dwarf-make-an-unlikely-pair"
+          "url": "https://www.universetoday.com/articles/a-dead-white-dwarf-and-a-failed-brown-dwarf-make-an-unlikely-pair",
+          "title_zh": "一颗死去的白矮星和一颗失败的褐矮星是不可能的一对"
         },
         {
           "title": "Terra’s Parting Shot",
           "source": "NASA",
-          "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/"
+          "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+          "title_zh": "泰拉的离别镜头"
         },
         {
           "title": "Astronomers discover a first-of-its-kind stellar partnership between a 'dead star' and a 'failed star'",
           "source": "Space.com",
-          "url": "https://www.space.com/astronomy/stars/astronomers-discover-a-first-of-its-kind-stellar-partnership-between-a-dead-star-and-a-failed-star"
+          "url": "https://www.space.com/astronomy/stars/astronomers-discover-a-first-of-its-kind-stellar-partnership-between-a-dead-star-and-a-failed-star",
+          "title_zh": "天文学家发现“死亡恒星”和“失败恒星”之间存在史无前例的恒星伙伴关系"
         },
         {
           "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
@@ -8168,96 +8291,6 @@
           "source": "UN News",
           "url": "https://news.un.org/feed/view/en/story/2026/09/1168370",
           "title_zh": "联合国犯罪大会：技术正在改变犯罪行为及其应对措施"
-        }
-      ],
-      "space_items": []
-    },
-    {
-      "date": "2026-09-19",
-      "items": [
-        {
-          "title": "US and Denmark reach deal over Greenland after Trump annexation threats",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c63d7lexyym1o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "在特朗普吞并威胁后，美国和丹麦就格陵兰岛达成协议"
-        },
-        {
-          "title": "As Europe warms, Italy sees West Nile virus spread",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/19/g-s1-144162/as-europe-warms-italy-sees-west-nile-virus-spread",
-          "title_zh": "随着欧洲变暖，意大利看到西尼罗河病毒传播"
-        },
-        {
-          "title": "‘Violence will only defer a problem’: UN Assembly President on trust, AI and lessons from the Rohingya crisis",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/09/1168375",
-          "title_zh": "暴力只会推迟问题的解决”：联合国大会主席谈信任、人工智能和罗辛亚危机的教训"
-        },
-        {
-          "title": "Trump says he is banning CNN and Politico from White House",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6e30580jqjpo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "特朗普表示他将禁止 CNN 和 Politico 进入白宫"
-        },
-        {
-          "title": "US and Denmark reach deal to build US military presence in Greenland",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/19/g-s1-144158/us-and-denmark-reach-deal",
-          "title_zh": "美国和丹麦达成协议，在格陵兰岛建立美国军事存在"
-        },
-        {
-          "title": "Security Council LIVE: UN peacekeeping under pressure",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/09/1168376",
-          "title_zh": "安理会直播：联合国维和行动面临压力"
-        },
-        {
-          "title": "Google's Gemini AI hacked three companies in security test",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c607l0k72rlvo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "谷歌Gemini AI在安全测试中入侵了三家公司"
-        },
-        {
-          "title": "Russians head to the polls to choose lawmakers for their parliament",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/18/nx-s1-5973249/russians-head-to-the-polls-to-choose-lawmakers-for-their-parliament",
-          "title_zh": "俄罗斯人前往投票站选举议会议员"
-        },
-        {
-          "title": "Sexual violence against civilians and POW’s in Ukraine widespread and ‘abhorrent’",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/09/1168374",
-          "title_zh": "乌克兰针对平民和战俘的性暴力现象普遍且“令人憎恶"
-        },
-        {
-          "title": "France, Poland and European allies warn of escalating Russian 'hybrid' attacks",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/19/nx-s1-5974215/france-poland-and-european-allies-warn-of-escalating-russian-hybrid-attacks",
-          "title_zh": "法国、波兰和欧洲盟友警告俄罗斯“混合”袭击升级"
-        },
-        {
-          "title": "Life in Kabul 5 years after the Taliban's return",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/19/nx-s1-5961263/life-in-kabul-5-years-after-the-talibans-return",
-          "title_zh": "塔利班回归五年后喀布尔的生活"
-        },
-        {
-          "title": "Russia holds parliamentary vote in areas it seized from Ukraine in the war",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/19/g-s1-144169/russia-holds-parliamentary-vote-in-areas-it-seized-from-ukraine",
-          "title_zh": "俄罗斯就其在战争中从乌克兰手中夺取的地区举行议会投票"
-        },
-        {
-          "title": "Trump signs sweeping Russia sanctions bill",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqvgy34ndj4eo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "特朗普签署全面制裁俄罗斯法案"
-        },
-        {
-          "title": "Grim discoveries of murdered women spark fear in South Africa",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cjkg71e67k17o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "被谋杀妇女的可怕发现在南非引发恐惧"
         }
       ],
       "space_items": []
