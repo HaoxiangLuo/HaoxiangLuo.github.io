@@ -1,26 +1,39 @@
 {
-  "updated_at": "2026-12-17T04:03:59+08:00",
+  "updated_at": "2026-12-17T14:44:20+08:00",
   "days": [
     {
       "date": "2026-12-17",
       "items": [
         {
-          "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+          "title": "Trump vetoes Epstein files bill minutes before deadline",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Cuba frees 700 prisoners as Trump turns up pressure",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure"
+        },
+        {
+          "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169018"
+        },
+        {
+          "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
           "title_zh": "尼泊尔称，三名联合国维和人员在叙利亚南部被以色列炮火炸死"
         },
         {
-          "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
+          "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
-          "title_zh": "来自遍布“鬼屋”的印度喜马拉雅村庄的问候"
+          "url": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026"
         },
         {
-          "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
+          "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169015",
-          "title_zh": "从人工智能到全球冲突，古特雷斯反思“极端的十年"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169017"
         },
         {
           "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
@@ -29,48 +42,27 @@
           "title_zh": "美国特使库什纳和威特科夫出席乌克兰与俄罗斯最大规模的囚犯交换"
         },
         {
-          "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+          "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
-          "title_zh": "警察被指控谋杀亚历克斯·普雷蒂。 G20 的要点"
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
+          "title_zh": "来自遍布“鬼屋”的印度喜马拉雅村庄的问候"
         },
         {
-          "title": "Security Council LIVE: How do we make peace last?",
+          "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169013",
-          "title_zh": "安理会直播：我们如何实现持久和平？"
-        },
-        {
-          "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "美国最高法院同意审理特朗普对 E Jean Carroll 案的上诉"
-        },
-        {
-          "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
-          "title_zh": "俄罗斯和乌克兰称双方已交换 500 名囚犯"
-        },
-        {
-          "title": "Ukraine: War and cold forced nearly 4 million to flee",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169012",
-          "title_zh": "乌克兰：战争和严寒迫使近400万人逃离"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169016"
         }
       ],
       "space_items": [
         {
-          "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+          "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
           "source": "NASA",
-          "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-          "title_zh": "EIC：BioSCape – 使用 NASA 卫星追踪生物多样性"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/"
         },
         {
-          "title": "A distant alien worlds could be 'faking' signs of habitability, fooling scientists in the hunt for life",
+          "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (photos)",
           "source": "Space.com",
-          "url": "https://www.space.com/astronomy/exoplanets/a-distant-alien-worlds-could-be-faking-signs-of-habitability-fooling-scientists-in-the-hunt-for-life",
-          "title_zh": "遥远的外星世界可能会“伪造”宜居迹象，欺骗寻找生命的科学家"
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission"
         },
         {
           "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
@@ -85,22 +77,19 @@
           "title_zh": "MVPCU：改变游戏规则的集中式功率调节装置"
         },
         {
-          "title": "The Importance of Finding Carbon in a Prestellar Core",
+          "title": "A Dead White Dwarf and a Failed Brown Dwarf Make an Unlikely Pair",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/the-importance-of-finding-carbon-in-a-prestellar-core",
-          "title_zh": "在恒星核心中寻找碳的重要性"
+          "url": "https://www.universetoday.com/articles/a-dead-white-dwarf-and-a-failed-brown-dwarf-make-an-unlikely-pair"
         },
         {
-          "title": "OSIRIS-APEX Sees Earth from a Distance",
+          "title": "Terra’s Parting Shot",
           "source": "NASA",
-          "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
-          "title_zh": "OSIRIS-APEX 从远处观察地球"
+          "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/"
         },
         {
-          "title": "A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028",
+          "title": "'Star Trek' head Alex Kurtzman to depart, as Skydance eyes HBO to develop new prestige Trek series",
           "source": "Space.com",
-          "url": "https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028",
-          "title_zh": "火星科学的新时代？公司将于 2028 年发射第一个完全商业化的红色星球轨道飞行器"
+          "url": "https://www.space.com/entertainment/space-movies-shows/star-trek-head-alex-kurtzman-to-depart-as-skydance-eyes-hbo-to-develop-new-prestige-trek-series"
         },
         {
           "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
