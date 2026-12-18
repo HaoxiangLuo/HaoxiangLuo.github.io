@@ -1,14 +1,32 @@
 {
-  "updated_at": "2026-12-18T00:58:29+08:00",
+  "updated_at": "2026-12-18T13:59:26+08:00",
   "days": [
     {
       "date": "2026-12-18",
       "items": [
         {
-          "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "萨拉·杜特尔特 (Sara Duterte) 被罢黜菲律宾副总统职务并被禁止从政"
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "国会推翻爱泼斯坦的否决后，特朗普表示他“没有什么可隐瞒的"
+        },
+        {
+          "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+          "title_zh": "欧盟因其“令人上瘾”的设计对 TikTok 处以 20 亿美元罚款"
+        },
+        {
+          "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169024",
+          "title_zh": "安理会直播：将杀害维和人员的凶手绳之以法"
+        },
+        {
+          "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+          "title_zh": "和平委员会与开罗签署协议，在埃及培训新的加沙警察部队"
         },
         {
           "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
@@ -17,16 +35,16 @@
           "title_zh": "特朗普否决了爱泼斯坦法案。并且，最高法院将听取司法部对 E. Jean Carroll 案件的上诉"
         },
         {
-          "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+          "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
-          "title_zh": "安理会直播：从戈兰高地到加沙，中东仍处于紧张状态"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
+          "title_zh": "南苏丹：联合国维和行动负责人呼吁提供 19 亿美元的援助"
         },
         {
-          "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+          "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "以色列新政府因推进 3,000 套定居者住房计划而受到谴责"
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "美国商务部长在激烈的听证会上否认英伟达芯片运往中国的责任"
         },
         {
           "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
@@ -35,78 +53,98 @@
           "title_zh": "菲律宾参议员认定萨拉·杜特尔特犯有不明财富罪"
         },
         {
-          "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+          "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169020",
-          "title_zh": "联合国人权事务高级专员警告被围困的塔伊兹将发生人道主义灾难"
-        },
-        {
-          "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "泽伦斯基表示，特朗普称乌克兰不希望达成和平协议是“无稽之谈"
-        },
-        {
-          "title": "Four states are suing AI giants. New Mexico's attorney general explains why",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
-          "title_zh": "四个州正在起诉人工智能巨头。新墨西哥州总检察长解释原因"
-        },
-        {
-          "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169018",
-          "title_zh": "海地：暴力袭击首都，两周内超过 30,000 人流离失所"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
+          "title_zh": "安理会直播：从戈兰高地到加沙，中东仍处于紧张状态"
         }
       ],
       "space_items": [
         {
-          "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+          "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
           "source": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-          "title_zh": "APOD：2026 年 12 月 17 日 – 冬季核桃树之间的双子座流星雨"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+          "title_zh": "APOD：2026 年 12 月 18 日 – 候选 GRB 透镜对"
         },
         {
-          "title": "Satellites spot hidden wildfires in the Amazon | Space photo of the day for Dec. 17, 2026",
+          "title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
           "source": "Space.com",
-          "url": "https://www.space.com/astronomy/earth/satellites-spot-hidden-wildfires-in-the-amazon-space-photo-of-the-day-for-dec-17-2026",
-          "title_zh": "卫星发现亚马逊地区隐藏的野火2026 年 12 月 17 日当天的太空照片"
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
+          "title_zh": "NASA 计划于 1 月 19 日恢复发射波音公司的 Starliner 宇航员出租车"
         },
         {
-          "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
+          "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-          "title_zh": "SpaceX 猎鹰为美国太空部队发射数据卫星"
+          "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+          "title_zh": "SpaceX 在测试前将首个 Starship 助推器放在佛罗里达发射台上"
         },
         {
-          "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
+          "title": "Using space to fix the weather forecast with Rei Goffer",
           "source": "SpaceNews",
-          "url": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
-          "title_zh": "Spirit Electronics 与 ForwardEdge ASIC 合作，加强其国内半导体生态系统"
+          "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
+          "title_zh": "与 Rei Goffer 一起使用空间来修正天气预报"
         },
         {
-          "title": "The Hubble Probes a Dark Nebula and Finds frEGGs",
+          "title": "The Latest Signatory to the Artemis Accords is Kazakhstan",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/the-hubble-probes-a-dark-nebula-and-finds-freggs",
-          "title_zh": "哈勃探测暗星云并发现 frEGG"
+          "url": "https://www.universetoday.com/articles/the-latest-signatory-to-the-artemis-accords-is-kazakhstan",
+          "title_zh": "哈萨克斯坦是《阿耳忒弥斯协议》的最新签署国"
         },
         {
-          "title": "Terra’s Parting Shot",
+          "title": "A Gold View of the Blue Planet",
           "source": "NASA",
-          "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-          "title_zh": "泰拉的离别镜头"
+          "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+          "title_zh": "蓝色星球的黄金景观"
         },
         {
-          "title": "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
+          "title": "On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss",
-          "title_zh": "ULA 开始为前往国际空间站的新 Starliner 任务准备 Atlas V 火箭"
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-dec-17-2012-nasas-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel",
+          "title_zh": "在太空的这一天！ 2012 年 12 月 17 日：NASA 的双胞胎 GRAIL 航天器在燃料耗尽后坠入月球"
         },
         {
-          "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+          "title": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-          "title_zh": "SpaceX 的 Starship Super Heavy 助推器抵达佛罗里达州进行发射前测试"
+          "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
+          "title_zh": "地面系统问题阻碍了欧洲阿丽亚娜 6 号火箭极轨气象卫星的发射"
+        }
+      ],
+      "ai_items": [
+        {
+          "title": "Xi-Trump private dinner at G20; Chinese student’s AI solve claim: SCMP’s 7 highlights",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378541/xi-trump-private-dinner-g20-chinese-students-ai-solve-claim-scmps-7-highlights",
+          "source": "SCMP",
+          "title_zh": "G20峰会上习近平与特朗普的私人晚宴；中国学生人工智能解决诉求：南华早报的7大亮点"
+        },
+        {
+          "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+          "source": "The Verge",
+          "title_zh": "Meta 的大型人工智能数据中心正在考验国会的新许可法"
+        },
+        {
+          "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+          "source": "TechCrunch",
+          "title_zh": "诉讼称，格罗克向一名输光积蓄的男子提供自杀建议"
+        },
+        {
+          "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+          "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Technology",
+          "title_zh": "Anthropic 公布了数百项潜在的生物人工智能发现"
+        },
+        {
+          "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+          "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+          "source": "Ars Technica",
+          "title_zh": "LG 宣布为其 2027 款显示器推出“AI sidekick”软件"
+        },
+        {
+          "title": "Alibaba’s HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
+          "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
+          "source": "SCMP",
+          "title_zh": "随着中国科技巨头超额增长目标，阿里巴巴的 HappyWan 模式为人工智能收入提供动力"
         }
       ]
     },
