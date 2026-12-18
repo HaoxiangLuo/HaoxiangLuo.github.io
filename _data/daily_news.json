@@ -1,6 +1,115 @@
 {
-  "updated_at": "2026-12-18T19:04:41+08:00",
+  "updated_at": "2026-12-19T00:31:03+08:00",
   "days": [
+    {
+      "date": "2026-12-19",
+      "items": [
+        {
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "title_zh": "俄罗斯称乌克兰袭击了俄罗斯通往克里米亚的桥梁"
+        },
+        {
+          "title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+          "title_zh": "联合国秘书长安东尼奥·古特雷斯告别“对世界现状深感不安"
+        },
+        {
+          "title": "Anti-migrant sentiment growing worldwide: IOM chief",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169025",
+          "title_zh": "国际移民组织主席：全球反移民情绪日益高涨"
+        },
+        {
+          "title": "Justin Timberlake tells documentary he was abused as a toddler",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "贾斯汀·汀布莱克 (Justin Timberlake) 在纪录片中讲述了他在幼儿时期曾遭受虐待的经历"
+        },
+        {
+          "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+          "title_zh": "随着巴西数据中心的蓬勃发展，一些巴西人担心气候影响"
+        },
+        {
+          "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169024",
+          "title_zh": "安理会直播：将杀害维和人员的凶手绳之以法"
+        },
+        {
+          "title": "German states back commission to assess possible ban on far-right AfD",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "德国各州支持委员会评估对极右翼选择党的可能禁令"
+        },
+        {
+          "title": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
+          "title_zh": "在罕见地瞥见加沙内部后，何塞·安德烈斯表示重建工作“迫不及待"
+        },
+        {
+          "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
+          "title_zh": "南苏丹：联合国维和行动负责人呼吁提供 19 亿美元的援助"
+        }
+      ],
+      "space_items": [
+        {
+          "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+          "title_zh": "NASA 宣布颁发 11 项创新航空航天概念新奖项"
+        },
+        {
+          "title": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026",
+          "source": "Space.com",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026",
+          "title_zh": "超级重型在第一艘佛罗里达星舰发射前通过肯尼迪航天中心2026 年 12 月 18 日当天的太空照片"
+        },
+        {
+          "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+          "title_zh": "SpaceX 在测试前将首个 Starship 助推器放在佛罗里达州发射台上"
+        },
+        {
+          "title": "Using space to fix the weather forecast with Rei Goffer",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
+          "title_zh": "与 Rei Goffer 一起利用空间来修正天气预报"
+        },
+        {
+          "title": "Swapping Giant Telescopes for Tiny Arrays Could Supercharge Deep-Space Lasers",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/swapping-giant-telescopes-for-tiny-arrays-could-supercharge-deep-space-lasers",
+          "title_zh": "用微型阵列代替巨型望远镜可以增强深空激光器的性能"
+        },
+        {
+          "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+          "title_zh": "用于天体生物学的金星大气和云粒子样本返回"
+        },
+        {
+          "title": "Our favorite last-minute Christmas gifts for space fans 2026",
+          "source": "Space.com",
+          "url": "https://www.space.com/entertainment/space-movies-shows/our-favorite-last-minute-christmas-gifts-for-space-fans-2026",
+          "title_zh": "我们最喜欢的 2026 年太空迷最后一刻圣诞礼物"
+        },
+        {
+          "title": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
+          "title_zh": "地面系统问题阻碍了欧洲阿丽亚娜 6 号火箭极轨气象卫星的发射"
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "items": [
@@ -8269,66 +8378,6 @@
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cx4gqv239043o?at_medium=RSS&at_campaign=rss",
           "title_zh": "俄罗斯选举没有什么意外——但克里姆林宫如何利用选举结果至关重要"
-        }
-      ],
-      "space_items": []
-    },
-    {
-      "date": "2026-09-20",
-      "items": [
-        {
-          "title": "Largest attack on Moscow sees Ukraine fire hundreds of drones, mayor says",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c34gdjk1ne8yo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "市长称，乌克兰发射了数百架无人机，这是对莫斯科最大规模的袭击"
-        },
-        {
-          "title": "PHOTOS: The precarious life of fisherfolk",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/20/g-s1-143447/photos-fishermen-sea-india",
-          "title_zh": "照片：渔民不稳定的生活"
-        },
-        {
-          "title": "The race to build a pandemic-proof world",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/09/1168377",
-          "title_zh": "建立一个抵御大流行病的世界的竞赛"
-        },
-        {
-          "title": "Ed Sheeran admits 'mistakes' at first show since Macklemore controversy",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm780ll1de18o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "艾德·希兰 (Ed Sheeran) 在麦克莫尔争议后的首秀中承认“错误"
-        },
-        {
-          "title": "Ukraine fires over 1,000 drones at Russia, including hundreds launched at Moscow",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/20/nx-s1-5975372/ukraine-fires-drones-at-russia-moscow",
-          "title_zh": "乌克兰向俄罗斯发射了1000多架无人机，其中数百架是在莫斯科发射的"
-        },
-        {
-          "title": "Why the UN General Assembly still matters",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/09/1168361",
-          "title_zh": "为什么联合国大会仍然重要"
-        },
-        {
-          "title": "German elections under way which could decide fate of Chancellor Merz",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cme8xj6g2ny7o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "德国选举正在进行，可能决定总理梅尔茨的命运"
-        },
-        {
-          "title": "Saudi Arabia says Houthis tried to attack its capital",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/19/nx-s1-5974980/saudi-arabia-houthis-attempted-attack-capital",
-          "title_zh": "沙特阿拉伯称胡塞武装试图袭击其首都"
-        },
-        {
-          "title": "UN Crime Congress: Technology is transforming crime – and the response to it",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/09/1168370",
-          "title_zh": "联合国犯罪大会：技术正在改变犯罪行为及其应对措施"
         }
       ],
       "space_items": []
