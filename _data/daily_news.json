@@ -1,9 +1,25 @@
 {
-  "updated_at": "2026-12-19T18:35:25+08:00",
+  "updated_at": "2026-12-19T23:37:50+08:00",
   "days": [
     {
       "date": "2026-12-19",
       "items": [
+        {
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "These widows lost nearly everything. They want to ensure that never happens to others",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya"
+        },
+        {
+          "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
+          "title_zh": "互联网治理论坛闭幕，呼吁包容、负责任的人工智能"
+        },
         {
           "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
           "source": "BBC World",
@@ -17,38 +33,21 @@
           "title_zh": "在意大利，新一代和平活动人士在欧洲国家重新武装时进行反击"
         },
         {
-          "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
-          "title_zh": "互联网治理论坛闭幕，呼吁包容、负责任的人工智能"
-        },
-        {
-          "title": "Chinese premiere of Dune: Part Three cancelled",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
-          "title_zh": "联合国秘书长安东尼奥·古特雷斯告别“对世界现状深感不安"
-        },
-        {
           "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
           "source": "UN News",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
           "title_zh": "古特雷斯在提交联合国80周年最终进展报告时敦促联合国继续改革"
         },
         {
-          "title": "US says thousands of Somali refugees could be deported",
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+          "title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
-          "title_zh": "随着巴西数据中心的蓬勃发展，一些巴西人担心气候影响"
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+          "title_zh": "联合国秘书长安东尼奥·古特雷斯告别“对世界现状深感不安"
         },
         {
           "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
@@ -64,13 +63,12 @@
           "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
         },
         {
-          "title": "'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book",
+          "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
           "source": "Space.com",
-          "url": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book",
-          "title_zh": "《沙丘：第三部分》与《沙丘：弥赛亚》：电影和原著之间的 5 个最大变化"
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
         },
         {
-          "title": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida",
+          "title": "SpaceX launches Amazon Leo satellites from Florida",
           "source": "Spaceflight Now",
           "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
           "title_zh": "现场报道：SpaceX 将从佛罗里达州发射亚马逊 Leo 卫星"
@@ -82,10 +80,9 @@
           "title_zh": "与 Rei Goffer 一起利用空间来修正天气预报"
         },
         {
-          "title": "Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way",
+          "title": "An Ancient Star With Puzzling Chemical Fingerprints",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/heres-what-happened-the-last-time-a-massive-galaxy-collided-with-the-milky-way",
-          "title_zh": "这是上次巨大星系与银河系相撞时发生的情况"
+          "url": "https://www.universetoday.com/articles/an-ancient-star-with-puzzling-chemical-fingerprints"
         },
         {
           "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
@@ -94,10 +91,9 @@
           "title_zh": "倾斜翼试验台测试 1 (TWTR1) 性能数据"
         },
         {
-          "title": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
+          "title": "Will we ever be able to accurately predict the northern lights?",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026",
-          "title_zh": "在太空的这一天！ 1999 年 12 月 18 日：NASA 发射 Terra 地球观测卫星，执行为期 27 年的任务，从太空研究我们的家园星球"
+          "url": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights"
         },
         {
           "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
@@ -124,6 +120,11 @@
           "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
           "source": "TechCrunch",
           "title_zh": "EFF 呼吁谷歌让所有人关闭搜索中的人工智能，并推出人工智能删除扩展程序"
+        },
+        {
+          "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+          "url": "https://spectrum.ieee.org/california-deepfake-law",
+          "source": "IEEE Spectrum"
         }
       ]
     },
