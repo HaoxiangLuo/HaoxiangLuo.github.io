@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T13:48:23+08:00",
+  "updated_at": "2026-12-19T18:35:25+08:00",
   "days": [
     {
       "date": "2026-12-19",
@@ -23,10 +23,9 @@
           "title_zh": "互联网治理论坛闭幕，呼吁包容、负责任的人工智能"
         },
         {
-          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+          "title": "Chinese premiere of Dune: Part Three cancelled",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "美军士兵押注40万美元押注马杜罗下台，被判电汇诈骗罪"
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
@@ -41,10 +40,9 @@
           "title_zh": "古特雷斯在提交联合国80周年最终进展报告时敦促联合国继续改革"
         },
         {
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "title": "US says thousands of Somali refugees could be deported",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "title_zh": "俄罗斯称乌克兰袭击了俄罗斯通往克里米亚的桥梁"
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
@@ -61,10 +59,9 @@
       ],
       "space_items": [
         {
-          "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+          "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
           "source": "NASA",
-          "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-          "title_zh": "倾斜翼试验台测试 1 (TWTR1) 性能数据"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
         },
         {
           "title": "'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book",
@@ -91,10 +88,10 @@
           "title_zh": "这是上次巨大星系与银河系相撞时发生的情况"
         },
         {
-          "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+          "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
           "source": "NASA",
-          "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-          "title_zh": "空间技术早期创新小卫星技术合作伙伴关系发布"
+          "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+          "title_zh": "倾斜翼试验台测试 1 (TWTR1) 性能数据"
         },
         {
           "title": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
