@@ -1,14 +1,32 @@
 {
-  "updated_at": "2026-12-19T00:31:03+08:00",
+  "updated_at": "2026-12-19T13:48:23+08:00",
   "days": [
     {
       "date": "2026-12-19",
       "items": [
         {
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "title_zh": "俄罗斯称乌克兰袭击了俄罗斯通往克里米亚的桥梁"
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "Luigi Mangione 因杀害医疗保健首席执行官而被判处 35 年以上监禁"
+        },
+        {
+          "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
+          "title_zh": "在意大利，新一代和平活动人士在欧洲国家重新武装时进行反击"
+        },
+        {
+          "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
+          "title_zh": "互联网治理论坛闭幕，呼吁包容、负责任的人工智能"
+        },
+        {
+          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "美军士兵押注40万美元押注马杜罗下台，被判电汇诈骗罪"
         },
         {
           "title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
@@ -17,16 +35,16 @@
           "title_zh": "联合国秘书长安东尼奥·古特雷斯告别“对世界现状深感不安"
         },
         {
-          "title": "Anti-migrant sentiment growing worldwide: IOM chief",
+          "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169025",
-          "title_zh": "国际移民组织主席：全球反移民情绪日益高涨"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
+          "title_zh": "古特雷斯在提交联合国80周年最终进展报告时敦促联合国继续改革"
         },
         {
-          "title": "Justin Timberlake tells documentary he was abused as a toddler",
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "贾斯汀·汀布莱克 (Justin Timberlake) 在纪录片中讲述了他在幼儿时期曾遭受虐待的经历"
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "title_zh": "俄罗斯称乌克兰袭击了俄罗斯通往克里米亚的桥梁"
         },
         {
           "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
@@ -35,48 +53,30 @@
           "title_zh": "随着巴西数据中心的蓬勃发展，一些巴西人担心气候影响"
         },
         {
-          "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+          "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169024",
-          "title_zh": "安理会直播：将杀害维和人员的凶手绳之以法"
-        },
-        {
-          "title": "German states back commission to assess possible ban on far-right AfD",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "德国各州支持委员会评估对极右翼选择党的可能禁令"
-        },
-        {
-          "title": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
-          "title_zh": "在罕见地瞥见加沙内部后，何塞·安德烈斯表示重建工作“迫不及待"
-        },
-        {
-          "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
-          "title_zh": "南苏丹：联合国维和行动负责人呼吁提供 19 亿美元的援助"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
+          "title_zh": "阿富汗：随着诊所关闭，“越来越多的儿童将死亡"
         }
       ],
       "space_items": [
         {
-          "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+          "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
           "source": "NASA",
-          "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-          "title_zh": "NASA 宣布颁发 11 项创新航空航天概念新奖项"
+          "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+          "title_zh": "倾斜翼试验台测试 1 (TWTR1) 性能数据"
         },
         {
-          "title": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026",
+          "title": "'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026",
-          "title_zh": "超级重型在第一艘佛罗里达星舰发射前通过肯尼迪航天中心2026 年 12 月 18 日当天的太空照片"
+          "url": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book",
+          "title_zh": "《沙丘：第三部分》与《沙丘：弥赛亚》：电影和原著之间的 5 个最大变化"
         },
         {
-          "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+          "title": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
-          "title_zh": "SpaceX 在测试前将首个 Starship 助推器放在佛罗里达州发射台上"
+          "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
+          "title_zh": "现场报道：SpaceX 将从佛罗里达州发射亚马逊 Leo 卫星"
         },
         {
           "title": "Using space to fix the weather forecast with Rei Goffer",
@@ -85,28 +85,48 @@
           "title_zh": "与 Rei Goffer 一起利用空间来修正天气预报"
         },
         {
-          "title": "Swapping Giant Telescopes for Tiny Arrays Could Supercharge Deep-Space Lasers",
+          "title": "Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/swapping-giant-telescopes-for-tiny-arrays-could-supercharge-deep-space-lasers",
-          "title_zh": "用微型阵列代替巨型望远镜可以增强深空激光器的性能"
+          "url": "https://www.universetoday.com/articles/heres-what-happened-the-last-time-a-massive-galaxy-collided-with-the-milky-way",
+          "title_zh": "这是上次巨大星系与银河系相撞时发生的情况"
         },
         {
-          "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+          "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
           "source": "NASA",
-          "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
-          "title_zh": "用于天体生物学的金星大气和云粒子样本返回"
+          "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+          "title_zh": "空间技术早期创新小卫星技术合作伙伴关系发布"
         },
         {
-          "title": "Our favorite last-minute Christmas gifts for space fans 2026",
+          "title": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
           "source": "Space.com",
-          "url": "https://www.space.com/entertainment/space-movies-shows/our-favorite-last-minute-christmas-gifts-for-space-fans-2026",
-          "title_zh": "我们最喜欢的 2026 年太空迷最后一刻圣诞礼物"
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026",
+          "title_zh": "在太空的这一天！ 1999 年 12 月 18 日：NASA 发射 Terra 地球观测卫星，执行为期 27 年的任务，从太空研究我们的家园星球"
         },
         {
-          "title": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite",
+          "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
-          "title_zh": "地面系统问题阻碍了欧洲阿丽亚娜 6 号火箭极轨气象卫星的发射"
+          "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+          "title_zh": "SpaceX 在测试前将首个 Starship 助推器放在佛罗里达州发射台上"
+        }
+      ],
+      "ai_items": [
+        {
+          "title": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned",
+          "source": "SCMP",
+          "title_zh": "中国研究人员在被禁止之前使用 OpenAI 破解加密数学"
+        },
+        {
+          "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+          "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+          "source": "Ars Technica",
+          "title_zh": "人类想要解决生物学问题。它需要科学家的帮助。"
+        },
+        {
+          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+          "source": "TechCrunch",
+          "title_zh": "EFF 呼吁谷歌让所有人关闭搜索中的人工智能，并推出人工智能删除扩展程序"
         }
       ]
     },
