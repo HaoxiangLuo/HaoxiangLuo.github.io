@@ -1,18 +1,129 @@
 {
-  "updated_at": "2026-12-19T23:37:50+08:00",
+  "updated_at": "2026-12-20T13:45:34+08:00",
   "days": [
+    {
+      "date": "2026-12-20",
+      "items": [
+        {
+          "title": "Police officers injured as Israel anti-government protests turn violent",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "以色列反政府抗议活动演变成暴力事件，警察受伤"
+        },
+        {
+          "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+          "title_zh": "内战期间苏丹达尔富尔地区内部的罕见报道"
+        },
+        {
+          "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+          "title_zh": "Deepfakes：当证明真相变得比制造谎言更困难时"
+        },
+        {
+          "title": "Serbia seeks international help to investigate factory explosion",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "塞尔维亚寻求国际帮助调查工厂爆炸"
+        },
+        {
+          "title": "As in-laws take their property, these widows have no time to mourn",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+          "title_zh": "由于姻亲夺走了她们的财产，这些寡妇没有时间哀悼"
+        },
+        {
+          "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+          "title_zh": "暴风雨袭击加沙流离失所地点，新生儿死于极寒"
+        },
+        {
+          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "澳大利亚内政部遭受最新一波网络攻击"
+        },
+        {
+          "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
+          "title_zh": "在意大利，新一代和平活动人士在欧洲国家重新武装时进行反击"
+        },
+        {
+          "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
+          "title_zh": "联合国维和人员准备撤离时黎巴嫩警告“我们必须避免真空"
+        }
+      ],
+      "space_items": [
+        {
+          "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+          "title_zh": "APOD：2026 年 12 月 19 日 – 针孔全景日光图"
+        },
+        {
+          "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
+          "source": "Space.com",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+          "title_zh": "SpaceX 在佛罗里达州首次发射前为星舰超重型助推器加注燃料（照片）"
+        },
+        {
+          "title": "SpaceX launches Amazon Leo satellites from Florida",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
+          "title_zh": "SpaceX 从佛罗里达州发射亚马逊 Leo 卫星"
+        },
+        {
+          "title": "Using space to fix the weather forecast with Rei Goffer",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
+          "title_zh": "与 Rei Goffer 一起使用空间来修正天气预报"
+        },
+        {
+          "title": "An Ancient Star With Puzzling Chemical Fingerprints",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/an-ancient-star-with-puzzling-chemical-fingerprints",
+          "title_zh": "具有令人费解的化学指纹的古老恒星"
+        },
+        {
+          "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+          "title_zh": "倾斜翼试验台测试 1 (TWTR1) 性能数据"
+        },
+        {
+          "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
+          "source": "Space.com",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
+          "title_zh": "SpaceX 在 16 号航班双捕获任务之前堆叠星舰巨型火箭（照片）"
+        },
+        {
+          "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+          "title_zh": "SpaceX 在测试前将首个 Starship 助推器放在佛罗里达发射台上"
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "items": [
         {
           "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "罗马尼亚指责俄罗斯在北约国家水域袭击三艘货船"
         },
         {
           "title": "These widows lost nearly everything. They want to ensure that never happens to others",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya"
+          "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+          "title_zh": "这些寡妇几乎失去了一切。他们希望确保这种情况永远不会发生在其他人身上"
         },
         {
           "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
@@ -41,7 +152,8 @@
         {
           "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "title_zh": "俄罗斯称乌克兰袭击了俄罗斯通往克里米亚的桥梁"
         },
         {
           "title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
@@ -60,12 +172,14 @@
         {
           "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
           "source": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+          "title_zh": "APOD：2026 年 12 月 19 日 – 针孔全景日光图"
         },
         {
           "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
+          "title_zh": "SpaceX 从佛罗里达州发射 24 颗亚马逊互联网卫星进入轨道（视频、照片）"
         },
         {
           "title": "SpaceX launches Amazon Leo satellites from Florida",
@@ -82,7 +196,8 @@
         {
           "title": "An Ancient Star With Puzzling Chemical Fingerprints",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/an-ancient-star-with-puzzling-chemical-fingerprints"
+          "url": "https://www.universetoday.com/articles/an-ancient-star-with-puzzling-chemical-fingerprints",
+          "title_zh": "具有令人费解的化学指纹的古老恒星"
         },
         {
           "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
@@ -93,7 +208,8 @@
         {
           "title": "Will we ever be able to accurately predict the northern lights?",
           "source": "Space.com",
-          "url": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights"
+          "url": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights",
+          "title_zh": "我们能够准确预测北极光吗？"
         },
         {
           "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
@@ -124,7 +240,8 @@
         {
           "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
           "url": "https://spectrum.ieee.org/california-deepfake-law",
-          "source": "IEEE Spectrum"
+          "source": "IEEE Spectrum",
+          "title_zh": "加州迫使大型科技公司给媒体贴上标签，以揭露 Deepfakes"
         }
       ]
     },
@@ -8336,66 +8453,6 @@
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cm4gvyw80dp2o?at_medium=RSS&at_campaign=rss",
           "title_zh": "林赛·克兰西的律师要求法官调查陪审员并检查他的手机"
-        }
-      ],
-      "space_items": []
-    },
-    {
-      "date": "2026-09-21",
-      "items": [
-        {
-          "title": "Yemenis flee across Red Sea as Houthis and Saudi-backed forces escalate war",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw4gm7l742dmo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "随着胡塞武装和沙特支持的部队升级战争，也门人越过红海逃离"
-        },
-        {
-          "title": "World leaders convene for UNGA. And, Trump says D.C. arch will be a 'military complex'",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/21/g-s1-144238/up-first-newsletter-united-nations-general-assembly-trump-arch-faa-ai-federal-agent-shooting",
-          "title_zh": "世界领导人齐聚联合国大会。而且，特朗普表示华盛顿拱门将成为一个“军事综合体"
-        },
-        {
-          "title": "Merz vows to keep coalition together for Germany's 'democratic future'",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqm27p8enwmko?at_medium=RSS&at_campaign=rss",
-          "title_zh": "默茨发誓要为德国的“民主未来”保持联盟"
-        },
-        {
-          "title": "Former UN Deputy Secretary General on the role of the UN in today's biggest conflicts",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/21/nx-s1-5974141/former-un-deputy-secretary-general-on-the-role-of-the-un-in-todays-biggest-conflicts",
-          "title_zh": "联合国前副秘书长谈联合国在当今最大冲突中的作用"
-        },
-        {
-          "title": "CNN, MS NOW and Politico to file lawsuit against Trump's White House ban",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm0e32rwvrryo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "CNN、MS NOW 和 Politico 将针对特朗普的白宫禁令提起诉讼"
-        },
-        {
-          "title": "German chancellor stands his ground after his party loses in state elections",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/21/g-s1-144231/germany-state-elections-merz",
-          "title_zh": "德国总理在其政党在州选举中失利后坚持立场"
-        },
-        {
-          "title": "Millions urged to evacuate as powerful Typhoon Dujuan hits Japan",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm3wj2lexl97o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "强台风“杜鹃”袭击日本，数百万人敦促撤离"
-        },
-        {
-          "title": "What to know as world leaders converge at the United Nations this week",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/21/nx-s1-5971262/united-nations-general-assembly",
-          "title_zh": "世界领导人本周齐聚联合国，需要了解什么"
-        },
-        {
-          "title": "Russia's elections had few surprises - but how the Kremlin uses the results will be crucial",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cx4gqv239043o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "俄罗斯选举没有什么意外——但克里姆林宫如何利用选举结果至关重要"
         }
       ],
       "space_items": []
