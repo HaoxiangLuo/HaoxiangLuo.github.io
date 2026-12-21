@@ -1,6 +1,110 @@
 {
-  "updated_at": "2026-12-21T20:48:57+08:00",
+  "updated_at": "2026-12-22T03:58:29+08:00",
   "days": [
+    {
+      "date": "2026-12-22",
+      "items": [
+        {
+          "title": "China vows measures against US laws to restrict AI chip exports",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions"
+        },
+        {
+          "title": "Famine projected in three areas of South Sudan by March",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169040"
+        },
+        {
+          "title": "Four Seasons singer Frankie Valli dies aged 92",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "3 people survive U.S. strike on boat in Eastern Pacific",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific"
+        },
+        {
+          "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169038"
+        },
+        {
+          "title": "European investigators to help Serbia establish cause of deadly explosion",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns"
+        },
+        {
+          "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169036"
+        }
+      ],
+      "space_items": [
+        {
+          "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/"
+        },
+        {
+          "title": "Brace yourself for two trippy new 'Neuromancer' teaser trailers (video)",
+          "source": "Space.com",
+          "url": "https://www.space.com/entertainment/space-movies-shows/brace-yourself-for-two-trippy-new-neuromancer-teaser-trailers-video"
+        },
+        {
+          "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/"
+        },
+        {
+          "title": "Using space to fix the weather forecast with Rei Goffer",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/"
+        },
+        {
+          "title": "Asteroid Bennu Delivered the Missing Pieces of Life’s Energy Molecule",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/asteroid-bennu-delivered-the-missing-pieces-of-lifes-energy-molecule"
+        },
+        {
+          "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/"
+        },
+        {
+          "title": "What's the real story behind the infamous 'Face on Mars'?",
+          "source": "Space.com",
+          "url": "https://www.space.com/astronomy/mars/whats-the-real-story-behind-the-infamous-face-on-mars"
+        },
+        {
+          "title": "Live coverage: SpaceX aims to launch Starship Flight 16 following ‘significant leak’ in propellant loading system",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+        }
+      ],
+      "ai_items": [
+        {
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "source": "The Verge"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "items": [
@@ -97,6 +201,11 @@
           "title": "Anthropic’s Claude research ban ‘goes against the spirit of science’: Chinese expert",
           "url": "https://www.scmp.com/tech/big-tech/article/3378882/anthropics-claude-research-ban-goes-against-spirit-science-chinese-expert",
           "source": "SCMP"
+        },
+        {
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager",
+          "source": "OpenAI"
         }
       ]
     },
@@ -8378,120 +8487,6 @@
           "source": "UN News",
           "url": "https://news.un.org/feed/view/en/story/2026/09/1168421",
           "title_zh": "要点：联合国大会辩论第二天"
-        }
-      ],
-      "space_items": []
-    },
-    {
-      "date": "2026-09-23",
-      "items": [
-        {
-          "title": "US and Iran hold first talks since June after Trump's 'annihilation' threat",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ck62m1631d7po?at_medium=RSS&at_campaign=rss",
-          "title_zh": "特朗普发出“歼灭”威胁后，美国和伊朗举行自六月以来的首次会谈"
-        },
-        {
-          "title": "U.S. ambassador to the U.N. discusses progress on key issues",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/23/nx-s1-5978682/u-s-ambassador-to-the-u-n-discusses-progress-on-key-issues",
-          "title_zh": "美国驻联合国大使讨论关键问题的进展"
-        },
-        {
-          "title": "UN health agency calls for investment boost to save young lives from cancer",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/09/1168408",
-          "title_zh": "联合国卫生机构呼吁增加投资以挽救年轻生命免遭癌症之害"
-        },
-        {
-          "title": "Reports of violence against women in Gaza surge, UN agency finds",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c94gm7dp40y0o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "联合国机构发现加沙暴力侵害妇女行为的报告激增"
-        },
-        {
-          "title": "Greetings from Edinburgh, where a cheeky tour guide makes art history hilarious",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/23/g-s1-142427/uk-coco-art-history-comedy-tour",
-          "title_zh": "来自爱丁堡的问候，厚脸皮的导游让艺术史变得热闹"
-        },
-        {
-          "title": "DR Congo Ebola outbreak toll exceeds 3,700 deaths",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/09/1168407",
-          "title_zh": "刚果民主共和国埃博拉疫情造成 3,700 人死亡"
-        },
-        {
-          "title": "Ethiopia and Tigray accuse each of launching offensives, fuelling fears of new war",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cry8zwwq21pxo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "埃塞俄比亚和提格雷指责各自发动攻势，加剧了对新战争的担忧"
-        },
-        {
-          "title": "Is Nepal's flood a harbinger of what's to come in the Himalayas?",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/23/g-s1-144536/floods-climate-nepal-himalayas-dams-hydropower",
-          "title_zh": "尼泊尔的洪水是喜马拉雅山即将发生的事情的先兆吗？"
-        },
-        {
-          "title": "United Kingdom announces action on disinformation and global AI standards",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/09/1168406",
-          "title_zh": "英国宣布针对虚假信息和全球人工智能标准采取行动"
-        },
-        {
-          "title": "Trump threatens to 'annihilate' Iran in UN speech as officials from both countries meet on sidelines",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c52e0ywl9pr7o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "特朗普在联合国演讲中威胁要“消灭”伊朗，两国官员在场外会面"
-        },
-        {
-          "title": "The United Nations General Assembly is meeting. Is it accomplishing anything?",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/22/nx-s1-5955445/the-united-nations-general-assembly-is-meeting-is-it-accomplishing-anything",
-          "title_zh": "联合国大会正在召开。它有什么成就吗？"
-        },
-        {
-          "title": "Burnham expects to find 'common ground' with Trump in first meeting",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqevwpmvpekeo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "伯纳姆希望在第一次会面中与特朗普找到“共同点"
-        },
-        {
-          "title": "Sri Lanka court convicts 15 over deadly 2019 Easter bombings",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/22/g-s1-144514/sri-lanka-court-convicts-15-over-deadly-2019-easter-bombings",
-          "title_zh": "斯里兰卡法院对 2019 年复活节爆炸事件中的 15 人定罪"
-        },
-        {
-          "title": "US to build two military bases in Greenland under new deal with Denmark",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c9dr74g32g8go?at_medium=RSS&at_campaign=rss",
-          "title_zh": "根据与丹麦的新协议，美国将在格陵兰岛建立两个军事基地"
-        },
-        {
-          "title": "CNN, MS NOW and Politico sue Trump. And, Paramount settles in massive merger lawsuit",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/22/g-s1-144512/up-first-newsletter-press-lawsuit-cnn-msnow-politico-unga-trump-speech-paramount-deal",
-          "title_zh": "CNN、MS NOW 和 Politico 起诉特朗普。并且，派拉蒙在大规模合并诉讼中达成和解"
-        },
-        {
-          "title": "How Ceuta, football and Israel are shaping Morocco's election",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c8r4v7n6py97o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "休达、足球和以色列如何影响摩洛哥的选举"
-        },
-        {
-          "title": "Houthis try to push deeper into western Yemen, upending life, witnesses tell NPR",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/22/g-s1-144261/yemen-houthis-saudi-iran-humanitarian-crisis",
-          "title_zh": "目击者告诉美国国家公共广播电台，胡塞武装试图深入也门西部，颠覆人们的生活"
-        },
-        {
-          "title": "Sri Lanka court convicts 15 men over deadly Easter Sunday bombings",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqy7z275yx65o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "斯里兰卡法院判处 15 名复活节周日爆炸案男子有罪"
         }
       ],
       "space_items": []
