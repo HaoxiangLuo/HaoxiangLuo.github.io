@@ -1,13 +1,43 @@
 {
-  "updated_at": "2026-12-21T14:34:38+08:00",
+  "updated_at": "2026-12-21T20:48:57+08:00",
   "days": [
     {
       "date": "2026-12-21",
       "items": [
         {
-          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "title": "China threatens 'measures' against US laws to restrict AI chip exports",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions"
+        },
+        {
+          "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169036"
+        },
+        {
+          "title": "Four Seasons singer Frankie Valli dies aged 92",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "3 people survive U.S. strike on boat in Eastern Pacific",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific"
+        },
+        {
+          "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169037"
+        },
+        {
+          "title": "European investigators to help Serbia establish cause of deadly explosion",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
@@ -18,36 +48,6 @@
           "title": "The courage to speak out and defend human rights",
           "source": "UN News",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169026"
-        },
-        {
-          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
-        },
-        {
-          "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169022"
-        },
-        {
-          "title": "Stanford student charged with rape is back in class - many on campus want to know why",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
-        },
-        {
-          "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169035"
         }
       ],
       "space_items": [
@@ -57,9 +57,9 @@
           "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/"
         },
         {
-          "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
+          "title": "Winter solstice 2026 marks the shortest day of the year in the Northern Hemisphere today",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video"
+          "url": "https://www.space.com/astronomy/winter-solstice-2026-marks-the-shortest-day-of-the-year-in-the-northern-hemisphere-today"
         },
         {
           "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
@@ -82,14 +82,21 @@
           "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
         },
         {
-          "title": "On this day in space! Dec. 20, 1904: Mount Wilson Observatory is founded in to observe the stars from Southern California",
+          "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-20-2026"
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video"
         },
         {
           "title": "Propellant-system leak causes scrub of Starship Flight 16",
           "source": "Spaceflight Now",
           "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+        }
+      ],
+      "ai_items": [
+        {
+          "title": "Anthropic’s Claude research ban ‘goes against the spirit of science’: Chinese expert",
+          "url": "https://www.scmp.com/tech/big-tech/article/3378882/anthropics-claude-research-ban-goes-against-spirit-science-chinese-expert",
+          "source": "SCMP"
         }
       ]
     },
