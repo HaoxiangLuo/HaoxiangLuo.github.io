@@ -1,6 +1,98 @@
 {
-  "updated_at": "2026-12-20T23:53:22+08:00",
+  "updated_at": "2026-12-21T14:34:38+08:00",
   "days": [
+    {
+      "date": "2026-12-21",
+      "items": [
+        {
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns"
+        },
+        {
+          "title": "The courage to speak out and defend human rights",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169026"
+        },
+        {
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
+        },
+        {
+          "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169022"
+        },
+        {
+          "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
+        },
+        {
+          "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169035"
+        }
+      ],
+      "space_items": [
+        {
+          "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/"
+        },
+        {
+          "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
+          "source": "Space.com",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video"
+        },
+        {
+          "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/"
+        },
+        {
+          "title": "Using space to fix the weather forecast with Rei Goffer",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/"
+        },
+        {
+          "title": "New Study Shows that 3I/ATLAS is Similar to Objects in the Solar System",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/new-study-shows-that-3iatlas-is-similar-to-objects-in-the-solar-system"
+        },
+        {
+          "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
+        },
+        {
+          "title": "On this day in space! Dec. 20, 1904: Mount Wilson Observatory is founded in to observe the stars from Southern California",
+          "source": "Space.com",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-20-2026"
+        },
+        {
+          "title": "Propellant-system leak causes scrub of Starship Flight 16",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "items": [
@@ -8393,66 +8485,6 @@
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cqy7z275yx65o?at_medium=RSS&at_campaign=rss",
           "title_zh": "斯里兰卡法院判处 15 名复活节周日爆炸案男子有罪"
-        }
-      ],
-      "space_items": []
-    },
-    {
-      "date": "2026-09-22",
-      "items": [
-        {
-          "title": "Sri Lanka court convicts 15 men over deadly Easter Sunday bombings",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqy7z275yx65o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "斯里兰卡法院判处 15 名复活节周日爆炸案男子有罪"
-        },
-        {
-          "title": "Sri Lanka court convicts 15 over deadly 2019 Easter bombings",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/22/g-s1-144514/sri-lanka-court-convicts-15-over-deadly-2019-easter-bombings",
-          "title_zh": "斯里兰卡法院对 2019 年复活节爆炸事件中的 15 人定罪"
-        },
-        {
-          "title": "Lithuania ready to 'fight back' but has evacuation plans in face of Russia threats, PM tells BBC",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ck5yw8npxzrlo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "立陶宛总理告诉BBC，立陶宛已准备好“反击”，但面对俄罗斯威胁已有撤离计划"
-        },
-        {
-          "title": "CNN, MS NOW and Politico sue Trump. And, Paramount settles in massive merger lawsuit",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/22/g-s1-144512/up-first-newsletter-press-lawsuit-cnn-msnow-politico-unga-trump-speech-paramount-deal",
-          "title_zh": "CNN、MS NOW 和 Politico 起诉特朗普。并且，派拉蒙在大规模合并诉讼中达成和解"
-        },
-        {
-          "title": "Developing El Niño becomes strongest on record weeks before expected peak",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/weather/articles/cmvgy4nv9d62o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "发展中的厄尔尼诺现象在预期峰值前几周达到创纪录的最强"
-        },
-        {
-          "title": "Houthis try to push deeper into western Yemen, upending life, witnesses tell NPR",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/22/g-s1-144261/yemen-houthis-saudi-iran-humanitarian-crisis",
-          "title_zh": "目击者告诉美国国家公共广播电台，胡塞武装试图深入也门西部，颠覆人们的生活"
-        },
-        {
-          "title": "Eleven injured in shooting outside Turkish school",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6y0z4gv0le4o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "土耳其学校外发生枪击事件 11人受伤"
-        },
-        {
-          "title": "Trump heads to U.N. looking for wins after a rough week",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/22/nx-s1-5976843/trump-heads-to-u-n-looking-for-wins-after-a-rough-week",
-          "title_zh": "经历了艰难的一周后，特朗普前往联合国寻求胜利"
-        },
-        {
-          "title": "Lindsay Clancy's lawyer asks judge to investigate juror and check his phone",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gvyw80dp2o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "林赛·克兰西的律师要求法官调查陪审员并检查他的手机"
         }
       ],
       "space_items": []
