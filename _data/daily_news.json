@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:08:32+08:00",
+  "updated_at": "2026-12-22T20:31:32+08:00",
   "days": [
     {
       "date": "2026-12-22",
@@ -7,106 +7,132 @@
         {
           "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "英伟达丑闻曝光后，美国国会通过人工智能芯片出口限制"
+        },
+        {
+          "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
+          "title_zh": "第119届国会即将闭幕。而且，特朗普的目标是扩大联邦儿童保育计划"
+        },
+        {
+          "title": "As super El Niño peaks, impact will last through 2027",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169045",
+          "title_zh": "随着超级厄尔尼诺现象达到顶峰，影响将持续到 2027 年"
+        },
+        {
+          "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "他们想要伤害一代人”：伊朗人讲述不断升级的酷刑和处决"
         },
         {
           "title": "UN Security Council backs interim secretary-general",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general"
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
+          "title_zh": "联合国安理会支持临时秘书长"
         },
         {
           "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169043"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+          "title_zh": "世界新闻简讯：扎波罗热的致命袭击、达尔富尔的无人机袭击、对中国中东呼吸综合征死亡事件的担忧"
         },
         {
           "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "饱受折磨的城市”中的乌克兰人看到俄罗斯的袭击颠覆了他们的生活"
         },
         {
           "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions"
+          "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+          "title_zh": "特朗普称台湾芯片为“中国制造”，引发美国政策质疑"
         },
         {
           "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169042"
-        },
-        {
-          "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "3 people survive U.S. strike on boat in Eastern Pacific",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific"
-        },
-        {
-          "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169041"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+          "title_zh": "安理会推荐凯瑟琳·波拉德担任看守联合国秘书长"
         }
       ],
       "space_items": [
         {
           "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
           "source": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+          "title_zh": "APOD：2026 年 12 月 22 日——明星与盖亚一起跳舞唱歌"
         },
         {
-          "title": "NASA working to fix faulty cooling unit on the International Space Station",
+          "title": "SpaceX will try to recover Starship upper stage today, wrapping up epic double-catch Flight 16: Watch it live",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station"
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase",
+          "title_zh": "SpaceX 今天将尝试回收 Starship 上层，完成史诗般的双抓 16 号航班：观看直播"
         },
         {
           "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/"
+          "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
+          "title_zh": "现场报道：阿丽亚娜航天公司在地面系统问题后发射 Metop-SGB1"
         },
         {
           "title": "Using space to fix the weather forecast with Rei Goffer",
           "source": "SpaceNews",
-          "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/"
+          "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
+          "title_zh": "与 Rei Goffer 一起使用空间来修正天气预报"
         },
         {
-          "title": "New Study Suggests Looking for Dark Matter in the Very Early Universe",
+          "title": "Why Parasitic Space Aliens Could Be The Real Grinches",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe"
+          "url": "https://www.universetoday.com/articles/why-parasitic-space-aliens-could-be-the-real-grinches",
+          "title_zh": "为什么寄生太空外星人可能是真正的圣诞怪杰"
         },
         {
           "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
           "source": "NASA",
-          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/"
+          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+          "title_zh": "好奇心博客，Sols 5104-5110：“Valle Grande”的沉积学特征成像"
         },
         {
-          "title": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)",
+          "title": "NASA working to fix faulty cooling unit on the International Space Station",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
+          "url": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
+          "title_zh": "美国宇航局致力于修复国际空间站上有故障的冷却装置"
         },
         {
           "title": "SpaceX catches first Version 3 Super Heavy booster on Starship Flight 16",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+          "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+          "title_zh": "SpaceX 在 Starship Flight 16 上捕获第一个版本 3 超重型助推器"
         }
       ],
       "ai_items": [
         {
           "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
           "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-          "source": "TechCrunch"
+          "source": "TechCrunch",
+          "title_zh": "Anthropic 发布具有增强 3D 技能的新 Sonnet 和 Opus 模型"
         },
         {
           "title": "Anthropic debuts new models with controversial restrictions on AI research",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-          "source": "The Verge"
+          "source": "The Verge",
+          "title_zh": "Anthropic 推出新模型，对人工智能研究有争议的限制"
         },
         {
           "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
           "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Technology"
+          "source": "BBC Technology",
+          "title_zh": "微软老板称新人工智能模型带来的“不断增加的税收"
+        },
+        {
+          "title": "DeepSeek’s new open-weight AI model beats rivals, is able to hack systems for 23 US cents",
+          "url": "https://www.scmp.com/tech/big-tech/article/3378975/deepseeks-new-open-weight-ai-model-beats-rivals-able-hack-systems-23-us-cents",
+          "source": "SCMP",
+          "title_zh": "DeepSeek 的新开放权重 AI 模型击败竞争对手，只需 23 美分就能​​破解系统"
         }
       ]
     },
@@ -116,101 +142,120 @@
         {
           "title": "China threatens 'measures' against US laws to restrict AI chip exports",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "中国威胁对美国限制人工智能芯片出口的法律采取“措施"
         },
         {
           "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions"
+          "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+          "title_zh": "特朗普称台湾芯片为“中国制造”，引发美国政策质疑"
         },
         {
           "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169036"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169036",
+          "title_zh": "不仅仅是一场比赛：篮球如何帮助年轻人找到希望、归属感和未来"
         },
         {
           "title": "Four Seasons singer Frankie Valli dies aged 92",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "四季歌手弗兰基·瓦利去世，享年 92 岁"
         },
         {
           "title": "3 people survive U.S. strike on boat in Eastern Pacific",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific"
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
+          "title_zh": "美军在东太平洋袭击船只 3人幸存"
         },
         {
           "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169037"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+          "title_zh": "我们需要和平来阻止埃博拉”：世卫组织总干事警告刚果民主共和国发生暴力事件"
         },
         {
           "title": "European investigators to help Serbia establish cause of deadly explosion",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "欧洲调查人员帮助塞尔维亚确定致命爆炸原因"
         },
         {
           "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns"
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
+          "title_zh": "援助人员警告海地饥饿和儿童营养不良状况恶化"
         },
         {
           "title": "The courage to speak out and defend human rights",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169026"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
+          "title_zh": "勇于发声并捍卫人权"
         }
       ],
       "space_items": [
         {
           "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
           "source": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+          "title_zh": "APOD：2026 年 12 月 21 日 – NGC 1365：大棒旋星系"
         },
         {
           "title": "Winter solstice 2026 marks the shortest day of the year in the Northern Hemisphere today",
           "source": "Space.com",
-          "url": "https://www.space.com/astronomy/winter-solstice-2026-marks-the-shortest-day-of-the-year-in-the-northern-hemisphere-today"
+          "url": "https://www.space.com/astronomy/winter-solstice-2026-marks-the-shortest-day-of-the-year-in-the-northern-hemisphere-today",
+          "title_zh": "2026 年冬至今天是北半球一年中最短的一天"
         },
         {
           "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/"
+          "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
+          "title_zh": "现场报道：阿丽亚娜航天公司在地面系统问题后发射 Metop-SGB1"
         },
         {
           "title": "Using space to fix the weather forecast with Rei Goffer",
           "source": "SpaceNews",
-          "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/"
+          "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
+          "title_zh": "与 Rei Goffer 一起使用空间来修正天气预报"
         },
         {
           "title": "New Study Shows that 3I/ATLAS is Similar to Objects in the Solar System",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/new-study-shows-that-3iatlas-is-similar-to-objects-in-the-solar-system"
+          "url": "https://www.universetoday.com/articles/new-study-shows-that-3iatlas-is-similar-to-objects-in-the-solar-system",
+          "title_zh": "新研究表明 3I/ATLAS 与太阳系中的天体相似"
         },
         {
           "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
           "source": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+          "title_zh": "APOD：2026 年 12 月 20 日 – 至日：加州日落之年"
         },
         {
           "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video"
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
+          "title_zh": "中止！由于发射台燃料泄漏，SpaceX 取消了 Starship Flight 16 的发射（视频）"
         },
         {
           "title": "Propellant-system leak causes scrub of Starship Flight 16",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+          "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+          "title_zh": "推进剂系统泄漏导致 Starship Flight 16 擦洗"
         }
       ],
       "ai_items": [
         {
           "title": "Anthropic’s Claude research ban ‘goes against the spirit of science’: Chinese expert",
           "url": "https://www.scmp.com/tech/big-tech/article/3378882/anthropics-claude-research-ban-goes-against-spirit-science-chinese-expert",
-          "source": "SCMP"
+          "source": "SCMP",
+          "title_zh": "Anthropic的克劳德研究禁令“违背科学精神”：中国专家"
         },
         {
           "title": "Introducing OpenAI Voyager",
           "url": "https://openai.com/index/voyager",
-          "source": "OpenAI"
+          "source": "OpenAI",
+          "title_zh": "OpenAI Voyager 简介"
         }
       ]
     },
