@@ -1,13 +1,28 @@
 {
-  "updated_at": "2026-12-22T03:58:29+08:00",
+  "updated_at": "2026-12-22T15:08:32+08:00",
   "days": [
     {
       "date": "2026-12-22",
       "items": [
         {
-          "title": "China vows measures against US laws to restrict AI chip exports",
+          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "UN Security Council backs interim secretary-general",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general"
+        },
+        {
+          "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169043"
+        },
+        {
+          "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
@@ -15,14 +30,14 @@
           "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions"
         },
         {
-          "title": "Famine projected in three areas of South Sudan by March",
+          "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169040"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169042"
         },
         {
-          "title": "Four Seasons singer Frankie Valli dies aged 92",
+          "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "3 people survive U.S. strike on boat in Eastern Pacific",
@@ -30,36 +45,21 @@
           "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific"
         },
         {
-          "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+          "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169038"
-        },
-        {
-          "title": "European investigators to help Serbia establish cause of deadly explosion",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns"
-        },
-        {
-          "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169036"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169041"
         }
       ],
       "space_items": [
         {
-          "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+          "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
           "source": "NASA",
-          "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/"
         },
         {
-          "title": "Brace yourself for two trippy new 'Neuromancer' teaser trailers (video)",
+          "title": "NASA working to fix faulty cooling unit on the International Space Station",
           "source": "Space.com",
-          "url": "https://www.space.com/entertainment/space-movies-shows/brace-yourself-for-two-trippy-new-neuromancer-teaser-trailers-video"
+          "url": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station"
         },
         {
           "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
@@ -72,22 +72,22 @@
           "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/"
         },
         {
-          "title": "Asteroid Bennu Delivered the Missing Pieces of Life’s Energy Molecule",
+          "title": "New Study Suggests Looking for Dark Matter in the Very Early Universe",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/asteroid-bennu-delivered-the-missing-pieces-of-lifes-energy-molecule"
+          "url": "https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe"
         },
         {
-          "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+          "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
           "source": "NASA",
-          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/"
+          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/"
         },
         {
-          "title": "What's the real story behind the infamous 'Face on Mars'?",
+          "title": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)",
           "source": "Space.com",
-          "url": "https://www.space.com/astronomy/mars/whats-the-real-story-behind-the-infamous-face-on-mars"
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
         },
         {
-          "title": "Live coverage: SpaceX aims to launch Starship Flight 16 following ‘significant leak’ in propellant loading system",
+          "title": "SpaceX catches first Version 3 Super Heavy booster on Starship Flight 16",
           "source": "Spaceflight Now",
           "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
         }
@@ -102,6 +102,11 @@
           "title": "Anthropic debuts new models with controversial restrictions on AI research",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
           "source": "The Verge"
+        },
+        {
+          "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Technology"
         }
       ]
     },
