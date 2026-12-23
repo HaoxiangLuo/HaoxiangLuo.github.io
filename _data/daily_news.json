@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:41:57+08:00",
+  "updated_at": "2026-12-23T20:06:21+08:00",
   "days": [
     {
       "date": "2026-12-23",
@@ -15,9 +15,9 @@
           "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
         },
         {
-          "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
+          "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169058"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169060"
         },
         {
           "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
@@ -31,12 +31,12 @@
           "title_zh": "随着饥荒迫近，世界上最年轻国家的人民正在失去希望"
         },
         {
-          "title": "Catherine Pollard: A career behind the scenes at the United Nations",
+          "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169057"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169058"
         },
         {
-          "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
         },
@@ -47,9 +47,9 @@
           "title_zh": "如果美国实施国会人工智能出口管制，中国警告将采取反制措施"
         },
         {
-          "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+          "title": "Catherine Pollard: A career behind the scenes at the United Nations",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169054"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169057"
         }
       ],
       "space_items": [
@@ -59,9 +59,9 @@
           "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/"
         },
         {
-          "title": "'Dune: Part Three' confirms it: Denis Villeneuve's trilogy really is the 'Star Wars' of our times",
+          "title": "Christmas Eve supermoon: The closest full moon since 2018 rises tonight! Here's what to expect",
           "source": "Space.com",
-          "url": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-seals-it-denis-villeneuves-trilogy-really-is-the-star-wars-of-our-times"
+          "url": "https://www.space.com/stargazing/christmas-eve-supermoon-the-closest-full-moon-since-2018-rises-tonight-heres-what-to-expect"
         },
         {
           "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
@@ -85,15 +85,22 @@
           "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
         },
         {
-          "title": "NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control",
+          "title": "What's next for Starship? SpaceX rocket is headed to the historic Space Coast",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control"
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast"
         },
         {
           "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
           "source": "Spaceflight Now",
           "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
           "title_zh": "现场报道：阿丽亚娜航天公司在地面系统问题后发射 Metop-SGB1"
+        }
+      ],
+      "ai_items": [
+        {
+          "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+          "source": "The Guardian"
         }
       ]
     },
