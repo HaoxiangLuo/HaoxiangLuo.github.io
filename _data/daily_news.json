@@ -1,6 +1,115 @@
 {
-  "updated_at": "2026-12-24T20:15:37+08:00",
+  "updated_at": "2026-12-25T01:28:31+08:00",
   "days": [
+    {
+      "date": "2026-12-25",
+      "items": [
+        {
+          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+          "title_zh": "泽连斯基和普京表示，乌克兰及其盟友呼吁延长休战协议"
+        },
+        {
+          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+          "title_zh": "俄罗斯和乌克兰互相指责对方违反圣诞节停火协议"
+        },
+        {
+          "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
+          "title_zh": "世卫组织支持国家紧急医疗队前往受冲突蹂躏的也门"
+        },
+        {
+          "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "马斯克旗下的 SpaceX 表示，由于无人机战争，该公司限制了乌克兰的卫星速度"
+        },
+        {
+          "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+          "title_zh": "假日出行面临重大混乱。并且，乌克兰和俄罗斯开始临时停火"
+        },
+        {
+          "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+          "title_zh": "饱受战争蹂躏的苏丹在 12 个州开展脊髓灰质炎疫苗接种活动"
+        },
+        {
+          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "巴基斯坦葬礼上发生自杀式爆炸事件 至少19人死亡"
+        },
+        {
+          "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+          "title_zh": "巴基斯坦西北部的一场葬礼上，自杀式炸弹袭击者造成 27 人死亡、约 20 人受伤"
+        },
+        {
+          "title": "UN urges ratification of cybercrime treaty as threat grows",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169069",
+          "title_zh": "随着威胁的增加，联合国敦促批准网络犯罪条约"
+        }
+      ],
+      "space_items": [
+        {
+          "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+          "title_zh": "美国宇航局的哈勃望远镜发现恒星正在剥离行星的大气层"
+        },
+        {
+          "title": "My favorite 'Christmas Star' is back, but why is it flashing red and blue?",
+          "source": "Space.com",
+          "url": "https://www.space.com/stargazing/my-favorite-christmas-star-is-back-but-why-is-it-flashing-red-and-blue",
+          "title_zh": "我最喜欢的“圣诞星”回来了，但为什么它会闪烁红色和蓝色？"
+        },
+        {
+          "title": "Emergency spacewalk begins to replace failed space station coolant pump",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
+          "title_zh": "紧急太空行走开始更换发生故障的空间站冷却剂泵"
+        },
+        {
+          "title": "Italian startup Space Industries maps growth plans for new factory",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
+          "title_zh": "意大利初创公司Space Industries制定了新工厂的增长计划"
+        },
+        {
+          "title": "A Dark Matter-Dominated Galaxy Could Explain Why Those Around It Have Little To None",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/a-dark-matter-dominated-galaxy-could-explain-why-those-around-it-have-little-to-none",
+          "title_zh": "一个以暗物质为主的星系可以解释为什么它周围的星系几乎没有暗物质"
+        },
+        {
+          "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+          "title_zh": "APOD：2026 年 12 月 24 日——X 射线中的圣诞树星团"
+        },
+        {
+          "title": "Earth glows like Christmas lights | Space photo of the day for Dec. 24, 2026",
+          "source": "Space.com",
+          "url": "https://www.space.com/astronomy/earth/earth-glows-like-christmas-lights-space-photo-of-the-day-for-dec-24-2026",
+          "title_zh": "地球像圣诞灯一样发光| 2026 年 12 月 24 日当天的太空照片"
+        },
+        {
+          "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
+          "title_zh": "NASA命令紧急太空行走更换空间站冷却系统泵"
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "items": [
@@ -8603,66 +8712,6 @@
           "source": "UN News",
           "url": "https://news.un.org/feed/view/en/story/2026/09/1168460",
           "title_zh": "印度告诉联合国，远离冲突的国家为非本国战争付出代价"
-        }
-      ],
-      "space_items": []
-    },
-    {
-      "date": "2026-09-26",
-      "items": [
-        {
-          "title": "Huge crowds greet Pope in Paris for open-air Mass",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gjjwvvlzro?at_medium=RSS&at_campaign=rss",
-          "title_zh": "大批民众在巴黎迎接教皇举行露天弥撒"
-        },
-        {
-          "title": "Meth is a key driver in Fiji's fast-growing HIV epidemic: 1 in 60 adults are affected",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/26/g-s1-144667/hiv-crystal-meth-epidemic-fiji",
-          "title_zh": "冰毒是斐济艾滋病毒流行快速增长的关键驱动因素：每 60 名成年人中就有 1 人受到影响"
-        },
-        {
-          "title": "Countries adopt global blueprint to tackle fast-evolving crime in digital age",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/09/1168455",
-          "title_zh": "各国采用全球蓝图应对数字时代快速发展的犯罪"
-        },
-        {
-          "title": "Iran offers US deal to reopen Strait of Hormuz in seven days",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqgmrr9ekr7ko?at_medium=RSS&at_campaign=rss",
-          "title_zh": "伊朗向美国提出7天内重新开放霍尔木兹海峡的协议"
-        },
-        {
-          "title": "Pope warns a 'paradise of machines' could undermine humanity as he opens France trip",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/26/g-s1-145150/pope-warns-a-paradise-of-machines-could-undermine-humanity",
-          "title_zh": "教皇在法国之行开始时警告“机器天堂”可能会破坏人类"
-        },
-        {
-          "title": "The Takeaway: UN General Assembly debate Day 4",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/09/1168454",
-          "title_zh": "要点：联合国大会辩论第四天"
-        },
-        {
-          "title": "British national among six dead in building explosion close to Acropolis in Athens",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6p3kk78l4l1o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "英国国民在雅典卫城附近的建筑爆炸中丧生，其中六人死亡"
-        },
-        {
-          "title": "Takeaways from the Trump-Xi state visit: Pageantry and pandas",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/25/nx-s1-5981265/takeaways-trump-xi-state-visit-pageantry-pandas",
-          "title_zh": "特朗普与习近平国事访问的要点：盛会和熊猫"
-        },
-        {
-          "title": "Haiti at ‘watershed moment’, Prime Minister tells UN, urging full backing for security force",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/09/1168453",
-          "title_zh": "海地总理告诉联合国，海地正处于“分水岭时刻”，敦促全力支持安全部队"
         }
       ],
       "space_items": []
