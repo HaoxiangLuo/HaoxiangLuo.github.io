@@ -1,14 +1,28 @@
 {
-  "updated_at": "2026-12-24T01:38:54+08:00",
+  "updated_at": "2026-12-24T14:52:18+08:00",
   "days": [
     {
       "date": "2026-12-24",
       "items": [
         {
-          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+          "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "圣诞节停火临近，俄罗斯空袭乌克兰至少14人死亡"
+          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "U.S. and China agree to extend their trade truce for 6 months until July",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+        },
+        {
+          "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169066"
+        },
+        {
+          "title": "US and China agree to extend trade truce by six months",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
@@ -17,16 +31,14 @@
           "title_zh": "特朗普和艾森科特标志着新的战争方式。并且，对假期旅行有何期待"
         },
         {
-          "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
+          "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169064",
-          "title_zh": "联合国秘书长：“选择和平”，数百万人在这个假期面临战争"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169065"
         },
         {
-          "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+          "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "96 岁高龄克林特·伊斯特伍德去世后，好莱坞缅怀“非凡”的克林特·伊斯特伍德"
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
@@ -35,36 +47,43 @@
           "title_zh": "美国前驻以色列大使谈加迪·艾森科特与特朗普的会面"
         },
         {
-          "title": "Iran: Repression intensifies a year after protest crackdown",
+          "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169062",
-          "title_zh": "伊朗：抗议镇压一年后镇压加剧"
-        },
-        {
-          "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-          "title_zh": "随着抗议活动加剧，真主党支持者扰乱了贝鲁特机场的通行"
-        },
-        {
-          "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-          "title_zh": "特朗普表示，他和以色列的艾森科特“没有立即计划”对伊朗采取新的军事行动"
-        },
-        {
-          "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169061",
-          "title_zh": "苏丹：局势升级导致 38 万人因“巨大”需求而流离失所"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169064",
+          "title_zh": "联合国秘书长：“选择和平”，数百万人在这个假期面临战争"
         }
       ],
       "space_items": [
         {
-          "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+          "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
           "source": "NASA",
-          "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-          "title_zh": "NASA 的 MoonFall 月球无人机在喷气推进实验室成型"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
+        },
+        {
+          "title": "'Avengers: Doomsday' mid-credits and post-credits scenes explained",
+          "source": "Space.com",
+          "url": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-mid-credits-and-post-credits-scenes-explained"
+        },
+        {
+          "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/"
+        },
+        {
+          "title": "Italian startup Space Industries maps growth plans for new factory",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
+          "title_zh": "意大利初创公司Space Industries制定了新工厂的增长计划"
+        },
+        {
+          "title": "A Dark Matter-Dominated Galaxy Could Explain Why Those Around It Have Little To None",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/a-dark-matter-dominated-galaxy-could-explain-why-those-around-it-have-little-to-none"
+        },
+        {
+          "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
         },
         {
           "title": "NASA's X-59 jet makes its 50th flight | Space photo of the day for Dec. 23, 2026",
@@ -77,36 +96,6 @@
           "source": "Spaceflight Now",
           "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
           "title_zh": "双重收获：SpaceX 革命性星舰发射器的历史性里程碑"
-        },
-        {
-          "title": "Italian startup Space Industries maps growth plans for new factory",
-          "source": "SpaceNews",
-          "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
-          "title_zh": "意大利初创公司Space Industries制定了新工厂的增长计划"
-        },
-        {
-          "title": "NASA Moves Forward on Phase II Design for a Kilometer-Wide \"Super Telescope\" on the Moon",
-          "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/nasa-moves-forward-on-phase-ii-design-for-a-kilometer-wide-super-telescope-on-the-moon",
-          "title_zh": "美国宇航局推进月球上一公里宽“超级望远镜”的第二阶段设计"
-        },
-        {
-          "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-          "source": "NASA",
-          "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-          "title_zh": "美国宇航局好奇号火星探测器成为运行时间最长的地面任务"
-        },
-        {
-          "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
-          "source": "Space.com",
-          "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
-          "title_zh": "5,253天！美国宇航局的好奇号漫游车现在是火星上服役时间最长的漫游车——而且它还没有完成"
-        },
-        {
-          "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
-          "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
-          "title_zh": "现场报道：阿丽亚娜航天公司在地面系统问题后发射 Metop-SGB1"
         }
       ],
       "ai_items": [
@@ -115,6 +104,11 @@
           "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
           "source": "Ars Technica",
           "title_zh": "美国人工智能法规，从原则到（缺乏）行动"
+        },
+        {
+          "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "source": "TechCrunch"
         }
       ]
     },
