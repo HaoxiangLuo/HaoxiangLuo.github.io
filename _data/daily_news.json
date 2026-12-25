@@ -1,14 +1,32 @@
 {
-  "updated_at": "2026-12-25T01:28:31+08:00",
+  "updated_at": "2026-12-25T15:10:23+08:00",
   "days": [
     {
       "date": "2026-12-25",
       "items": [
         {
-          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+          "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-          "title_zh": "泽连斯基和普京表示，乌克兰及其盟友呼吁延长休战协议"
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "乌克兰和俄罗斯休战期间，教皇祈祷“圣诞节和平"
+        },
+        {
+          "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+          "title_zh": "来自度假旅行中心内罗毕马查科斯“机场”的问候"
+        },
+        {
+          "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
+          "title_zh": "联合国人权事务高级专员对美国驱逐索马里难民的计划感到“震惊"
+        },
+        {
+          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+          "title_zh": "我们始终处于战斗戒备状态”：随着停火开始，乌克兰前线附近的圣诞节令人不安"
         },
         {
           "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
@@ -17,16 +35,16 @@
           "title_zh": "俄罗斯和乌克兰互相指责对方违反圣诞节停火协议"
         },
         {
-          "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+          "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
-          "title_zh": "世卫组织支持国家紧急医疗队前往受冲突蹂躏的也门"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
+          "title_zh": "在乌克兰前线社区创造圣诞奇迹"
         },
         {
-          "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "马斯克旗下的 SpaceX 表示，由于无人机战争，该公司限制了乌克兰的卫星速度"
+          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "平安夜风暴给美国带来航班混乱和洪水警告"
         },
         {
           "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
@@ -35,45 +53,27 @@
           "title_zh": "假日出行面临重大混乱。并且，乌克兰和俄罗斯开始临时停火"
         },
         {
-          "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+          "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
-          "title_zh": "饱受战争蹂躏的苏丹在 12 个州开展脊髓灰质炎疫苗接种活动"
-        },
-        {
-          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "巴基斯坦葬礼上发生自杀式爆炸事件 至少19人死亡"
-        },
-        {
-          "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-          "title_zh": "巴基斯坦西北部的一场葬礼上，自杀式炸弹袭击者造成 27 人死亡、约 20 人受伤"
-        },
-        {
-          "title": "UN urges ratification of cybercrime treaty as threat grows",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169069",
-          "title_zh": "随着威胁的增加，联合国敦促批准网络犯罪条约"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
+          "title_zh": "世卫组织支持国家紧急医疗队前往受冲突蹂躏的也门"
         }
       ],
       "space_items": [
         {
-          "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+          "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
           "source": "NASA",
-          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-          "title_zh": "美国宇航局的哈勃望远镜发现恒星正在剥离行星的大气层"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+          "title_zh": "APOD：2026 年 12 月 25 日 – 恒星形成区 S106：天上的雪天使"
         },
         {
-          "title": "My favorite 'Christmas Star' is back, but why is it flashing red and blue?",
+          "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
           "source": "Space.com",
-          "url": "https://www.space.com/stargazing/my-favorite-christmas-star-is-back-but-why-is-it-flashing-red-and-blue",
-          "title_zh": "我最喜欢的“圣诞星”回来了，但为什么它会闪烁红色和蓝色？"
+          "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+          "title_zh": "平安夜太空行走的宇航员开始修复国际空间站冷却系统，但因流体管线卡住而受阻"
         },
         {
-          "title": "Emergency spacewalk begins to replace failed space station coolant pump",
+          "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
           "source": "Spaceflight Now",
           "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
           "title_zh": "紧急太空行走开始更换发生故障的空间站冷却剂泵"
@@ -91,22 +91,30 @@
           "title_zh": "一个以暗物质为主的星系可以解释为什么它周围的星系几乎没有暗物质"
         },
         {
-          "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+          "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
           "source": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-          "title_zh": "APOD：2026 年 12 月 24 日——X 射线中的圣诞树星团"
+          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+          "title_zh": "美国宇航局的哈勃望远镜发现恒星正在剥离行星的大气层"
         },
         {
-          "title": "Earth glows like Christmas lights | Space photo of the day for Dec. 24, 2026",
+          "title": "'A historic decision': Europe pushing for greater autonomy in space, less reliance on the US",
           "source": "Space.com",
-          "url": "https://www.space.com/astronomy/earth/earth-glows-like-christmas-lights-space-photo-of-the-day-for-dec-24-2026",
-          "title_zh": "地球像圣诞灯一样发光| 2026 年 12 月 24 日当天的太空照片"
+          "url": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
+          "title_zh": "历史性决定”：欧洲推动太空更大自主权，减少对美国的依赖"
         },
         {
           "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
           "source": "Spaceflight Now",
           "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
           "title_zh": "NASA命令紧急太空行走更换空间站冷却系统泵"
+        }
+      ],
+      "ai_items": [
+        {
+          "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+          "source": "The Guardian",
+          "title_zh": "特朗普表示他将批准打击中国获取先进人工智能芯片"
         }
       ]
     },
