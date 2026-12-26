@@ -1,95 +1,112 @@
 {
-  "updated_at": "2026-12-26T14:50:26+08:00",
+  "updated_at": "2026-12-26T19:32:33+08:00",
   "days": [
     {
       "date": "2026-12-26",
       "items": [
         {
-          "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "停火结束后俄罗斯恢复对乌克兰全境的打击"
         },
         {
-          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
+          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+          "title_zh": "圣诞节休战结束后俄罗斯用导弹袭击基辅"
         },
         {
           "title": "Christmas in Gaza: Wishes of peace and justice for all",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169074"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
+          "title_zh": "加沙的圣诞节：祝愿所有人和平与正义"
         },
         {
-          "title": "China warns of global economic chaos over US chip law",
+          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "军方称博科圣地在尼日尔边境附近杀死了 56 名乍得士兵"
         },
         {
-          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+          "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+          "title_zh": "教皇利奥十四世在圣诞致辞中对乌克兰、加沙和苏丹儿童遭受的苦难表示哀悼"
         },
         {
           "title": "Yemen: Women forced into roadside births amid funding cuts",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169056"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
+          "title_zh": "也门：资金削减导致妇女被迫路边分娩"
         },
         {
-          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+          "title": "Japan's defence minister admits failures over soldier's death",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "日本防卫大臣承认在士兵之死问题上失败"
         },
         {
-          "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
+          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily"
+          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "title_zh": "特朗普表示，他将签署一项法案，限制中国获得美国先进计算芯片"
         },
         {
           "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169073"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
+          "title_zh": "联合国人权事务高级专员对美国驱逐索马里难民的计划感到“震惊"
         }
       ],
       "space_items": [
         {
           "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
           "source": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+          "title_zh": "APOD：2026 年 12 月 26 日 – 让-弗朗索瓦·米勒 (Jean-François Millet) 的《星夜》"
         },
         {
-          "title": "Scientists make Dune sandworms a reality for underground and undersea exploration",
+          "title": "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
           "source": "Space.com",
-          "url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration"
+          "url": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
+          "title_zh": "不要错过今晚的月亮、木星和火星组成的令人惊叹的天体阵容"
         },
         {
           "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/"
+          "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
+          "title_zh": "卡住的冷却剂管路连接器将扳手扔进太空行走时间线"
         },
         {
           "title": "Italian startup Space Industries maps growth plans for new factory",
           "source": "SpaceNews",
-          "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/"
+          "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
+          "title_zh": "意大利初创公司Space Industries制定了新工厂的增长计划"
         },
         {
           "title": "A Dark Matter-Dominated Galaxy Could Explain Why Those Around It Have Little To None",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/a-dark-matter-dominated-galaxy-could-explain-why-those-around-it-have-little-to-none"
+          "url": "https://www.universetoday.com/articles/a-dark-matter-dominated-galaxy-could-explain-why-those-around-it-have-little-to-none",
+          "title_zh": "一个以暗物质为主的星系可以解释为什么它周围的星系几乎没有暗物质"
         },
         {
           "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
           "source": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+          "title_zh": "APOD：2026 年 12 月 25 日 – 恒星形成区 S106：天上的雪天使"
         },
         {
-          "title": "High-flying holiday portrait | Space photo of the day for Dec. 25, 2026",
+          "title": "Scientists make Dune sandworms a reality for underground and undersea exploration",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026"
+          "url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
+          "title_zh": "科学家使沙丘沙虫成为地下和海底探索的现实"
         },
         {
           "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/"
+          "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
+          "title_zh": "NASA命令紧急太空行走更换空间站冷却系统泵"
         }
       ]
     },
@@ -334,7 +351,8 @@
         {
           "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
           "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-          "source": "The Guardian"
+          "source": "The Guardian",
+          "title_zh": "据报道，在美国限制人工智能芯片后，中国考虑禁止稀土出口"
         }
       ]
     },
