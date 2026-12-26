@@ -1,6 +1,115 @@
 {
-  "updated_at": "2026-12-26T19:32:33+08:00",
+  "updated_at": "2026-12-27T00:41:45+08:00",
   "days": [
+    {
+      "date": "2026-12-27",
+      "items": [
+        {
+          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "停火结束后俄罗斯恢复对乌克兰各地的空袭"
+        },
+        {
+          "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
+          "title_zh": "联合国教科文组织将耶路撒冷标志性的芝麻面包“ka'ak al-Quds”列入世界遗产名录"
+        },
+        {
+          "title": "Christmas in Gaza: Wishes of peace and justice for all",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
+          "title_zh": "加沙的圣诞节：祝愿所有人和平与正义"
+        },
+        {
+          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "芬兰在击落可疑导弹几天后指责俄罗斯侵犯领空"
+        },
+        {
+          "title": "Boko Haram attack kills dozens of Chadian soldiers",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+          "title_zh": "博科圣地袭击造成数十名乍得士兵死亡"
+        },
+        {
+          "title": "Yemen: Women forced into roadside births amid funding cuts",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
+          "title_zh": "也门：资金削减导致妇女被迫路边分娩"
+        },
+        {
+          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "军方称博科圣地在尼日尔边境附近杀死了 56 名乍得士兵"
+        },
+        {
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+          "title_zh": "圣诞节休战结束后俄罗斯用导弹袭击基辅"
+        },
+        {
+          "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
+          "title_zh": "联合国人权事务高级专员对美国驱逐索马里难民的计划感到“震惊"
+        }
+      ],
+      "space_items": [
+        {
+          "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+          "title_zh": "APOD：2026 年 12 月 26 日 – 让-弗朗索瓦·米勒 (Jean-François Millet) 的《星夜》"
+        },
+        {
+          "title": "On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit",
+          "source": "Space.com",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026",
+          "title_zh": "在太空的这一天！ 1974 年 12 月 26 日：苏联将礼炮 4 号空间站送入轨道"
+        },
+        {
+          "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+          "title_zh": "现场报道：猎鹰 9 号在延误后将从西海岸发射 27 颗星链卫星"
+        },
+        {
+          "title": "Italian startup Space Industries maps growth plans for new factory",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
+          "title_zh": "意大利初创公司Space Industries制定了新工厂的增长计划"
+        },
+        {
+          "title": "A Dark Matter-Dominated Galaxy Could Explain Why Those Around It Have Little To None",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/a-dark-matter-dominated-galaxy-could-explain-why-those-around-it-have-little-to-none",
+          "title_zh": "一个以暗物质为主的星系可以解释为什么它周围的星系几乎没有暗物质"
+        },
+        {
+          "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+          "title_zh": "APOD：2026 年 12 月 25 日 – 恒星形成区 S106：天上的雪天使"
+        },
+        {
+          "title": "January full moon 2027: When, where and how to see the Wolf Moon",
+          "source": "Space.com",
+          "url": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon",
+          "title_zh": "2027 年 1 月满月：何时、何地以及如何观看狼月"
+        },
+        {
+          "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
+          "title_zh": "卡住的冷却剂管路连接器将扳手扔进太空行走时间线"
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "items": [
@@ -8715,66 +8824,6 @@
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cm1j43y146d2o?at_medium=RSS&at_campaign=rss",
           "title_zh": "随着贸易战的持续，美国对加拿大酒精和乳制品的禁令生效"
-        }
-      ],
-      "space_items": []
-    },
-    {
-      "date": "2026-09-28",
-      "items": [
-        {
-          "title": "Inside Yemen's front-line city as Houthis battle for control",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw98005ndz7no?at_medium=RSS&at_campaign=rss",
-          "title_zh": "也门前线城市内胡塞武装争夺控制权"
-        },
-        {
-          "title": "What we know about the suspected U.K. terror plot. And, why the Gulf remains in limbo",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/28/g-s1-145248/up-first-newsletter-uk-us-air-base-iran-strait-hormuz-media-outlets-cnn-trump",
-          "title_zh": "我们对英国涉嫌恐怖阴谋的了解。为什么海湾地区仍处于不稳定状态"
-        },
-        {
-          "title": "Trump-Xi summit: What wasn't said might matter the most",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cxp84g2ly1mjo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "特习峰会：没有说的可能是最重要的"
-        },
-        {
-          "title": "5 British suspects arrested, explosives found near U.S.-run air base. Iran denies role",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/28/g-s1-145245/britain-us-base-suspected-foiled-attack",
-          "title_zh": "5 名英国嫌疑人被捕，美国空军基地附近发现爆炸物。伊朗否认参与其中"
-        },
-        {
-          "title": "Mexico's Pacific coast braces for Hurricane Polo",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw8d3z5y7958o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "墨西哥太平洋海岸为飓风波罗做好准备"
-        },
-        {
-          "title": "Eviction of 87-year-old sparks protests in Madrid over housing crisis",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/28/nx-s1-5983303/encampment-protest-madrid-housing-crisis",
-          "title_zh": "87岁老人被驱逐引发马德里住房危机抗议"
-        },
-        {
-          "title": "Seoul summons Ukraine envoy over North Korean prisoner-of-war row",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c8ly40xx0dr0o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "首尔就朝鲜战俘纠纷召见乌克兰特使"
-        },
-        {
-          "title": "Five arrested near UK air base used by U.S. bombers in Iran war",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/27/nx-s1-5982718/five-arrested-near-uk-air-base-used-by-u-s-bombers-in-iran-war",
-          "title_zh": "五人在美国轰炸机在伊朗战争中使用的英国空军基地附近被捕"
-        },
-        {
-          "title": "Plan for controversial Sydney data centre scrapped after push-back",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6n9wrqpj4yqo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "备受争议的悉尼数据中心计划遭推迟后被取消"
         }
       ],
       "space_items": []
