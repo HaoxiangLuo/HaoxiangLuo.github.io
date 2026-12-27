@@ -1,6 +1,100 @@
 {
-  "updated_at": "2026-12-27T19:40:37+08:00",
+  "updated_at": "2026-12-28T01:09:04+08:00",
   "days": [
+    {
+      "date": "2026-12-28",
+      "items": [
+        {
+          "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+        },
+        {
+          "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169072"
+        },
+        {
+          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news"
+        },
+        {
+          "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169068"
+        },
+        {
+          "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+          "title_zh": "致命工厂爆炸后塞尔维亚举行总统选举投票"
+        },
+        {
+          "title": "Christmas in Gaza: Wishes of peace and justice for all",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169074"
+        }
+      ],
+      "space_items": [
+        {
+          "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/"
+        },
+        {
+          "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
+          "source": "Space.com",
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026"
+        },
+        {
+          "title": "SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/"
+        },
+        {
+          "title": "Italian startup Space Industries maps growth plans for new factory",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/"
+        },
+        {
+          "title": "NASA Just Funded a Bold Plan to Scoop Up Venus’s Acid Clouds and Bring Them Back to Earth",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/nasa-just-funded-a-bold-plan-to-scoop-up-venuss-acid-clouds-and-bring-them-back-to-earth"
+        },
+        {
+          "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+          "title_zh": "APOD：2026 年 12 月 26 日 – 让-弗朗索瓦·米勒 (Jean-François Millet) 的《星夜》"
+        },
+        {
+          "title": "Our 6 favorite astrophotos of 2026, captured by you",
+          "source": "Space.com",
+          "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you"
+        },
+        {
+          "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/"
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "items": [
@@ -30,7 +124,8 @@
         {
           "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+          "title_zh": "致命工厂爆炸后塞尔维亚举行总统选举投票"
         },
         {
           "title": "Christmas in Gaza: Wishes of peace and justice for all",
@@ -8760,66 +8855,6 @@
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cw14d37446d8o?at_medium=RSS&at_campaign=rss",
           "title_zh": "超过 100 人声称脑部受伤，六旗游乐园关闭了 X2 过山车"
-        }
-      ],
-      "space_items": []
-    },
-    {
-      "date": "2026-09-29",
-      "items": [
-        {
-          "title": "OpenAI scraps rollout of new model over safety concerns",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y5nynl75ko?at_medium=RSS&at_campaign=rss",
-          "title_zh": "出于安全考虑，OpenAI 放弃推出新模型"
-        },
-        {
-          "title": "As the U.S. signals a smaller Middle East footprint, Turkey is ready to step in",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/29/nx-s1-5983685/turkey-influence",
-          "title_zh": "随着美国发出缩小中东足迹的信号，土耳其已准备好介入"
-        },
-        {
-          "title": "Evicted Spanish pensioner can move back home, lawyer says",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmkg8qgy9d9lo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "律师称，被驱逐的西班牙养老金领取者可以搬回家"
-        },
-        {
-          "title": "British men released on bail after suspected terror plot",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/28/nx-s1-5983550/british-men-released-on-bail-after-suspected-terror-plot",
-          "title_zh": "英国男子因涉嫌恐怖阴谋获保释"
-        },
-        {
-          "title": "Argentina threatens legal action against UK over Falkland Islands oil exploration",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cq5yj1835y1wo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "阿根廷威胁就福克兰群岛石油勘探对英国采取法律行动"
-        },
-        {
-          "title": "What we know about the suspected U.K. terror plot. And, why the Gulf remains in limbo",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/28/g-s1-145248/up-first-newsletter-uk-us-air-base-iran-strait-hormuz-media-outlets-cnn-trump",
-          "title_zh": "我们对英国涉嫌恐怖阴谋的了解。为什么海湾地区仍处于不稳定状态"
-        },
-        {
-          "title": "New York Times executive fatally shot by elderly in-laws, police say",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cred737qdv2no?at_medium=RSS&at_campaign=rss",
-          "title_zh": "警方称《纽约时报》高管被年迈的姻亲枪杀"
-        },
-        {
-          "title": "5 men arrested near a U.S.-run base bailed as UK police probe if there's an Iran link",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/28/g-s1-145245/britain-us-base-suspected-foiled-attack",
-          "title_zh": "英国正在调查伊朗或俄罗斯是否参与了美国基地附近未遂袭击事件"
-        },
-        {
-          "title": "US ban on Canadian alcohol and dairy comes into effect as trade war drags on",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm1j43y146d2o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "随着贸易战的持续，美国对加拿大酒精和乳制品的禁令生效"
         }
       ],
       "space_items": []
