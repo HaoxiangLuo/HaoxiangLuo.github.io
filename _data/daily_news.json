@@ -1,61 +1,60 @@
 {
-  "updated_at": "2026-12-28T01:09:04+08:00",
+  "updated_at": "2026-12-28T15:33:29+08:00",
   "days": [
     {
       "date": "2026-12-28",
       "items": [
         {
-          "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+          "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
+        },
+        {
+          "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169077"
+        },
+        {
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Indian nun who accused a bishop of rape launches a clothing brand",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6057850/indian-nun-who-accused-a-bishop-of-rape-launches-a-clothing-brand"
+        },
+        {
+          "title": "Escalating violence forces thousands to flee in Sudan",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169076"
+        },
+        {
+          "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
         },
         {
           "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
           "source": "UN News",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169072"
-        },
-        {
-          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news"
-        },
-        {
-          "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169068"
-        },
-        {
-          "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-          "title_zh": "致命工厂爆炸后塞尔维亚举行总统选举投票"
-        },
-        {
-          "title": "Christmas in Gaza: Wishes of peace and justice for all",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169074"
         }
       ],
       "space_items": [
         {
-          "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+          "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
           "source": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/"
         },
         {
           "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
@@ -63,9 +62,9 @@
           "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026"
         },
         {
-          "title": "SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays",
+          "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/"
+          "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/"
         },
         {
           "title": "Italian startup Space Industries maps growth plans for new factory",
@@ -73,15 +72,14 @@
           "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/"
         },
         {
-          "title": "NASA Just Funded a Bold Plan to Scoop Up Venus’s Acid Clouds and Bring Them Back to Earth",
+          "title": "Alien Rings Could Be Brighter Than Their Own Planets",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/nasa-just-funded-a-bold-plan-to-scoop-up-venuss-acid-clouds-and-bring-them-back-to-earth"
+          "url": "https://www.universetoday.com/articles/alien-rings-could-be-brighter-than-their-own-planets"
         },
         {
-          "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+          "title": "Counting Down to 2027: Four",
           "source": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-          "title_zh": "APOD：2026 年 12 月 26 日 – 让-弗朗索瓦·米勒 (Jean-François Millet) 的《星夜》"
+          "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/"
         },
         {
           "title": "Our 6 favorite astrophotos of 2026, captured by you",
@@ -89,9 +87,9 @@
           "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you"
         },
         {
-          "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
+          "title": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/"
+          "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/"
         }
       ]
     },
