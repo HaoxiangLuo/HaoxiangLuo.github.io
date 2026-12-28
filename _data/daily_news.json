@@ -1,6 +1,98 @@
 {
-  "updated_at": "2026-12-28T22:00:36+08:00",
+  "updated_at": "2026-12-29T05:13:13+08:00",
   "days": [
+    {
+      "date": "2026-12-29",
+      "items": [
+        {
+          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine"
+        },
+        {
+          "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169080"
+        },
+        {
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba"
+        },
+        {
+          "title": "UN envoy urges stronger protection for children caught in armed conflict",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169079"
+        },
+        {
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
+        },
+        {
+          "title": "12 reasons to be optimistic about global health in 2027",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169075"
+        }
+      ],
+      "space_items": [
+        {
+          "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
+        },
+        {
+          "title": "'Short stack' of giant SLS rocket rolls out | Space photo of the day for Dec. 28, 2026",
+          "source": "Space.com",
+          "url": "https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026"
+        },
+        {
+          "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/"
+        },
+        {
+          "title": "Italian startup Space Industries maps growth plans for new factory",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/"
+        },
+        {
+          "title": "Alien Rings Could Be Brighter Than Their Own Planets",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/alien-rings-could-be-brighter-than-their-own-planets"
+        },
+        {
+          "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/"
+        },
+        {
+          "title": "The 10 best sci-fi movies of 2026: From 'Dune' to 'Project Hail Mary'",
+          "source": "Space.com",
+          "url": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-movies-of-2026-from-dune-to-project-hail-mary"
+        },
+        {
+          "title": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/"
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "items": [
@@ -107,6 +199,13 @@
           "source": "Spaceflight Now",
           "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
           "title_zh": "正如它所发生的那样：太空行走释放了卡住的夹子，该夹子减慢了关键冷却剂系统的修复速度"
+        }
+      ],
+      "ai_items": [
+        {
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "source": "The Verge"
         }
       ]
     },
@@ -8813,66 +8912,6 @@
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/c6y8z8xeg8j1o?at_medium=RSS&at_campaign=rss",
           "title_zh": "日本将永久居留费提高20倍"
-        }
-      ],
-      "space_items": []
-    },
-    {
-      "date": "2026-09-30",
-      "items": [
-        {
-          "title": "Chinese AI tool told researchers how to make bioweapons",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmrergq3j7lgo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "中国人工智能工具告诉研究人员如何制造生物武器"
-        },
-        {
-          "title": "U.S. military withdraws from Iraq two decades after invasion",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/30/nx-s1-5983426/u-s-withdraws-final-troops-from-iraq",
-          "title_zh": "入侵伊拉克二十年后，美军从伊拉克撤军"
-        },
-        {
-          "title": "Three takeaways from Trump's 'Super Intelligence' summit",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cme30dz5vkzko?at_medium=RSS&at_campaign=rss",
-          "title_zh": "特朗普“超级情报”峰会的三个要点"
-        },
-        {
-          "title": "An 87-year-old woman whose eviction sparked protests in Spain is returning home",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/30/nx-s1-5985703/woman-eviction-protests-spain",
-          "title_zh": "一名被驱逐引发西班牙抗议的 87 岁妇女正在回国"
-        },
-        {
-          "title": "Girl has multiple surgeries to control infections after strike in Gaza",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/c8n5d0e0n6wdo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "加沙袭击后女孩接受多次手术以控制感染"
-        },
-        {
-          "title": "Potential Taiwan tension sparked 'last minute' change in Trump-Xi National Archives visit",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/29/nx-s1-5984989/digital-archives-trump-xi",
-          "title_zh": "潜在的台湾紧张局势引发特朗普与习近平国家档案馆访问的“最后一刻”变化"
-        },
-        {
-          "title": "South Korea demands apology from Pyongyang for landmine blasts that injured three",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwj3dkvpm4e7o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "韩国要求平壤就地雷爆炸造成三人受伤道歉"
-        },
-        {
-          "title": "Trump weakens fuel efficiency standards. And, Cornell fraternity rape case reopened",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/29/g-s1-145422/up-first-newsletter-fuel-efficiency-standards-cornell-rape-case-terror-suspects",
-          "title_zh": "特朗普削弱了燃油效率标准。并且，康奈尔兄弟会强奸案重新审理"
-        },
-        {
-          "title": "Six Flags shuts down X2 rollercoaster after more than 100 allege brain injuries",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw14d37446d8o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "超过 100 人声称脑部受伤，六旗游乐园关闭了 X2 过山车"
         }
       ],
       "space_items": []
