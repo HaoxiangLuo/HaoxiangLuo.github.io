@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T15:33:29+08:00",
+  "updated_at": "2026-12-28T16:20:20+08:00",
   "archives": {
     "daily_news": {
       "format": "jsonl",
@@ -39,8 +39,8 @@
         {
           "key": "2026",
           "url": "/assets/data/archive/academic-frontiers/2026.jsonl",
-          "records": 152,
-          "sha256": "1d70a7e697723d52ed1fb7e63e8c921494078d7b671cf3ae3927721f3d283f5e"
+          "records": 159,
+          "sha256": "a0934523626d784713b02de3b7a1c8aa0528323bdbbeecd5576b33b39821c2ed"
         }
       ]
     },
