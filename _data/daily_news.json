@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-12-29T05:13:13+08:00",
+  "updated_at": "2026-12-29T15:47:03+08:00",
   "days": [
     {
       "date": "2026-12-29",
       "items": [
         {
-          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+          "title": "Democrats push war powers measure after Trump's strikes on Cuba",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+          "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine"
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
+        },
+        {
+          "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169082"
+        },
+        {
+          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
+        },
+        {
+          "title": "US military attack on Cuba violates international law says UN chief",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169081"
+        },
+        {
+          "title": "Putin admits Russian cruise missile entered Finnish airspace",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "How Berlin is trying to get ahead of New Year's Eve fireworks accidents",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents"
         },
         {
           "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
           "source": "UN News",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169080"
-        },
-        {
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba"
-        },
-        {
-          "title": "UN envoy urges stronger protection for children caught in armed conflict",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169079"
-        },
-        {
-          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
-        },
-        {
-          "title": "12 reasons to be optimistic about global health in 2027",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169075"
         }
       ],
       "space_items": [
         {
-          "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+          "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
           "source": "NASA",
-          "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/"
         },
         {
           "title": "'Short stack' of giant SLS rocket rolls out | Space photo of the day for Dec. 28, 2026",
@@ -72,14 +72,14 @@
           "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/"
         },
         {
-          "title": "Alien Rings Could Be Brighter Than Their Own Planets",
+          "title": "Astronomers Just Doubled the Number of Known Transiting Exocomet Systems",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/alien-rings-could-be-brighter-than-their-own-planets"
+          "url": "https://www.universetoday.com/articles/astronomers-just-doubled-the-number-of-known-transiting-exocomet-systems"
         },
         {
-          "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+          "title": "Counting Down to 2027: Three",
           "source": "NASA",
-          "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/"
+          "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/"
         },
         {
           "title": "The 10 best sci-fi movies of 2026: From 'Dune' to 'Project Hail Mary'",
