@@ -1,95 +1,221 @@
 {
-  "updated_at": "2026-12-29T21:24:52+08:00",
+  "updated_at": "2026-12-30T02:21:08+08:00",
   "days": [
+    {
+      "date": "2026-12-30",
+      "items": [
+        {
+          "title": "US strike on Havana in maps and images",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+          "title_zh": "地图和图像中的美国对哈瓦那的袭击"
+        },
+        {
+          "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+          "title_zh": "蒙古任命11岁男孩为新精神领袖，招致中国批评"
+        },
+        {
+          "title": "Sudan: WFP reaches fewer people as funding falls short",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169086",
+          "title_zh": "苏丹：由于资金短缺，粮食计划署援助的人数减少"
+        },
+        {
+          "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "特朗普袭击古巴后民主党推动战争权力措施"
+        },
+        {
+          "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+          "title_zh": "美国对古巴的打击在海外引起了轩然大波。而且，减少犯罪的科学"
+        },
+        {
+          "title": "Security Council LIVE: US attack on Cuba",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
+          "title_zh": "安理会直播：美国袭击古巴"
+        },
+        {
+          "title": "One dead and five injured after California Sikh temple shooting",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "加州锡克教寺庙发生枪击事件，造成一死五伤"
+        },
+        {
+          "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+          "title_zh": "联合国安理会将就特朗普古巴袭击事件召开紧急会议"
+        },
+        {
+          "title": "Haitians want ‘future with hope’: UN deputy chief",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169084",
+          "title_zh": "联合国副秘书长：海地人希望“充满希望的未来"
+        }
+      ],
+      "space_items": [
+        {
+          "title": "Dramatic, Colorful Scene in Orion A",
+          "source": "NASA",
+          "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+          "title_zh": "猎户座 A 中戏剧性、色彩缤纷的场景"
+        },
+        {
+          "title": "Birds of a different feather | Space photo of the day for Dec. 29, 2026",
+          "source": "Space.com",
+          "url": "https://www.space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026",
+          "title_zh": "异类| 2026 年 12 月 29 日当天的太空照片"
+        },
+        {
+          "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+          "title_zh": "现场报道：SpaceX 猎鹰 9 号将为美国太空部队发射数据卫星"
+        },
+        {
+          "title": "Italian startup Space Industries maps growth plans for new factory",
+          "source": "SpaceNews",
+          "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
+          "title_zh": "意大利初创公司Space Industries制定了新工厂的增长计划"
+        },
+        {
+          "title": "NASA’s New Fleet of Rocket Drones and Mars Helicopters Will Scout Ahead for Future Astronauts",
+          "source": "Universe Today",
+          "url": "https://www.universetoday.com/articles/nasas-new-fleet-of-rocket-drones-and-mars-helicopters-will-scout-ahead-for-future-astronauts",
+          "title_zh": "美国宇航局新的火箭无人机和火星直升机机队将寻找未来的宇航员"
+        },
+        {
+          "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+          "source": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+          "title_zh": "APOD：2026 年 12 月 29 日——天王星的光环和卫星"
+        },
+        {
+          "title": "The 10 best sci-fi TV shows of 2026: Star Trek, Fallout, For All Mankind & more",
+          "source": "Space.com",
+          "url": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-tv-shows-of-2026-star-trek-fallout-for-all-mankind-and-more",
+          "title_zh": "2026 年 10 部最佳科幻电视节目：《星际迷航》、《辐射》、《为了全人类》等"
+        },
+        {
+          "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
+          "source": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
+          "title_zh": "宇航员安装备用泵；第三次太空行走将于周二完成修复工作"
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "items": [
         {
           "title": "Democrats push war powers measure after Trump's strikes on Cuba",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "特朗普袭击古巴后民主党推动战争权力措施"
         },
         {
           "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code"
+          "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+          "title_zh": "美国对古巴的打击在海外引起了轩然大波。而且，减少犯罪的科学"
         },
         {
           "title": "Haiti: UN deputy chief calls for peace, security and early recovery",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169084"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169084",
+          "title_zh": "海地：联合国副秘书长呼吁和平、安全和早日恢复"
         },
         {
           "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+          "title_zh": "哈西娜回国失败考验印度对孟加拉国的赌博"
         },
         {
           "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+          "title_zh": "联合国安理会将就特朗普古巴袭击事件召开紧急会议"
         },
         {
           "title": "Afghanistan faces deepening humanitarian crisis in 2027",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169082"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169082",
+          "title_zh": "2027年阿富汗面临日益加深的人道主义危机"
         },
         {
           "title": "Putin admits Russian cruise missile entered Finnish airspace",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+          "title_zh": "普京承认俄罗斯巡航导弹进入芬兰领空"
         },
         {
           "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response"
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
+          "title_zh": "尽管美国出口管制法案存在争议，中国仍可能优先考虑双边关系"
         },
         {
           "title": "US military attack on Cuba violates international law says UN chief",
           "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169081"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169081",
+          "title_zh": "联合国秘书长称美国对古巴的军事袭击违反国际法"
         }
       ],
       "space_items": [
         {
           "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
           "source": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+          "title_zh": "APOD：2026 年 12 月 29 日——天王星的光环和卫星"
         },
         {
           "title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026"
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026",
+          "title_zh": "SpaceX 变成了什么？埃隆·马斯克 (Elon Musk) 的公司在 2026 年发生了怎样的变革"
         },
         {
           "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/"
+          "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
+          "title_zh": "宇航员安装备用泵；第三次太空行走将于周二完成修复工作"
         },
         {
           "title": "Italian startup Space Industries maps growth plans for new factory",
           "source": "SpaceNews",
-          "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/"
+          "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
+          "title_zh": "意大利初创公司Space Industries制定了新工厂的增长计划"
         },
         {
           "title": "Why E.T. Might Use Galactic Stellar Beacons To Attract Attention",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/why-et-might-use-galactic-stellar-beacons-to-attract-attention"
+          "url": "https://www.universetoday.com/articles/why-et-might-use-galactic-stellar-beacons-to-attract-attention",
+          "title_zh": "为什么E.T.可能会使用银河恒星信标来吸引注意力"
         },
         {
           "title": "Counting Down to 2027: Three",
           "source": "NASA",
-          "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/"
+          "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+          "title_zh": "2027 年倒计时：三"
         },
         {
           "title": "The top 10 astronomical discoveries of 2026",
           "source": "Space.com",
-          "url": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026"
+          "url": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
+          "title_zh": "2026年十大天文发现"
         },
         {
           "title": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/"
+          "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
+          "title_zh": "正如它所发生的那样：太空行走释放了卡住的夹子，该夹子减慢了关键冷却剂系统的修复速度"
         }
       ]
     },
@@ -205,7 +331,8 @@
         {
           "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-          "source": "The Verge"
+          "source": "The Verge",
+          "title_zh": "特朗普拒绝签署更严格的人工智能出口管制法案，但将让它成为法律"
         }
       ]
     },
@@ -8852,66 +8979,6 @@
           "source": "UN News",
           "url": "https://news.un.org/feed/view/en/story/2026/10/1168504",
           "title_zh": "联合国人权事务高级专员：不再尝试处决克里斯塔·派克"
-        }
-      ],
-      "space_items": []
-    },
-    {
-      "date": "2026-10-01",
-      "items": [
-        {
-          "title": "US death row inmate survives execution attempt after two lethal injections",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cq8r6rjdvlx6o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "美国最高法院允许继续执行克里斯塔·派克"
-        },
-        {
-          "title": "Picanha, prices and politics: What Brazil's favorite steak says about the election",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/10/01/nx-s1-5986079/picanha-election-brazil-economy",
-          "title_zh": "Picanha、价格和政治：巴西最受欢迎的牛排对选举的评价"
-        },
-        {
-          "title": "Too early to say if Iran involved in Dubai-Tel Aviv flight attack, Israeli PM says",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqgmrm7xd8wyo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "以色列总理表示，现在判断迪拜-特拉维夫航班袭击的动机还为时过早"
-        },
-        {
-          "title": "Swiss glaciers suffer another year of record ice loss",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/30/nx-s1-5981403/swiss-glaciers-climate-change",
-          "title_zh": "瑞士冰川又遭遇创纪录的冰损失一年"
-        },
-        {
-          "title": "What we know about stabbing on Flydubai flight to Israel",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqjdv7pmj9dno?at_medium=RSS&at_campaign=rss",
-          "title_zh": "关于迪拜航空飞往以色列的航班上发生持刀伤人事件，我们了解多少"
-        },
-        {
-          "title": "Greetings from Syria, where time seems to melt as a glassmaker braves scorching temps",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/30/nx-s1-5983516/damascus-syria-glass",
-          "title_zh": "来自叙利亚的问候，玻璃制造商勇敢地面对酷暑，时间似乎融化了"
-        },
-        {
-          "title": "Rosenberg: Putin shows no sign of stopping the war as Russia doubles down on Ukraine",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqx2ze420kpyo?at_medium=RSS&at_campaign=rss",
-          "title_zh": "罗森伯格：俄罗斯在乌克兰问题上加倍努力，普京没有表现出停止战争的迹象"
-        },
-        {
-          "title": "How Ukrainians are coping with new, more deadly Russian attacks",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/09/30/nx-s1-5984948/how-ukrainians-are-coping-with-new-more-deadly-russian-attacks",
-          "title_zh": "乌克兰人如何应对俄罗斯新的、更致命的袭击"
-        },
-        {
-          "title": "Japan raises permanent residency fee by 20 times",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6y8z8xeg8j1o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "日本将永久居留费提高20倍"
         }
       ],
       "space_items": []
