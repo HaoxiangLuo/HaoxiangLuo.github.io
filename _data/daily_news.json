@@ -1,18 +1,20 @@
 {
-  "updated_at": "2026-12-30T15:27:47+08:00",
+  "updated_at": "2026-12-30T20:40:22+08:00",
   "days": [
     {
       "date": "2026-12-30",
       "items": [
         {
-          "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+          "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "特朗普表示美国在袭击后“每天”与古巴对话"
         },
         {
-          "title": "UN Condemns U.S. Strikes while Miami cheers",
+          "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers"
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+          "title_zh": "特朗普在拉美盟友会议上承诺“自由古巴"
         },
         {
           "title": "Sudan: WFP reaches fewer people as funding falls short",
@@ -21,14 +23,16 @@
           "title_zh": "苏丹：由于资金短缺，粮食计划署援助的人数减少"
         },
         {
-          "title": "Cuba backlash puts distance between US and European allies",
+          "title": "Cubans tell of anxiety and fears over what could follow US strikes",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "古巴人讲述了对美国袭击后可能发生的事情的焦虑和恐惧"
         },
         {
-          "title": "Life goes on in Havana the day after",
+          "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
           "source": "NPR World",
-          "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes"
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
+          "title_zh": "专家质疑特朗普关于美国袭击后古巴无人机计划的说法"
         },
         {
           "title": "Security Council LIVE: US attack on Cuba",
@@ -37,14 +41,16 @@
           "title_zh": "安理会直播：美国袭击古巴"
         },
         {
-          "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+          "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+          "title_zh": "俄罗斯和乌克兰在新年停火前发动致命袭击"
         },
         {
-          "title": "8,000-year-old cave art under threat from mining boom in Turkey",
+          "title": "Five moments that defined the U.S.-Cuba relationship",
           "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art"
+          "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+          "title_zh": "定义美国与古巴关系的五个时刻"
         },
         {
           "title": "Haitians want ‘future with hope’: UN deputy chief",
@@ -57,17 +63,20 @@
         {
           "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
           "source": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+          "title_zh": "APOD：2026 年 12 月 30 日——双子座流星雨即将迎来新年"
         },
         {
-          "title": "On this day in space! Dec. 29, 1777: Captain James Cook observes an annular solar eclipse while searching for the Northwest Passage",
+          "title": "From Hubble to Roman to Webb, 2026 was the year of the space telescope",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-29-2026"
+          "url": "https://www.space.com/astronomy/from-hubble-to-roman-to-webb-2026-was-the-year-of-the-space-telescope",
+          "title_zh": "从哈勃到罗曼再到韦伯，2026 年是太空望远镜年"
         },
         {
           "title": "Successful spacewalk complete; replacement coolant pump up and running",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/"
+          "url": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
+          "title_zh": "太空行走成功完成；更换冷却剂泵启动并运行"
         },
         {
           "title": "Italian startup Space Industries maps growth plans for new factory",
@@ -78,40 +87,58 @@
         {
           "title": "Forming Planet WISPIT 2b Shows Moderately Eccentric Orbit",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/forming-planet-wispit-2b-shows-moderately-eccentric-orbit"
+          "url": "https://www.universetoday.com/articles/forming-planet-wispit-2b-shows-moderately-eccentric-orbit",
+          "title_zh": "形成中的 WISPIT 2b 行星显示出适度偏心的轨道"
         },
         {
           "title": "Counting Down to 2027: Two",
           "source": "NASA",
-          "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/"
+          "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+          "title_zh": "2027 年倒计时：二"
         },
         {
-          "title": "Birds of a different feather | Space photo of the day for Dec. 29, 2026",
+          "title": "On this day in space! Dec. 29, 1777: Captain James Cook observes an annular solar eclipse while searching for the Northwest Passage",
           "source": "Space.com",
-          "url": "https://www.space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026",
-          "title_zh": "异类| 2026 年 12 月 29 日当天的太空照片"
+          "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-29-2026",
+          "title_zh": "在太空的这一天！ 1777 年 12 月 29 日：詹姆斯·库克船长在寻找西北航道时观察到日环食"
         },
         {
           "title": "As it happened: Third spacewalk to complete repairs to space station cooling system",
           "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system/"
+          "url": "https://spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system/",
+          "title_zh": "事情发生了：第三次太空行走完成了空间站冷却系统的修复"
         }
       ],
       "ai_items": [
         {
           "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
           "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
-          "source": "IEEE Spectrum"
+          "source": "IEEE Spectrum",
+          "title_zh": "人工智能加快了晶圆厂调查速度，但工程师仍在确定根本原因"
         },
         {
           "title": "Google says hacker stole code from 2 Gemini AI models in data breach",
           "url": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
-          "source": "SCMP"
+          "source": "SCMP",
+          "title_zh": "谷歌称黑客在数据泄露中窃取了 2 个 Gemini AI 模型的代码"
         },
         {
           "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
           "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
-          "source": "The Guardian"
+          "source": "The Guardian",
+          "title_zh": "首次亮相就获得多项文学奖项的澳大利亚作家被指控大规模使用生成人工智能"
+        },
+        {
+          "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+          "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+          "source": "The Verge",
+          "title_zh": "谷歌取消了其在发布时大肆宣传的另一项 Pixel AI 功能"
+        },
+        {
+          "title": "China eyes AI breakthrough in chip design, but US models remain crucial to progress",
+          "url": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
+          "source": "SCMP",
+          "title_zh": "中国着眼于芯片设计方面的人工智能突破，但美国模型仍然对进展至关重要"
         }
       ]
     },
