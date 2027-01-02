@@ -1,20 +1,33 @@
 {
-  "updated_at": "2027-01-02T02:36:16+08:00",
+  "updated_at": "2027-01-02T15:19:02+08:00",
   "days": [
     {
       "date": "2027-01-02",
       "items": [
         {
-          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+          "title": "What we know about US and Israel's latest strikes on Iran",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "劳尔·卡斯特罗称古巴将“克服障碍”，特朗普称卡斯特罗可能离开国家"
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+          "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
           "source": "NPR World",
-          "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
-          "title_zh": "特朗普考虑对伊朗发动新的袭击。以及，世界对未来一年的期望"
+          "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana"
+        },
+        {
+          "title": "The tour guides who open the UN’s doors to the world",
+          "source": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2027/01/1169095"
+        },
+        {
+          "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "The U.S. and Israel have launched new strikes against Iran",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
         },
         {
           "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
@@ -23,48 +36,27 @@
           "title_zh": "世界新闻简讯：苏丹盖达里夫州暴力升级、莫桑比克“可怕的杀戮”、联合国驻黎巴嫩维和部队开始撤出"
         },
         {
-          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+          "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "克什米尔村民告诉 BBC，他们为雪崩幸存者挖掘了数天"
+          "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+          "title": "Avalanches kill dozens in the Indian Himalayas",
           "source": "NPR World",
-          "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
-          "title_zh": "教宗敦促“权力崇拜”主导的世界实现和平与拯救"
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas"
         },
         {
           "title": "Gaza and West Bank: Palestinians still facing death and violence",
           "source": "UN News",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169096",
           "title_zh": "加沙和西岸：巴勒斯坦人仍然面临死亡和暴力"
-        },
-        {
-          "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-          "title_zh": "医务人员和目击者称，以色列袭击导致加沙 18 名巴勒斯坦人死亡"
-        },
-        {
-          "title": "The year ahead: What the world can expect in 2027",
-          "source": "NPR World",
-          "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
-          "title_zh": "未来一年：2027 年世界可以期待什么"
-        },
-        {
-          "title": "Gaza farmers slowly return to damaged fields",
-          "source": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169094",
-          "title_zh": "加沙农民慢慢返回受损的田地"
         }
       ],
       "space_items": [
         {
-          "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+          "title": "APOD: 2027 January 2 – Galaxies in Space",
           "source": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
-          "title_zh": "APOD – 2027 年 1 月 1 日：南方夏季天空地图集"
+          "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/"
         },
         {
           "title": "On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid belt",
@@ -85,16 +77,15 @@
           "title_zh": "意大利初创公司Space Industries制定了新工厂的增长计划"
         },
         {
-          "title": "Why We Still Can’t Agree If We’ve Found Alien Life—And How to Fix It",
+          "title": "5 Survival Strategies for Life on Mars",
           "source": "Universe Today",
-          "url": "https://www.universetoday.com/articles/why-we-still-cant-agree-if-weve-found-alien-lifeand-how-to-fix-it",
-          "title_zh": "如果我们发现了外星生命，为什么我们仍然不能达成一致——以及如何解决它"
+          "url": "https://www.universetoday.com/articles/5-survival-strategies-for-life-on-mars"
         },
         {
-          "title": "2027 and Still Counting",
+          "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
           "source": "NASA",
-          "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
-          "title_zh": "2027 年仍在继续"
+          "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+          "title_zh": "APOD – 2027 年 1 月 1 日：南方夏季天空地图集"
         },
         {
           "title": "New Year's fireworks from space | Space photo of the day for Jan. 1, 2027",
